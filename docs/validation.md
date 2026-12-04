@@ -64,6 +64,26 @@ python -m jcc validate --sweep target.SWITCH_COST=0.4,0.8,1.2 --sweep GRADE_WEIG
 
 参数名可以写 `模块.名字`（模块在 `jcc/engine/` 下）或只写名字；只支持数值参数。
 
+## 对照组：直接问大模型
+
+MVP 要回答"本 AI 是否明显好于直接问大模型"。每道题生成一段中文提问：
+
+```bash
+python -m jcc validate --prompt example_4-1
+```
+
+把提问发给要对比的模型（或请普通玩家作答），回答按提问里给的 JSON 格式记在题目的 `baselines` 里，名字自定：
+
+```json
+"baselines": {
+  "llm": {"comp": "法师 阿萝拉", "carry": "阿萝拉", "augment": null, "level": true,
+          "roll": "no", "keep_gold": null, "buy": ["阿萝拉"], "sell": ["卡特琳娜"], "item": []}
+}
+```
+
+`python -m jcc validate` 会用和引擎完全相同的检查给每个对照组打分；某道题没有该对照组的回答时记 0 分。
+提问里不含引擎的输出，也不提示答案，对照组之间公平。
+
 ## 建议的收集方式
 
 - 20–40 题起步，覆盖 2-1 / 3-2 / 4-1 / 4-2 / 5-1 这些关键回合，以及"血量危险要不要 D""要不要转阵容""海克斯三选一"几类典型问题。

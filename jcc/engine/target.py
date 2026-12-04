@@ -22,6 +22,9 @@ AP_COMPONENTS = {"DA_Component_NeedlesslyLargeRod", "DA_Component_TearOfTheGodde
 # 转阵容的代价：现有棋子和目标阵容不重合时，场面变弱、多掉血。
 # 按阶段加权（2 阶段不算，3 阶段一半，4 阶段起全算），完全不重合时最多 +SWITCH_COST 名。
 SWITCH_COST = 0.8
+# OP.GG 成型率的缩放。Riot KR 排位回测（docs/backtest.md）里实测成型率平均比 OP.GG 低约 0.26（样本段位较低），
+# 先保持 1.0（按 OP.GG），由验证题库扫描决定是否下调。
+REACH_SCALE = 1.0
 SWITCH_WEIGHT = {2: 0.0, 3: 0.5}
 
 # 各打法的"成型回合"：低费追三星 4-1 前后，6 级追三星和速 8 在 4-2 前后，7 级追三星和速 9 在 5-1 前后
@@ -179,6 +182,8 @@ def _reach_probability(sd: SetData, state: GameState, option: CompOption, fallba
     typical = [round(_typical_copies(sd, option, g, now)) for g in option.goals]
     ref = _poisson_reach(sd, state, option, typical, full, use_shop=False)
     base = option.card.completion.get("reach_rate") or fallback_rate
+    if base is not None:
+        base *= REACH_SCALE
     for g, p, r in zip(option.goals, ours, ref):
         if base is None or r < 0.05:
             g.p = p

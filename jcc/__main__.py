@@ -336,11 +336,17 @@ def cmd_unit(args) -> None:
 def cmd_validate(args) -> None:
     from pathlib import Path
 
-    from .validate import CASES_DIR, load_cases, run_all, score, sweep
+    from .validate import CASES_DIR, load_cases, prompt, run_all, run_baselines, score, sweep
 
     cases = load_cases(Path(args.dir) if args.dir else CASES_DIR)
     if not cases:
         sys.exit("没有题目：在 validation/cases/ 下放 JSON（格式见 docs/validation.md）")
+    if args.prompt:
+        case = next((c for c in cases if c["id"] == args.prompt), None)
+        if case is None:
+            sys.exit(f"没有题目 {args.prompt}：" + "、".join(c["id"] for c in cases))
+        print(prompt(case))
+        return
     if args.sweep:
         grid = {}
         for spec in args.sweep:
@@ -360,7 +366,10 @@ def cmd_validate(args) -> None:
         for c in r.checks:
             if not c.ok or args.verbose:
                 print(f"    {'通过' if c.ok else '不符'} {c.name}：期望 {c.want}，引擎 {c.got}")
-    print(f"\n加权得分 {score(results) * 100:.1f}%（{len(results)} 题）")
+    print(f"\n引擎加权得分 {score(results) * 100:.1f}%（{len(results)} 题）")
+    for name, rs in run_baselines(cases).items():
+        answered = sum(r.error is None for r in rs)
+        print(f"对照组 {name}：{score(rs) * 100:.1f}%（回答了 {answered} 题，没回答的算 0 分）")
 
 
 def main(argv: list[str] | None = None) -> None:
@@ -411,6 +420,7 @@ def main(argv: list[str] | None = None) -> None:
     p.add_argument("--dir", help="题目目录，默认 validation/cases")
     p.add_argument("--sweep", action="append", help="参数=值1,值2,…，可重复，例如 target.SWITCH_COST=0.4,0.8")
     p.add_argument("-v", "--verbose", action="store_true", help="通过的检查项也列出")
+    p.add_argument("--prompt", metavar="题号", help="输出这道题给大模型的提问文本（对照组用）")
     p.set_defaults(func=cmd_validate)
 
     p = sub.add_parser("playbooks", help="运营剧本列表（攻略抽取）")
