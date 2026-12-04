@@ -123,6 +123,10 @@ python tools/backtest.py --set 19
 
 题库格式和收集方法见 [docs/validation.md](docs/validation.md)，回测结果见 [docs/backtest.md](docs/backtest.md)。
 
+## 第 5 步：阶段结论
+
+见 [docs/mvp-conclusion.md](docs/mvp-conclusion.md)：已有的证据、还不知道的、数据缺口，以及"补 40 题专家答案后按一致率决定是否投入完整方案"的建议和判断标准。
+
 ## 用法
 
 ```bash
