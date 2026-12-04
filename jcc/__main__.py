@@ -4,6 +4,9 @@
     python -m jcc info examples/state_3-2.json
     python -m jcc roll examples/state_3-2.json --target 安妮:3 --target 伊泽瑞尔:3 --stop 10
     python -m jcc roll examples/state_3-2.json --target 安妮:3 --sweep
+    python -m jcc comps
+    python -m jcc comp "迅击鼓手 雷克顿"
+    python -m jcc augment 法师之环
 目标写法：名字:星级（3 星 = 9 张），或 名字=张数。
 """
 
@@ -14,6 +17,7 @@ import sys
 
 from .data import SetData, load_set
 from .econ import gold_to_level, interest, xp_to_next
+from .knowledge import load_knowledge
 from .rolldown import Target, rolldown, rolldown_monte_carlo
 from .shop import ShopModel
 from .state import GameState
@@ -117,6 +121,85 @@ def cmd_roll(args) -> None:
             print(f"  {sd.champions[t.key].display} 追到 {p * 100:.1f}%，期望买到 {e:.2f} 张")
 
 
+def _names(sd: SetData, keys) -> str:
+    out = []
+    for k in keys:
+        if k in sd.champions:
+            out.append(sd.champions[k].display)
+        elif k in sd.items:
+            out.append(sd.items[k].get("name_zh") or k)
+        elif k in sd.traits:
+            out.append(sd.traits[k].get("name_zh") or k)
+        else:
+            out.append(k)
+    return "、".join(out)
+
+
+def cmd_comps(args) -> None:
+    kn = load_knowledge(args.set)
+    m = kn.meta
+    print(f"S{args.set} 阵容统计：{m['patch']} 版本，{m['game_count']} 局，"
+          f"段位 {m['filters']['tier']}，最近 {m['filters']['window']} 小时（OP.GG，{m['updated_at'][:10]}）")
+    comps = sorted(kn.comps, key=lambda c: c.avg_placement)
+    if not args.all:
+        comps = [c for c in comps if c.games >= args.min_games]
+    print("评级  平均名次  前四率   场次    打法        阵容（核心棋子）")
+    for c in comps:
+        core = _names(kn.sd, [f"{u.key}" for u in c.core_units])
+        print(f"{c.tier:<4} {c.avg_placement:6.2f}   {c.top4_rate * 100:5.1f}%  {c.games:>6}  {c.style:<8}  {c.name}（{core}）")
+
+
+def cmd_comp(args) -> None:
+    kn = load_knowledge(args.set)
+    sd = kn.sd
+    c = kn.comp(args.name)
+    print(f"{c.name}  [{c.tier}]  平均名次 {c.avg_placement:.2f}  前四率 {c.top4_rate * 100:.1f}%  "
+          f"登顶率 {c.win_rate * 100:.1f}%  {c.games} 场")
+    print(f"打法：{c.style}；终局 {c.final_level} 级")
+    for r in c.requirements:
+        print(f"需要：{r['name']}（{r['type']}）")
+    cond = c.guide.get("conditions") or {}
+    if cond.get("emblem"):
+        print(f"可用纹章：{_names(sd, [cond['emblem']])}（出现率 {cond['emblem_rate'] * 100:.1f}%）")
+    comp = c.completion
+    if comp:
+        print(f"成型：{comp['level']} 级追 {comp['target_star']} 星，成型率 {comp['reach_rate'] * 100:.1f}%，"
+              f"平均 D 牌 {comp['roll_gold']} 金币，卡点：{_names(sd, [comp['bottleneck_unit']]) if comp['bottleneck_unit'] else '无'}")
+    perf = c.guide.get("performance") or {}
+    if perf.get("reached_avg_placement"):
+        print(f"成型时平均名次 {perf['reached_avg_placement']:.2f}，没成型 {perf['stalled_avg_placement']:.2f}")
+    print("\n棋子（星级 / 定位 / 推荐装备）：")
+    for u in c.units:
+        mark = "★" if u.core else " "
+        role = {"carry": "主C", "tank": "坦克", "other": "其他"}.get(u.role or "", u.role or "")
+        print(f" {mark} {sd.champions[u.key].display:<8} {u.star}星  {role:<4} {_names(sd, u.items)}")
+    print("\n要追的星级：" + "、".join(f"{sd.champions[k].display}{s}星" for k, s in c.star_targets()))
+    if c.core_components:
+        print("散件需求：" + "、".join(f"{_names(sd, [x['key']])}×{x['copies']}" for x in c.core_components))
+    if c.timeline:
+        print("\n节奏（等级 / 阶段 / 平均刷新次数 / 常见棋子）：")
+        for t in c.timeline:
+            units = "、".join(f"{sd.champions[u['key']].display}{u['rate'] * 100:.0f}%" for u in t["units"][:6]
+                              if u["key"] in sd.champions)
+            rolls = f"{t['average_rolls']:.1f}" if t.get("average_rolls") is not None else "-"
+            print(f"  {t['level']}级 {t['stage']}  刷新 {rolls:>4}  {units}")
+
+
+def cmd_augment(args) -> None:
+    kn = load_knowledge(args.set)
+    a = kn.augment(args.name)
+    tier = {"silver": "白银", "gold": "黄金", "prismatic": "棱彩"}.get(a.tier or "", a.tier)
+    print(f"{a.name_zh}（{tier}）评级 {a.grade or '无'}")
+    print(a.description)
+    print(f"类别：{'、'.join(a.categories)}")
+    for label, keys in (("关联羁绊", a.traits), ("关联棋子", a.champions), ("关联装备", a.items)):
+        if keys:
+            print(f"{label}：{_names(kn.sd, keys)}")
+    related = [c for c in kn.comps if any(r["key"] == a.key for r in c.requirements)]
+    if related:
+        print("需要它的阵容：" + "、".join(c.name for c in related))
+
+
 def main(argv: list[str] | None = None) -> None:
     ap = argparse.ArgumentParser(prog="python -m jcc", description="金铲铲 AI 工具（S19）")
     ap.add_argument("--set", type=int, default=19)
@@ -141,6 +224,19 @@ def main(argv: list[str] | None = None) -> None:
     p.add_argument("--step", type=int, default=10)
     p.add_argument("--mc", type=int, default=0, help="附加蒙特卡洛验证的次数")
     p.set_defaults(func=cmd_roll)
+
+    p = sub.add_parser("comps", help="阵容统计列表")
+    p.add_argument("--min-games", type=int, default=1000)
+    p.add_argument("--all", action="store_true", help="包括样本少的阵容")
+    p.set_defaults(func=cmd_comps)
+
+    p = sub.add_parser("comp", help="查看一套阵容的运营卡片")
+    p.add_argument("name")
+    p.set_defaults(func=cmd_comp)
+
+    p = sub.add_parser("augment", help="查看海克斯评级和标签")
+    p.add_argument("name")
+    p.set_defaults(func=cmd_augment)
 
     args = ap.parse_args(argv)
     try:

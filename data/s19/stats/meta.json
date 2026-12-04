@@ -1,0 +1,17 @@
+{
+ "source": "https://op.gg/zh-cn/tft/meta-trends/comps",
+ "fetched_at": "2026-12-04T16:15:29+00:00",
+ "patch": "19.1b",
+ "game_count": 3006821,
+ "updated_at": "2026-12-04T14:24:37.101Z",
+ "filters": {
+  "region": "global",
+  "tier": "ALL",
+  "window": 72
+ },
+ "population": {
+  "scope": "ranked-all",
+  "tiers": null,
+  "phase": "set-start"
+ }
+}

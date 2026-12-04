@@ -1,0 +1,1742 @@
+[
+ {
+  "key": "DA_BaronsLair",
+  "grade": "OP",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_BlindBoxIIPlus",
+  "grade": "S",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_CaretakersFavor",
+  "grade": "A",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_BoosterBox",
+  "grade": "S",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_TheTraitTreePlus",
+  "grade": "B",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_ThreeFourTime",
+  "grade": "A",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_BeltSmith2",
+  "grade": "S",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_Choreographer19_DanceParty",
+  "grade": null,
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_BodyguardTraining",
+  "grade": "A",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_BonusGiftPlus",
+  "grade": "A",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_19_ChoreographerCirclet",
+  "grade": "S",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_19_HitmakerCrown",
+  "grade": "C",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_19_IllBeatsCirclet",
+  "grade": "B",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_DeadlierCaps",
+  "grade": "A",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_ReunionShowI",
+  "grade": "A",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_Royalties",
+  "grade": "A",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_19_JazzCrown",
+  "grade": "C",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_Augment19_Manager_StakeholderMeeting",
+  "grade": null,
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_19_HitmakerCirclet",
+  "grade": null,
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_SalvageBinPlus",
+  "grade": "A",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_TheTraitTree",
+  "grade": "C",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_SwordSmith1",
+  "grade": "A",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_TimeSkip",
+  "grade": "S",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_19_IllBeatsCrown",
+  "grade": "S",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_19_TrueDamagePrismaticTour",
+  "grade": "C",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_19_SwiftstrikerCrown",
+  "grade": "C",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_19_TrueDamageCirclet",
+  "grade": "C",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_BandOfThievesIIPlus",
+  "grade": "A",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_BlindBoxPlusPlus",
+  "grade": "A",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_18_WeightTheWorth",
+  "grade": "A",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_19_PentakillPrismaticTourPlus",
+  "grade": "A",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_19_RareCollection",
+  "grade": "S",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_TradeSector",
+  "grade": "A",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_DemonVision19_Deathbringer",
+  "grade": "A",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_TheDrop",
+  "grade": "S",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_TheTower",
+  "grade": "A",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_19_SwiftstrikerCirclet",
+  "grade": "B",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_Augment19_Manager_StakeholderMeetingLate",
+  "grade": "S",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_BigGrabBag",
+  "grade": "OP",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_BirthdayPresent",
+  "grade": "C",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_BlindBoxII",
+  "grade": "B",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_BlindBoxPlus",
+  "grade": "A",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_YoungAndWildAndFree",
+  "grade": "A",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_19_KDAPrismaticTour",
+  "grade": "C",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_19_KDAPrismaticTourPlus",
+  "grade": "A",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_19_MosherCirclet",
+  "grade": "A",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_19_MosherCrown",
+  "grade": "A",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_19_OceanSongCrown",
+  "grade": "S",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_19_PentakillCrown",
+  "grade": "B",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_19_PentakillPrismaticTour",
+  "grade": "A",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_BoosterPack",
+  "grade": "A",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_CalledShot",
+  "grade": "A",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_CaretakersAlly",
+  "grade": "A",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_19_ArcanistCrown",
+  "grade": "C",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_19_HeartsteelCrown",
+  "grade": "B",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_TheDropGold",
+  "grade": "S",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_TonsOfStatsII",
+  "grade": "S",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_BoosterPackPlus",
+  "grade": "A",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_BundleOShroomsSilver",
+  "grade": "A",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_CalculatedLoss",
+  "grade": "A",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_CallToChaos",
+  "grade": "OP",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_CapitalGainsI",
+  "grade": "B",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_CapitalGainsII",
+  "grade": "A",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_ClearMind",
+  "grade": "B",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_CheatCodePrismatic",
+  "grade": "B",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_Classical19_CombatAugment",
+  "grade": "A",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_ClutteredMind",
+  "grade": "A",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_CognitiveOverload",
+  "grade": "A",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_Dummify",
+  "grade": "C",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_BoosterPackPlusPlus",
+  "grade": "A",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_BoxingLessons",
+  "grade": "B",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_BranchingOut",
+  "grade": "B",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_BranchingOutPlus",
+  "grade": "B",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_Cloning",
+  "grade": "A",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_ComebackStory",
+  "grade": "B",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_CommerceCore",
+  "grade": "S",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_ComponentQuest",
+  "grade": "S",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_ConstructACompanion",
+  "grade": "A",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_CookingPot",
+  "grade": "B",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_Corrosion",
+  "grade": "A",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_CraftedCrafting",
+  "grade": "B",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_CritQuintessence",
+  "grade": "A",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_CritQuintessencePlus",
+  "grade": "A",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_CryMeARiver",
+  "grade": "A",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_CursedCrown",
+  "grade": "C",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_CyberneticImplants_Gold",
+  "grade": "S",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_CyberneticUplink_Gold",
+  "grade": "S",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_DeadlierBlades",
+  "grade": "B",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_ForgeAFriend",
+  "grade": "S",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_MakeshiftArmorI",
+  "grade": "A",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_RadiantRascal",
+  "grade": "S",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_Renegade19_HighRolling",
+  "grade": "C",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_Renekton19_HeroAugment",
+  "grade": "S",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_Replication",
+  "grade": "S",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_ReunionShowII",
+  "grade": "A",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_RollingForDays",
+  "grade": "S",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_BuildABud",
+  "grade": "S",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_BundleOShroomsGold",
+  "grade": "A",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_OneBuffTwoBuff",
+  "grade": "A",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_SweetTreats",
+  "grade": "A",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_Swordsmith",
+  "grade": "S",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_TacticiansKitchen",
+  "grade": "B",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_TankApprentice",
+  "grade": "A",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_TeamBuilding",
+  "grade": "A",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_ThatsThatEspresso",
+  "grade": "S",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_19_ArcanistCirclet",
+  "grade": "B",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_19_DemonVisionCirclet",
+  "grade": "S",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_19_DemonVisionCrown",
+  "grade": "A",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_19_HeartsteelCirclet",
+  "grade": "B",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_19_HeartsteelPrismaticTourPlus",
+  "grade": "B",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_19_IonicSparkCirclet",
+  "grade": "B",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_19_IonicSparkCrown",
+  "grade": "C",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_19_IonicSparkPrismaticTour",
+  "grade": "B",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_19_IonicSparkPrismaticTourPlus",
+  "grade": "B",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_19_RenegadeCrown",
+  "grade": "B",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_19_TrueDamageCrown",
+  "grade": "B",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_19_VirtuososCrown",
+  "grade": "S",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_BeltSmith1",
+  "grade": "A",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_BonusGift",
+  "grade": "A",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_TraitLadder",
+  "grade": "B",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_TrueDamage19_PainIntoPassion",
+  "grade": "C",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_WeStickTogether",
+  "grade": "B",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_WorththeWaitII",
+  "grade": "A",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_19_AimHigh",
+  "grade": "B",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_19_RenegadeCirclet",
+  "grade": "B",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_BuriedTreasuresIII",
+  "grade": "A",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_CarveAPath",
+  "grade": "A",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_CasterApprentice",
+  "grade": "S",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_CelestialBlessingI",
+  "grade": "S",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_CelestialBlessingII",
+  "grade": "S",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_CelestialBlessingIII",
+  "grade": "A",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_ChaliceOfPowerAugment",
+  "grade": "A",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_ChampDelivery",
+  "grade": "S",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_ChampDeliveryPlus",
+  "grade": "A",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_ChampDeliveryPlusPlus",
+  "grade": "A",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_ChampionAirdrop",
+  "grade": "A",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_CheatCode",
+  "grade": "B",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_CheatCodeGold",
+  "grade": "B",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_FighterFlight",
+  "grade": "A",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_ShoppingSpree",
+  "grade": "A",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_SilverSpoon",
+  "grade": "S",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_SliceOfLife",
+  "grade": "S",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_SlightlyMagicRoll",
+  "grade": "S",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_SmallGrabBag",
+  "grade": "S",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_StaffSmith1",
+  "grade": "A",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_StatsOnStatsII",
+  "grade": "B",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_StrangeDuet",
+  "grade": "B",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_StrangeDuetIII",
+  "grade": "A",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_SubmitToThePit",
+  "grade": "A",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_TonsOfStatsI",
+  "grade": "A",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_EpicRolldown",
+  "grade": "A",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_Epoch",
+  "grade": "A",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_EpochPlus",
+  "grade": "A",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_ExclusiveCustomization",
+  "grade": "OP",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_ExpectedUnexpectedness",
+  "grade": "S",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_ExtraBuckles",
+  "grade": "A",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_FeelingLucky",
+  "grade": "A",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_FighterApprentice",
+  "grade": "A",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_FindYourCenter",
+  "grade": "A",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_FlowingTears",
+  "grade": "A",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_FocusedFire",
+  "grade": "A",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_FourFourTime",
+  "grade": "A",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_FrontlineFoundation",
+  "grade": "A",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_GainGold",
+  "grade": "A",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_GainGoldPlus",
+  "grade": "A",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_GoldDestinyPlus",
+  "grade": "A",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_GoldenGamble",
+  "grade": "A",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_GoldenGamblePlus",
+  "grade": "A",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_GoldenGamblePlusPlus",
+  "grade": "S",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_GoodFOURtune",
+  "grade": "S",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_GoodForSomethingI",
+  "grade": "B",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_GroupHugII",
+  "grade": "B",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_HealingOrbsI",
+  "grade": "A",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_HealingOrbsII",
+  "grade": "S",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_HeartOfSteel",
+  "grade": "A",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_HeroicGrabBagPlus",
+  "grade": "A",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_HeroicGrabBagPlusPlus",
+  "grade": "S",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_Hustler",
+  "grade": "B",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_InvestedPlus",
+  "grade": "A",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_IonicSpark19_OurHeartsAligned",
+  "grade": "S",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_KeepingTempo",
+  "grade": "B",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_Kennen19_HeroAugment",
+  "grade": "B",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_LateGameSpecialist",
+  "grade": "B",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_MadScience",
+  "grade": "S",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_MagicRoll",
+  "grade": "S",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_MakeshiftArmorII",
+  "grade": "B",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_MarksmanApprentice",
+  "grade": "S",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_MaxBuild",
+  "grade": "A",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_Min_Max",
+  "grade": "S",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_MissedConnections",
+  "grade": "A",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_MoneyHungryPlus",
+  "grade": "A",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_MoneyHungry_NotBroken",
+  "grade": "A",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_ZZRotAugment",
+  "grade": "A",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_MoneyMonsoon",
+  "grade": "A",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_NestingAnvils",
+  "grade": "A",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_NestingAnvilsPlus",
+  "grade": "A",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_Oceansong19_EconAugment",
+  "grade": "A",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_Olaf19_HeroAugment",
+  "grade": "S",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_Omelas",
+  "grade": "B",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_OneTwosThree",
+  "grade": "A",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_PandorasBench",
+  "grade": "S",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_PandorasBox",
+  "grade": "B",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_PandorasItemsI",
+  "grade": "OP",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_PandorasItemsIII",
+  "grade": "S",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_PandorasItemsIIMinus",
+  "grade": "S",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_PandorasItemsIIPlus",
+  "grade": "S",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_PandorasItemsIIPlusPlus",
+  "grade": "S",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_PartialAscension",
+  "grade": "S",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_PatienceIsAVirtue",
+  "grade": "A",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_Pentakill19_GatheringStorm",
+  "grade": "S",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_PlotArmor",
+  "grade": "A",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_PortableForge",
+  "grade": "OP",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_PrismaticDestiny",
+  "grade": "A",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_PrismaticDestinyPlus",
+  "grade": "A",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_PrismaticTicket",
+  "grade": "A",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_19_HeartsteelPrismaticTour",
+  "grade": "B",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_19_KDACirclet",
+  "grade": "B",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_19_KDACrown",
+  "grade": "C",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_19_OceanSongCirclet",
+  "grade": "S",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_19_PentakillCirclet",
+  "grade": "S",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_19_PyramidScheme",
+  "grade": "B",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_19_VirtuososCirclet",
+  "grade": "B",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_AdvancedLoan",
+  "grade": "S",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_AdvancedLoanPlus",
+  "grade": "A",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_AllThatShimmers",
+  "grade": "S",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_Annie19_HeroAugment",
+  "grade": "S",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_ArcaneViktory",
+  "grade": "A",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_ArmedAndGenerous",
+  "grade": "S",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_ArmorStand",
+  "grade": "A",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_Ascension",
+  "grade": "OP",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_Augment19_Heartsteel_BigSolo",
+  "grade": "B",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_Augment19_Heartsteel_SmallSquad",
+  "grade": "B",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_Augment19_Manager_ManagementTrack",
+  "grade": "A",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_Augment19_Manager_ManagementTrackPlus",
+  "grade": "B",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_AugmentedPower",
+  "grade": "A",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_BacklineBlueprint",
+  "grade": "A",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_BackupBows",
+  "grade": "S",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_BandOfThieves",
+  "grade": "A",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_BandOfThievesII",
+  "grade": "A",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_BandOfThievesIIPlusPlus",
+  "grade": "A",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_BattleOfTheBands",
+  "grade": "A",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_BeltOverflow",
+  "grade": "S",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_BirthdayReunion",
+  "grade": "A",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_BlindBox",
+  "grade": "A",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_SalvageBin",
+  "grade": "A",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_SeraphimsStaff",
+  "grade": "A",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_Sett19_HeroAugment",
+  "grade": "S",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_ShimmerscaleEssence",
+  "grade": "S",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_SilverDestiny",
+  "grade": "A",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_SilverDestinyPlus",
+  "grade": "A",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_SilverDestinyPlusPlus",
+  "grade": "A",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_Slammin",
+  "grade": "A",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_SlamminPlus",
+  "grade": "A",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_SoloLeveling",
+  "grade": "A",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_SoloPlate",
+  "grade": "S",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_SoulAwakening",
+  "grade": "S",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_SpeedyDoubleKill",
+  "grade": "S",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_SpiritOfRedemption",
+  "grade": "S",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_SpreadingRoots",
+  "grade": "B",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_SpreadingRootsPlus",
+  "grade": "B",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_Staffsmith",
+  "grade": "S",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_StarOfTheShow",
+  "grade": "A",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_StatsOnStats",
+  "grade": "A",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_StrangeDuetII",
+  "grade": "B",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_Swiftstriker19_DeathByAThousandCuts",
+  "grade": "B",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_SwordOverflow",
+  "grade": "A",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_IonicSpark19_ForeverBurningBrighter",
+  "grade": "S",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_IonicSpark19_LightUpTheSky",
+  "grade": "S",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_IronAssets",
+  "grade": "A",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_ItemGrabBag",
+  "grade": "A",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_ItsMeBaby",
+  "grade": "OP",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_Jazz19_DigOnThis",
+  "grade": "C",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_JeweledLotus_I",
+  "grade": "S",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_JeweledLotus_II",
+  "grade": "S",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_KDA19_RunningWild",
+  "grade": "S",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_KDA19_StarPower",
+  "grade": "S",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_KickStart",
+  "grade": "A",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_Kingslayer",
+  "grade": "A",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_KnowledgeDownloadI",
+  "grade": "A",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_KnowledgeDownloadII",
+  "grade": "S",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_LateGameScaling",
+  "grade": "A",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_LatentForge",
+  "grade": "A",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_LegionOfThrees",
+  "grade": "A",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_LevelUp",
+  "grade": "A",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_Lillia19_HeroAugment",
+  "grade": "A",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_LivingForge",
+  "grade": "A",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_LuckyGloves",
+  "grade": "A",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_LuckyGlovesPlus",
+  "grade": "S",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_LuxurySubscription",
+  "grade": "A",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_TheGoldenDragon",
+  "grade": "B",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_ThreeStepsAhead",
+  "grade": "B",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_TradeSectorPlus",
+  "grade": "A",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_TwinGuardians",
+  "grade": "A",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_URF",
+  "grade": "A",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_UpwardMobility",
+  "grade": "A",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_UrfsGrabBag",
+  "grade": "A",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_VerticalityI",
+  "grade": "A",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_VerticalityII",
+  "grade": "A",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_VerticalityIII",
+  "grade": "A",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_WandOverflow",
+  "grade": "A",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_Warpath",
+  "grade": "A",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_WorldTour",
+  "grade": "S",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_WorththeWait",
+  "grade": "B",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_WovenMagic",
+  "grade": "A",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_ZekesHeraldAugment",
+  "grade": "A",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_18_FOURcing",
+  "grade": "C",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_19_ChoreographerCrown",
+  "grade": "B",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_19_JazzCirclet",
+  "grade": "C",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_DemonVision19_RockAllNite",
+  "grade": "S",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_DoubleTrouble",
+  "grade": "B",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_DuoQueue",
+  "grade": "A",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_EarlyLearnings",
+  "grade": "A",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_ElectrochargeI",
+  "grade": "S",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_ElectrochargeII",
+  "grade": "S",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_Elise19_HeroAugment",
+  "grade": "A",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_Expedition",
+  "grade": "C",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_FeelingLuckyPlus",
+  "grade": "B",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_FighterFlightII",
+  "grade": "A",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_Flexible",
+  "grade": "C",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_ForgedInStrength",
+  "grade": "A",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_FutureFocused",
+  "grade": "A",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_GiantAndMighty",
+  "grade": "A",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_GildedSteel",
+  "grade": "A",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_GlassCannon_Gold",
+  "grade": "A",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_GlassCannon_Silver",
+  "grade": "A",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_Glitterbomb19_RerollExe",
+  "grade": "S",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_GoldDestiny",
+  "grade": "S",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_GoldenEgg",
+  "grade": "S",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_GroupHugI",
+  "grade": "A",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_HardBargain",
+  "grade": "A",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_Heavenscale19_TheImmortalJourney",
+  "grade": "A",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_HedgeFund",
+  "grade": "A",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_HeroicGrabBag",
+  "grade": "A",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_HoldTheLine",
+  "grade": "A",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_InfinityProtection",
+  "grade": "A",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_InvestedPlusPlus",
+  "grade": "S",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_InvestmentStrategy",
+  "grade": "A",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_InvestmentStrategyI",
+  "grade": "A",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_NoScoutNoPivot",
+  "grade": "B",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_OneTwoFive",
+  "grade": "B",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_PatientStudy",
+  "grade": "S",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_Pilfer",
+  "grade": "B",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_Pinata",
+  "grade": "A",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_PromisedProtection",
+  "grade": "A",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_QuickStreaks",
+  "grade": "A",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_RadiantRelic",
+  "grade": "OP",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_RanduinsOmenAugment",
+  "grade": "B",
+  "source_version": "19.1"
+ },
+ {
+  "key": "DA_Recombobulator",
+  "grade": "B",
+  "source_version": "19.1"
+ }
+]
