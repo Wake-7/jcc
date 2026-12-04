@@ -380,15 +380,18 @@ def _decide_items(sd: SetData, kn: Knowledge, state: GameState, opt: CompOption,
 
     for unit in carries:
         prio = opt.card.item_priority(unit)
+        cands = []
         if prio:
             cands = [(it["key"], ("核心" if tier == "core" else "重要") + "装备"
                       + (f"，名次提升 {it['delta']:.2f}" if it.get("delta") else ""))
                      for tier in ("core", "important") for it in prio[tier]]
-        else:
-            # OP.GG 没给这个棋子的装备优先级：用 Riot 排位里带了更好的普通成装
-            cands = [(it, "Riot 排位统计里这个棋子带它名次更好")
-                     for it, _, shrunk in kn.unit_item_stats(unit)
-                     if shrunk < 0 and sd.items.get(it, {}).get("category") == "core"]
+        # Riot 排位里这个棋子带了更好的普通成装：没有 OP.GG 优先级时直接用；有的话排在后面补位（要明显更好）
+        # （补位只给主 C：其他棋子的"带了更好"多半是赢家顺手放的装备，不可靠）
+        limit = 0.0 if not prio else (-0.1 if unit == carries[0] else float("-inf"))
+        seen = {k for k, _ in cands}
+        cands += [(it, "Riot 排位统计里这个棋子带它名次更好" + ("（OP.GG 推荐的合不出来时补位）" if prio else ""))
+                  for it, _, shrunk in kn.unit_item_stats(unit)
+                  if shrunk < limit and it not in seen and sd.items.get(it, {}).get("category") == "core"]
         for key, why in cands:
             have = held.setdefault(unit, [])
             if len(have) >= 3 or key in have:
