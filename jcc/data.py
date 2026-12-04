@@ -100,7 +100,10 @@ class SetData:
         if len(keys) == 1:
             return self.champions[keys[0]]
         if not keys:
-            raise KeyError(f"找不到棋子：{name_or_key}")
+            n = _norm(name_or_key)
+            near = [c.display for c in self.champions.values()
+                    if n and (n in _norm(c.name_zh) or n in _norm(c.name_en) or any(n in _norm(a) for a in c.aliases))]
+            raise KeyError(f"找不到棋子：{name_or_key}" + (f"，是不是：{'、'.join(near[:8])}" if near else ""))
         options = "、".join(self.champions[k].display for k in keys)
         raise KeyError(f"棋子名 {name_or_key} 有歧义，请用：{options}")
 

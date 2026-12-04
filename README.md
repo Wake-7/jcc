@@ -104,7 +104,7 @@ python -m jcc validate
 python -m jcc advise examples/state_4-1.json --quotes
 ```
 
-局面文件里写 `augment_choices`（或命令行 `--augments A B C`）会给出海克斯选择；`--comp` 指定目标阵容。
+局面文件格式见 [docs/state-format.md](docs/state-format.md)。局面文件里写 `augment_choices`（或命令行 `--augments A B C`）会给出海克斯选择；`--comp` 指定目标阵容。
 每个候选阵容都列出了加减分的原因，方便核对。数据来源和缺口见 [docs/step3-data.md](docs/step3-data.md)。
 
 ## 用法

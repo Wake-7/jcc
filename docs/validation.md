@@ -20,7 +20,7 @@
     "augments": ["法师之环"],
     "item_components": ["锁子甲", "负极斗篷"]
   },
-  "augment_choices": ["A", "B", "C"],
+  "augment_choices": ["救生员值班中", "C位的觉悟", "志存高远"],
   "expect": {
     "comp": ["护卫"],
     "carry": "烈娜塔",

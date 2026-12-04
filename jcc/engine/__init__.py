@@ -48,7 +48,13 @@ def advise(state: GameState, augment_choices: list[str] | None = None, comp: str
             best = _best(opts, card)
             if best is None:
                 continue
-            value = best.score - GRADE_WEIGHT * GRADE_VALUE.get(a.grade or "", 1.0)
+            grade = GRADE_VALUE.get(a.grade or "", 1.0)
+            if "HeroAugment" in a.key and not any(r["key"] == a.key for r in best.card.requirements) \
+                    and not (best.playbook and a.key in best.playbook.open["augments"]) \
+                    and not any(g.key in a.champions for g in best.goals):
+                # 专属海克斯的评级是"玩这个英雄时"的强度；最佳阵容不用这个英雄时不算评级加成
+                grade = GRADE_VALUE["C"]
+            value = best.score - GRADE_WEIGHT * grade
             trials.append((value, a, st, opts, best))
         if trials:
             trials.sort(key=lambda t: t[0])

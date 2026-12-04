@@ -88,3 +88,12 @@ def test_low_hp_rolls_to_stabilize():
     roll = [a for a in plan.actions if a.kind == "roll"]
     assert roll and "保留 10" in roll[0].text and "稳血" in roll[0].detail
     assert "雷克顿" in plan.option.name
+
+
+def test_hero_augment_not_picked_for_other_comp():
+    # 4-1 玩阿萝拉：雷克顿专属海克斯（评级 S）对阿萝拉没用，应选别的
+    st = dataclasses.replace(load("4-1"), augment_choices=["救生员值班中", "C位的觉悟", "志存高远"])
+    _, plan = advise(st)
+    aug = [a for a in plan.actions if a.kind == "augment"]
+    assert aug and "救生员值班中" not in aug[0].text
+    assert "阿萝拉" in plan.option.name

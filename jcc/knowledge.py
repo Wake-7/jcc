@@ -195,9 +195,9 @@ class Knowledge:
     def augment(self, query: str) -> AugmentInfo:
         if query in self.augments:
             return self.augments[query]
-        hits = [a for a in self.augments.values() if a.name_zh == query] or [
-            a for a in self.augments.values() if query in a.name_zh
-        ]
+        hits = [a for a in self.augments.values() if a.name_zh == query]
+        if not hits and len(query.strip()) >= 2:  # 名字片段太短（如单个字母）容易误配，不做模糊匹配
+            hits = [a for a in self.augments.values() if query in a.name_zh]
         if len(hits) == 1:
             return hits[0]
         if not hits:
