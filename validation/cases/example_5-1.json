@@ -1,0 +1,12 @@
+{
+  "id": "example_5-1",
+  "source": "示例（和 tests/test_engine.py 的期望一致），待专家确认",
+  "state_file": "examples/state_5-1.json",
+  "expect": {
+    "comp": ["烬"],
+    "level": true,
+    "buy": ["梅尔"],
+    "not_buy": ["烬"],
+    "sell": ["卡特琳娜"]
+  }
+}

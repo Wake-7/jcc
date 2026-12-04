@@ -70,3 +70,13 @@ def test_options_are_ranked_and_explained():
     for o in live:
         assert 0.0 <= o.p_reach <= 1.0
         assert abs(o.score - o.base - sum(v for _, v in o.adjustments)) < 1e-9
+
+
+def test_late_fast9_no_overbuy_or_duplicate_item():
+    # 5-1 古典乐 烬：烬已经 2 星（目标星级）并带着无尽之刃 —— 不再买烬，也不再合第二把无尽之刃
+    options, plan = advise(load("5-1"))
+    assert "烬" in plan.option.name
+    assert any(a.kind == "level" and "9" in a.text for a in plan.actions)
+    assert not any(a.kind == "buy" and "烬" in a.text for a in plan.actions)
+    assert any(a.kind == "buy" and "梅尔" in a.text for a in plan.actions)
+    assert not any(a.kind == "item" and "无尽之刃" in a.text for a in plan.actions)

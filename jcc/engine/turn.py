@@ -252,6 +252,9 @@ def _decide_shop(sd: SetData, state: GameState, opt: CompOption, plan: TurnPlan)
     """当前商店买哪些、备战席卖哪些。"""
     comp_units = {u.key for u in opt.card.units}
     goal_units = {g.key for g in opt.goals}
+    # 阵容需要的星级：追的目标用目标星级，其他阵容棋子用卡片星级；已经够了就不再买
+    want_star = {u.key: u.star for u in opt.card.units}
+    want_star.update({g.key: g.star for g in opt.goals})
     late = set(opt.playbook.late_adds) if opt.playbook else set()
     now = stage_index(state.stage)
     early = now < stage_index("3-1")
@@ -264,6 +267,9 @@ def _decide_shop(sd: SetData, state: GameState, opt: CompOption, plan: TurnPlan)
         c = sd.champions[key]
         have = state.owned_copies(sd, key)
         reason = None
+        enough = key in want_star and have >= sd.star_copies(want_star[key])
+        if enough and key not in late:
+            continue
         if key in goal_units:
             reason = "核心棋子"
         elif key in comp_units:
@@ -303,6 +309,9 @@ def _decide_items(sd: SetData, kn: Knowledge, state: GameState, opt: CompOption,
     carries = [opt.goals[0].key] + [p["unit"] for p in opt.card.guide.get("item_priority") or [] if p["unit"] != opt.goals[0].key]
     early = stage_index(state.stage) < stage_index("3-1")
     pool = list(comps)
+    held: dict[str, list[str]] = {}
+    for u in state.board + state.bench:
+        held.setdefault(u.key, []).extend(sd.item_key(i) or i for i in u.items)
 
     def take(key: str) -> bool:
         recipe = sd.items.get(key, {}).get("recipe") or []
@@ -324,7 +333,11 @@ def _decide_items(sd: SetData, kn: Knowledge, state: GameState, opt: CompOption,
                      for it, _, shrunk in kn.unit_item_stats(unit)
                      if shrunk < 0 and sd.items.get(it, {}).get("category") == "core"]
         for key, why in cands:
+            have = held.setdefault(unit, [])
+            if len(have) >= 3 or key in have:
+                continue  # 装备满了，或者已经带着这件
             if take(key):
+                have.append(key)
                 name = sd.items[key].get("name_zh") or key
                 plan.add("item", f"合 {name} 给 {sd.champions[unit].display}", why + _riot_detail(kn, unit, key))
     if pool and early and len(pool) >= 2:

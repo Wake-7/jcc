@@ -1,0 +1,28 @@
+{
+ "set": 19,
+ "stage": "5-1",
+ "level": 8,
+ "xp": 30,
+ "gold": 58,
+ "hp": 46,
+ "streak": 0,
+ "board": [
+  {"unit": "烬", "star": 2, "items": ["无尽之刃", "最后的轻语"]},
+  {"unit": "锤石", "star": 2, "items": ["石像鬼石板甲"]},
+  {"unit": "弗拉基米尔", "star": 1, "items": ["莫雷洛秘典"]},
+  {"unit": "加里奥", "star": 2},
+  {"unit": "奎桑提", "star": 2},
+  {"unit": "内瑟斯", "star": 2},
+  {"unit": "卢锡安", "star": 2},
+  {"unit": "梅尔", "star": 1}
+ ],
+ "bench": [
+  {"unit": "梅尔", "star": 1},
+  {"unit": "卡特琳娜", "star": 2}
+ ],
+ "shop": ["梅尔", "烬", "盖伦", "安妮", "伊泽瑞尔"],
+ "augments": ["经济学家", "音乐盛典", "升级咯！"],
+ "item_components": ["拳套", "暴风大剑"],
+ "unlocked": [],
+ "opponents": []
+}
