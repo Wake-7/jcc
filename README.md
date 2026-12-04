@@ -83,9 +83,15 @@ python tools/fetch_datatft_guides.py --set 19 --out data/s19/guides
 | 本回合操作 | `jcc/engine/turn.py` | 按运营剧本的步骤（没写回合的步骤用统计时间线定时机）决定升级、大 D / 慢 D / 存钱；D 牌命中率用精确计算；买卖牌、合装备 |
 | 海克斯 | `jcc/engine/__init__.py` | 三选一时对每个选项假设"拿了它"重新评估所有阵容，选拿了之后最好的 |
 | 奖励表 | `tools/fetch_maomi.py` → `data/s19/maomi_tables.json` | maomitft 的棱彩任务、真实伤害、卡牌大师、作弊码等奖励表和窃贼手套概率 |
+| 对局统计 | `tools/fetch_riot.py` → `data/s19/riot/matches.jsonl.gz` | Riot 官方 API 抓 KR 排位对局（终局棋子、星级、装备、等级、名次；不存玩家身份） |
+| 对局统计 | `tools/riot_stats.py` → `data/s19/stats/riot.json` | 汇总成棋子 × 星级、棋子 × 装备、终局等级、羁绊档位的名次统计；合装备时使用 |
 
 ```bash
 python -m jcc advise examples/state_2-1.json
+```
+
+```bash
+python -m jcc unit 阿萝拉
 ```
 
 ```bash
@@ -124,6 +130,16 @@ python tools/fetch_opgg.py --set 19 --out data/s19
 
 ```bash
 python tools/fetch_datatft.py --set 19 --out data/s19
+```
+
+Riot 对局统计（需要 Riot 开发者密钥，由网络代理加到请求头里，24 小时过期）：
+
+```bash
+python tools/fetch_riot.py --set 19 --matches 3000
+```
+
+```bash
+python tools/riot_stats.py --set 19
 ```
 
 运行测试：

@@ -162,6 +162,19 @@ class Knowledge:
     meta: dict
     comps: list[CompCard]
     augments: dict[str, AugmentInfo]
+    # Riot 排位对局统计（tools/riot_stats.py 生成，没有时为空）：units / items / unit_items / levels / traits
+    riot: dict = field(default_factory=dict)
+
+    def unit_item_stats(self, unit_key: str, min_n: int = 30) -> list[tuple[str, dict, float]]:
+        """某棋子带各件装备的 Riot 统计，按收缩后的名次差排序（越小越好）。
+
+        样本少的名次差不可靠，按 n / (n + 50) 收缩到 0。
+        """
+        out = []
+        for it, d in (self.riot.get("unit_items", {}).get(unit_key) or {}).items():
+            if d["n"] >= min_n:
+                out.append((it, d, d["delta"] * d["n"] / (d["n"] + 50)))
+        return sorted(out, key=lambda x: x[2])
 
     def comp(self, query: str) -> CompCard:
         """按 id、id 前缀、完整名字或名字片段查找。阵容名可能重名（同名不同打法），重名时报歧义。"""
@@ -223,4 +236,5 @@ def load_knowledge(set_number: int = 19, root: Path | None = None) -> Knowledge:
         )
     grades = {g["key"]: g["grade"] for g in read("augment_grades")}
     augments = {a["key"]: _tag_augment(sd, a, grades.get(a["key"])) for a in sd.augments.values()}
-    return Knowledge(sd=sd, meta=read("meta"), comps=comps, augments=augments)
+    riot = read("riot") if (d / "riot.json").exists() else {}
+    return Knowledge(sd=sd, meta=read("meta"), comps=comps, augments=augments, riot=riot)

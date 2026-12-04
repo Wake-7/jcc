@@ -7,6 +7,7 @@
     python -m jcc comps
     python -m jcc comp "迅击鼓手 雷克顿"
     python -m jcc augment 法师之环
+    python -m jcc unit 阿萝拉
     python -m jcc playbooks
     python -m jcc playbook 雷克顿专属强化
     python -m jcc advise examples/state_3-2.json
@@ -308,6 +309,29 @@ def cmd_advise(args) -> None:
             print(f"       攻略原文：{a.quote}")
 
 
+def cmd_unit(args) -> None:
+    kn = load_knowledge(args.set)
+    sd = kn.sd
+    c = sd.champion(args.name)
+    r = kn.riot
+    if not r:
+        sys.exit("没有 Riot 统计：先运行 tools/fetch_riot.py 和 tools/riot_stats.py")
+    print(f"{c.display}（{c.cost} 费）Riot 排位统计：{r['matches']} 场，{r['from']} – {r['to']}")
+    u = r["units"].get(c.key)
+    if not u:
+        print("样本太少")
+        return
+    print(f"出场 {u['n']} 次，平均名次 {u['avg']:.2f}，前四率 {u['top4']:.0%}")
+    for star, d in u["stars"].items():
+        print(f"  {star} 星：{d['n']} 次，平均名次 {d['avg']:.2f}，前四率 {d['top4']:.0%}")
+    rows = kn.unit_item_stats(c.key, args.min)
+    if rows:
+        print(f"装备（至少 {args.min} 次，按样本收缩后的名次差排序，负数 = 带了更好）：")
+        for it, d, shrunk in rows[: args.top]:
+            name = sd.items.get(it, {}).get("name_zh") or it
+            print(f"  {name}：{d['n']} 次，平均名次 {d['avg']:.2f}，差 {d['delta']:+.2f}（收缩后 {shrunk:+.2f}）")
+
+
 def main(argv: list[str] | None = None) -> None:
     ap = argparse.ArgumentParser(prog="python -m jcc", description="金铲铲 AI 工具（S19）")
     ap.add_argument("--set", type=int, default=19)
@@ -345,6 +369,12 @@ def main(argv: list[str] | None = None) -> None:
     p = sub.add_parser("augment", help="查看海克斯评级和标签")
     p.add_argument("name")
     p.set_defaults(func=cmd_augment)
+
+    p = sub.add_parser("unit", help="查看棋子的 Riot 排位统计（星级、装备）")
+    p.add_argument("name")
+    p.add_argument("--min", type=int, default=30, help="装备至少出现多少次")
+    p.add_argument("--top", type=int, default=12)
+    p.set_defaults(func=cmd_unit)
 
     p = sub.add_parser("playbooks", help="运营剧本列表（攻略抽取）")
     p.set_defaults(func=cmd_playbooks)

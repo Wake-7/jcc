@@ -288,6 +288,14 @@ def _decide_shop(sd: SetData, state: GameState, opt: CompOption, plan: TurnPlan)
             plan.add("sell", f"卖 {sd.champions[u.key].display}{u.star}星", "不在目标阵容里" + ("，备战席已满" if bench_full else ""))
 
 
+def _riot_detail(kn: Knowledge, unit: str, item: str) -> str:
+    d = (kn.riot.get("unit_items", {}).get(unit) or {}).get(item)
+    if not d or d["n"] < 30:
+        return ""
+    better = "好" if d["delta"] < 0 else "差"
+    return f"；Riot 排位 {d['n']} 次带它，平均名次 {d['avg']:.2f}（比不带{better} {abs(d['delta']):.2f}）"
+
+
 def _decide_items(sd: SetData, kn: Knowledge, state: GameState, opt: CompOption, plan: TurnPlan) -> None:
     comps = [sd.item_key(c) or c for c in state.item_components]
     if len(comps) < 2:
@@ -295,23 +303,46 @@ def _decide_items(sd: SetData, kn: Knowledge, state: GameState, opt: CompOption,
     carries = [opt.goals[0].key] + [p["unit"] for p in opt.card.guide.get("item_priority") or [] if p["unit"] != opt.goals[0].key]
     early = stage_index(state.stage) < stage_index("3-1")
     pool = list(comps)
+
+    def take(key: str) -> bool:
+        recipe = sd.items.get(key, {}).get("recipe") or []
+        if len(recipe) == 2 and all(pool.count(x) >= recipe.count(x) for x in recipe):
+            for x in recipe:
+                pool.remove(x)
+            return True
+        return False
+
     for unit in carries:
         prio = opt.card.item_priority(unit)
-        if not prio:
-            continue
-        for tier in ("core", "important"):
-            for it in prio[tier]:
-                recipe = sd.items.get(it["key"], {}).get("recipe") or []
-                if len(recipe) == 2 and all(pool.count(x) >= recipe.count(x) for x in recipe):
-                    for x in recipe:
-                        pool.remove(x)
-                    name = sd.items[it["key"]].get("name_zh") or it["key"]
-                    delta = it.get("delta")
-                    plan.add("item", f"合 {name} 给 {sd.champions[unit].display}",
-                             f"{'核心' if tier == 'core' else '重要'}装备" + (f"，名次提升 {delta:.2f}" if delta else ""))
+        if prio:
+            cands = [(it["key"], ("核心" if tier == "core" else "重要") + "装备"
+                      + (f"，名次提升 {it['delta']:.2f}" if it.get("delta") else ""))
+                     for tier in ("core", "important") for it in prio[tier]]
+        else:
+            # OP.GG 没给这个棋子的装备优先级：用 Riot 排位里带了更好的普通成装
+            cands = [(it, "Riot 排位统计里这个棋子带它名次更好")
+                     for it, _, shrunk in kn.unit_item_stats(unit)
+                     if shrunk < 0 and sd.items.get(it, {}).get("category") == "core"]
+        for key, why in cands:
+            if take(key):
+                name = sd.items[key].get("name_zh") or key
+                plan.add("item", f"合 {name} 给 {sd.champions[unit].display}", why + _riot_detail(kn, unit, key))
     if pool and early and len(pool) >= 2:
-        plan.add("note", "剩余散件：" + "、".join(sd.items[c].get("name_zh") or c for c in pool if c in sd.items),
-                 "前期能合出强力过渡装备也可以先合，打连胜")
+        names = "、".join(sd.items[c].get("name_zh") or c for c in pool if c in sd.items)
+        best = None
+        for key, d in (kn.riot.get("items") or {}).items():
+            it = sd.items.get(key, {})
+            recipe = it.get("recipe") or []
+            if it.get("category") != "core" or d["n"] < 50 or len(recipe) != 2:
+                continue
+            if all(pool.count(x) >= recipe.count(x) for x in recipe) and (best is None or d["avg"] < best[1]["avg"]):
+                best = (key, d)
+        if best:
+            plan.add("item", f"可以先合 {sd.items[best[0]].get('name_zh') or best[0]} 过渡",
+                     f"剩余散件 {names} 能合出的装备里，Riot 排位平均名次最好（{best[1]['avg']:.2f}，{best[1]['n']} 次）；"
+                     "前期合出强力装备打连胜，之后再给主 C")
+        else:
+            plan.add("note", "剩余散件：" + names, "前期能合出强力过渡装备也可以先合，打连胜")
 
 
 def _decide_augment(sd: SetData, kn: Knowledge, state: GameState, opt: CompOption, choices: list[str], plan: TurnPlan) -> None:
