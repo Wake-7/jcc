@@ -80,3 +80,11 @@ def test_late_fast9_no_overbuy_or_duplicate_item():
     assert not any(a.kind == "buy" and "烬" in a.text for a in plan.actions)
     assert any(a.kind == "buy" and "梅尔" in a.text for a in plan.actions)
     assert not any(a.kind == "item" and "无尽之刃" in a.text for a in plan.actions)
+
+
+def test_low_hp_rolls_to_stabilize():
+    # 4-2 只剩 22 血：要 D 牌稳血（保留不超过 10 金币），并说明三星目标这轮多半追不到
+    options, plan = advise(GameState.load("examples/state_4-2_lowhp.json", SD))
+    roll = [a for a in plan.actions if a.kind == "roll"]
+    assert roll and "保留 10" in roll[0].text and "稳血" in roll[0].detail
+    assert "雷克顿" in plan.option.name

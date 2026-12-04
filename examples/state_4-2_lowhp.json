@@ -1,0 +1,27 @@
+{
+ "set": 19,
+ "stage": "4-2",
+ "level": 7,
+ "xp": 4,
+ "gold": 34,
+ "hp": 22,
+ "streak": -3,
+ "board": [
+  {"unit": "雷克顿", "star": 2, "items": ["无尽之刃", "正义之手"]},
+  {"unit": "艾希", "star": 2, "items": ["鬼索的狂暴之刃"]},
+  {"unit": "贾克斯", "star": 2},
+  {"unit": "扎克", "star": 1},
+  {"unit": "加里奥", "star": 1},
+  {"unit": "内瑟斯", "star": 2},
+  {"unit": "卢锡安", "star": 1}
+ ],
+ "bench": [
+  {"unit": "雷克顿", "star": 1},
+  {"unit": "艾希", "star": 1},
+  {"unit": "贾克斯", "star": 1}
+ ],
+ "shop": ["雷克顿", "盖伦", "安妮", "伊泽瑞尔", "布隆"],
+ "augments": ["救生员值班中", "法师之环"],
+ "item_components": ["暴风大剑"],
+ "unlocked": []
+}

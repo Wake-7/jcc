@@ -1,0 +1,11 @@
+{
+  "id": "example_4-2_lowhp",
+  "source": "示例（和 tests/test_engine.py 的期望一致），待专家确认",
+  "state_file": "examples/state_4-2_lowhp.json",
+  "expect": {
+    "carry": "雷克顿",
+    "roll": "all_in",
+    "buy": ["雷克顿"],
+    "not_sell": ["雷克顿", "艾希"]
+  }
+}
