@@ -129,3 +129,15 @@ def test_fixed_count_roll_for_unlock():
     roll = [a for a in plan.actions if a.kind == "roll"]
     assert roll and roll[0].text == "刷新 4 次"
     assert not any("下回合再大 D" in a.text for a in plan.actions)
+
+
+def test_advise_json_output(capsys):
+    import json
+
+    from jcc.__main__ import main
+
+    main(["advise", "examples/state_4-1.json", "--json", "--top", "3"])
+    out = json.loads(capsys.readouterr().out)
+    assert "阿萝拉" in out["target"]["name"]
+    assert out["actions"] and {"kind", "text", "detail", "quote"} <= set(out["actions"][0])
+    assert len(out["options"]) == 3

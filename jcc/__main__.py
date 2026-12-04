@@ -289,6 +289,25 @@ def cmd_advise(args) -> None:
     state = GameState.load(args.state, sd)
     choices = args.augments or None
     options, plan = advise(state, choices, comp=args.comp)
+    if args.json:
+        import json
+
+        def opt_json(o):
+            return {"id": o.card.id, "name": o.name, "style": o.style_text, "score": round(o.score, 3),
+                    "base": round(o.base, 3), "p_reach": round(o.p_reach, 3),
+                    "goals": [{"unit": sd.champions[g.key].display, "star": g.star, "p": round(g.p, 3)} for g in o.goals],
+                    "adjustments": [{"why": k, "value": v} for k, v in o.adjustments],
+                    "playbook": o.playbook.name if o.playbook else None}
+
+        out = {
+            "state": {"stage": state.stage, "level": state.level, "gold": state.gold, "hp": state.hp},
+            "target": opt_json(plan.option),
+            "actions": [{"kind": a.kind, "text": a.text, "detail": a.detail, "quote": a.quote} for a in plan.actions],
+            "options": [opt_json(o) for o in options if o.excluded is None][: args.top],
+            "excluded": [{"name": o.name, "why": o.excluded} for o in options if o.excluded],
+        }
+        print(json.dumps(out, ensure_ascii=False, indent=1))
+        return
     print(f"局面：{state.stage}，{state.level} 级，{state.gold} 金币，{state.hp} 血")
     print("\n候选阵容（预期名次越小越好）：")
     shown = [o for o in options if o.excluded is None][: args.top]
@@ -437,6 +456,7 @@ def main(argv: list[str] | None = None) -> None:
     p.add_argument("--comp", help="指定目标阵容（名字或 id 前缀），不自动选择")
     p.add_argument("--top", type=int, default=5)
     p.add_argument("--quotes", action="store_true", help="附攻略原文")
+    p.add_argument("--json", action="store_true", help="输出 JSON（给其他程序用）")
     p.set_defaults(func=cmd_advise)
 
     args = ap.parse_args(argv)

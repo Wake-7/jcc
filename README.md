@@ -99,7 +99,7 @@ python -m jcc advise examples/state_4-1.json --quotes
 ```
 
 局面文件格式见 [docs/state-format.md](docs/state-format.md)。局面文件里写 `augment_choices`（或命令行 `--augments A B C`）会给出海克斯选择；`--comp` 指定目标阵容。
-每个候选阵容都列出了加减分的原因，方便核对。数据来源和缺口见 [docs/step3-data.md](docs/step3-data.md)。
+每个候选阵容都列出了加减分的原因，方便核对；加 `--json` 输出 JSON，方便接到其他程序。数据来源和缺口见 [docs/step3-data.md](docs/step3-data.md)。
 例子覆盖 2-1、3-2、4-1、4-2（低血量）、5-1（速 9）、6-1（冷门阵容）、6-2（10 级国风）。
 
 ## 进行中：第 4 步（验证）
