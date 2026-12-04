@@ -89,6 +89,6 @@
 - 海克斯三选一：对每个选项假设"拿了它"重新评估所有阵容，选"拿了之后最佳阵容的预期名次 − 0.1 × 评级分"最小的；
   专属海克斯只在最佳阵容用到那个英雄时才算评级分。
 - `python -m jcc advise STATE`：输出候选阵容（含加减分原因）和本回合每一步操作；`--json` 给其他程序用。
-- 可调的经验参数（验证题库 `--sweep` 扫描）：`SWITCH_COST`、`SWITCH_WEIGHT`、`REACH_SCALE`、`RIOT_BLEND`、`GRADE_WEIGHT`、`HP_DANGER`。
+- 可调的经验参数：`SWITCH_COST`、`SWITCH_WEIGHT_LATE`、`REACH_SCALE`、`RIOT_BLEND`、`GRADE_WEIGHT` 可以用验证题库 `--sweep` 扫描；`SWITCH_WEIGHT`、`HP_DANGER`（按阶段的表）直接改代码。
 
 待做：海克斯名次统计（等 OP.GG 开放，或金铲铲内部数据）；验证题库等专家答案（`validation/drafts/` 有 40 道草稿，见 `docs/validation.md`）。
