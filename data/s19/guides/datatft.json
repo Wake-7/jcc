@@ -1,0 +1,2972 @@
+{
+ "meta": {
+  "source": "https://www.datatft.com/ 热门阵容",
+  "set": 19,
+  "fetched_at": "2026-12-04T16:26:58+00:00",
+  "count": 35
+ },
+ "guides": [
+  {
+   "id": 16415,
+   "title": "合奏十七 娑娜",
+   "tier": "S",
+   "difficulty": 3,
+   "tags": [
+    "速升8级"
+   ],
+   "main_unit": "DA_Sona19",
+   "title_api": [
+    "DA_Sona19",
+    "DA_Collab19"
+   ],
+   "text": {
+    "core": "依靠三合奏补充经济和过渡，海克斯三经济速冲十人口解锁琴女，保留三合奏。琴女可以消化除青龙刀以外的所有输出装备，琴女选择kda羁绊减蓝条。（有40组合奏卡组，除标注flex固定弈子外，围绕每把合奏弈子构筑羁绊）",
+    "open": "开局有二到三合奏，有质量能过渡且拿到经济海克斯即可考虑玩这套阵容",
+    "early": "2阶段越早开出三合奏越好，如果合奏有解锁卡，解锁后能开五合奏就开五合奏，除青龙刀基本上所有输出装都可以合。",
+    "mid": "中期有经济海克斯就拿经济海克斯，如果血量不健康且合奏里有能构筑主流阵容的四费卡可迫降84。九级解锁史密奇后不D牌，存钱一波冲到10级解锁琴女。",
+    "final": "十级解锁琴女，把整体质量D到全员二星阵容即可大成。",
+    "tips": []
+   },
+   "equips": [
+    {
+     "unit": "DA_Sona19",
+     "builds": [
+      [
+       "DA_BlueBuff",
+       "DA_AdaptiveHelm",
+       "DA_GuinsoosRageblade"
+      ],
+      [
+       "DA_Artifact_ZhonyasParadox",
+       "DA_Artifact_EternalPact",
+       "DA_Artifact_LudensTempest"
+      ],
+      [
+       "DA_ArchangelsStaff",
+       "DA_RabadonsDeathcap",
+       "DA_HextechGunblade"
+      ]
+     ]
+    },
+    {
+     "unit": "DA_DrMundo19",
+     "builds": [
+      [
+       "DA_Crownguard",
+       "DA_WarmogsArmor",
+       "DA_GargoyleStoneplate"
+      ],
+      [
+       "DA_Artifact_MogulsMail",
+       "DA_Artifact_TheIndomitable",
+       "DA_Artifact_LightshieldCrest"
+      ],
+      [
+       "DA_SpiritVisage",
+       "DA_ProtectorsVow",
+       "DA_SteadfastHeart"
+      ]
+     ]
+    },
+    {
+     "unit": "DA_Mel19",
+     "builds": [
+      [
+       "DA_RedBuff",
+       "DA_VoidStaff",
+       "DA_SpearOfShojin"
+      ],
+      [
+       "DA_Artifact_BlightingJewel",
+       "DA_Artifact_EternalPact",
+       "DA_Artifact_Manazane"
+      ]
+     ]
+    }
+   ],
+   "conditions": "{\"filterOptionResults\":[{\"switchVal\":true,\"name\":\"娑娜\",\"id\":\"919037\",\"type\":\"hero\",\"levelValue\":\"任意\",\"key\":\"DA_Sona19\",\"equipValue\":\"3\"},{\"switchVal\":true,\"traitLevelText\":\"3\",\"traitLevelIdx\":\"0\",\"name\":\"合奏\",\"id\":\"DA_Collab19\",\"type\":\"trait\",\"levelValue\":\"任意\",\"key\":\"DA_Collab19\",\"equipValue\":\"任意\"},{\"switchVal\":true,\"name\":\"蒙多医生\",\"id\":\"919036\",\"type\":\"hero\",\"levelValue\":\"任意\",\"key\":\"DA_DrMundo19\",\"equipValue\":\"任意\"},{\"switchVal\":true,\"traitLevelText\":\"3\",\"traitLevelIdx\":\"0\",\"name\":\"K/DA\",\"id\":\"DA_KDA19\",\"type\":\"trait\",\"levelValue\":\"任意\",\"key\":\"DA_KDA19\",\"equipValue\":\"任意\"},{\"switchVal\":true,\"name\":\"蕾欧娜\",\"id\":\"919089\",\"type\":\"hero\",\"levelValue\":\"任意\",\"key\":\"DA_Leona19\",\"equipValue\":\"任意\"},{\"switchVal\":true,\"traitLevelText\":\"2\",\"traitLevelIdx\":\"0\",\"name\":\"经纪人\",\"id\":\"DA_Manager19\",\"type\":\"trait\",\"levelValue\":\"任意\",\"key\":\"DA_Manager19\",\"equipValue\":\"任意\"}],\"exclusionRewards\":false,\"exclusionDuplicateUnits\":false}",
+   "team_url": "https://www.datatft.com/team-builder/AViBUyClNDUDEVlFUk3BwCCBmNmWVVzZjU3BfBdBYbUl3BqBeBs%5Ek%7CoPCTqOqZButEtHqCAes19",
+   "early_team_url": "https://www.datatft.com/team-builder/CksIVhVdyWVvXWG%7CoPCTqOqZButEtHqCAes19",
+   "updated_at": "2026-12-02T21:49:11"
+  },
+  {
+   "id": 16351,
+   "title": "高能流行吉格斯",
+   "tier": "A",
+   "difficulty": 1,
+   "tags": [
+    "4/5级追三星"
+   ],
+   "main_unit": "DA_Ziggs19",
+   "title_api": [
+    "DA_Ziggs19",
+    "超流行乐"
+   ],
+   "text": {
+    "core": "以吉格斯 可酷伯 为核心的1费赌狗阵容。在5级慢D追吉格斯和可酷博三星，输出装优先给吉格斯。",
+    "open": "开局白嫖两星吉格斯且装备法系",
+    "early": "前期用手里的强势卡过渡，存利息，在选秀回合前d四次商店解锁芬妮，散件优先合吉格斯能用的输出装。",
+    "mid": "5级d到全员两星，卡30慢d，装备尽量全做打出强势期。",
+    "final": "吉格斯三星后升6级，补齐羁绊和前排，6级d芬妮露露和崔丝塔娜三星 ，即可上人口上高费卡。",
+    "tips": []
+   },
+   "equips": [
+    {
+     "unit": "DA_Ziggs19",
+     "builds": [
+      [
+       "DA_GuinsoosRageblade",
+       "DA_JeweledGauntlet",
+       "DA_StrikersFlail"
+      ],
+      [
+       "DA_Artifact_NavoriFlickerblade",
+       "DA_Artifact_StatikkShiv",
+       "DA_Artifact_GamblersBlade"
+      ],
+      [
+       "DA_HextechGunblade",
+       "DA_RabadonsDeathcap",
+       "DA_GiantSlayer"
+      ]
+     ]
+    },
+    {
+     "unit": "DA_Kobuko19",
+     "builds": [
+      [
+       "DA_GargoyleStoneplate",
+       "DA_SpiritVisage",
+       "DA_WarmogsArmor"
+      ],
+      [
+       "DA_Artifact_MogulsMail",
+       "DA_Artifact_VoidGauntlet",
+       "DA_Artifact_TheIndomitable"
+      ],
+      [
+       "DA_Crownguard",
+       "DA_DragonsClaw",
+       "DA_SteadfastHeart"
+      ]
+     ]
+    },
+    {
+     "unit": "DA_Teemo19",
+     "builds": [
+      [
+       "DA_Morellonomicon",
+       "DA_SpearOfShojin",
+       "DA_VoidStaff"
+      ]
+     ]
+    }
+   ],
+   "conditions": "{\"filterOptionResults\":[{\"switchVal\":true,\"type\":\"hero\",\"name\":\"吉格斯\",\"levelValue\":\"3+\",\"equipValue\":\"任意\",\"attackEquipValue\":\"2+\",\"id\":\"919115\",\"key\":\"DA_Ziggs19\"}],\"exclusionFilterOptionResults\":[],\"warnings\":[]}",
+   "team_url": "https://www.datatft.com/team-builder/DmS3BwBtCC*3JUyKViXUSYWN*3-1ZWr*3-1aUR3BfBYBobWL3BeBpCD*3-1%7CojoxoEoFpSsrsEpYqls19",
+   "early_team_url": "https://www.datatft.com/team-builder/DmS1BwYWNZWraURbWL%7CojoxoEoFpSsrsEpYqls19",
+   "updated_at": "2026-12-04T20:27:43"
+  },
+  {
+   "id": 16408,
+   "title": "拼多多阿狸梅尔",
+   "tier": "A",
+   "difficulty": 2,
+   "tags": [
+    "速升8级"
+   ],
+   "main_unit": "DA_Ahri19",
+   "title_api": [
+    "DA_19_Ahri",
+    "DA_Jazz19"
+   ],
+   "text": {
+    "core": "以阿狸和梅尔为核心，搭配爵士乐的高额增伤血量加成的常规四费运营阵容。",
+    "open": "开局法系装备居多，场面质量不足以走出大连胜玩到九五，可以选择玩这套阵容。",
+    "early": "二法师搭配任意前排组合过渡，装备能做尽量做。过渡不了留意三真实伤害或三合奏补充经济，选秀优先拿大棒眼泪。",
+    "mid": "4-1或4-2上8大搜两星梅尔、两星狐狸以及两星四费前排，蕾欧娜和盖伦哪个2用哪个当主坦，有容错养蒙多优先养。",
+    "final": "9级解锁史密奇换掉巴德，可补充芮尔、蒙多、豹女其一，能解锁洛优先补洛，如果拉到9级没钱开三爵士乐，阵容即可大成。",
+    "tips": []
+   },
+   "equips": [
+    {
+     "unit": "DA_DrMundo19",
+     "builds": [
+      [
+       "DA_Crownguard",
+       "DA_BrambleVest",
+       "DA_GargoyleStoneplate"
+      ],
+      [
+       "DA_Artifact_TheIndomitable",
+       "DA_Artifact_MogulsMail",
+       "DA_Artifact_LightshieldCrest"
+      ],
+      [
+       "DA_ProtectorsVow",
+       "DA_SteadfastHeart",
+       "DA_SpiritVisage"
+      ]
+     ]
+    },
+    {
+     "unit": "DA_Mel19",
+     "builds": [
+      [
+       "DA_VoidStaff",
+       "DA_SpearOfShojin",
+       "DA_Morellonomicon"
+      ],
+      [
+       "DA_Artifact_BlightingJewel",
+       "DA_Artifact_GamblersBlade",
+       "DA_Artifact_EternalPact"
+      ]
+     ]
+    },
+    {
+     "unit": "DA_Ahri19",
+     "builds": [
+      [
+       "DA_JeweledGauntlet",
+       "DA_SpearOfShojin",
+       "DA_StrikersFlail"
+      ],
+      [
+       "DA_Artifact_BlightingJewel",
+       "DA_Artifact_EternalPact",
+       "DA_Artifact_Manazane"
+      ],
+      [
+       "DA_ArchangelsStaff",
+       "DA_RabadonsDeathcap",
+       "DA_GiantSlayer"
+      ]
+     ]
+    }
+   ],
+   "conditions": "{\"filterOptionResults\":[{\"switchVal\":true,\"name\":\"阿狸\",\"id\":\"919103\",\"type\":\"hero\",\"levelValue\":\"2-\",\"key\":\"DA_19_Ahri\",\"equipValue\":\"3\"},{\"switchVal\":true,\"name\":\"梅尔\",\"id\":\"919800\",\"type\":\"hero\",\"levelValue\":\"2-\",\"key\":\"DA_Mel19\",\"equipValue\":\"任意\"},{\"switchVal\":true,\"traitLevelText\":\"2\",\"traitLevelIdx\":\"0\",\"name\":\"黑魔法师\",\"id\":\"DA_Arcanist19\",\"type\":\"trait\",\"levelValue\":\"任意\",\"key\":\"DA_Arcanist19\",\"equipValue\":\"任意\"}],\"exclusionRewards\":false,\"exclusionDuplicateUnits\":false}",
+   "team_url": "https://www.datatft.com/team-builder/DUk3BmBvBwHVlIlNJUDKUyLViZmWajU3BYBfBobVz3BpBYCD%7CpRACpEoFpBqZsEtEszs19",
+   "early_team_url": "https://www.datatft.com/team-builder/CUsDUBIVGJkrVWm%7CpRACpEoFpBqZsEtEszs19",
+   "updated_at": "2026-12-02T22:25:06"
+  },
+  {
+   "id": 16347,
+   "title": "爆梗重拳瑟提",
+   "tier": "A",
+   "difficulty": 2,
+   "tags": [
+    "4/5级追三星"
+   ],
+   "main_unit": "DA_Sett19",
+   "title_api": [
+    "DA_Sett19",
+    "DA_Heartsteel19"
+   ],
+   "text": {
+    "core": "拿到【爆梗重拳】强化后，瑟提变为物理战士，构筑以瑟提为核心的七心之钢1费赌狗阵容。",
+    "open": "野怪环节瑟提数量多，海克斯拿到 爆梗重拳 可以选择这套阵容。",
+    "early": "前期用常规的三心之钢两主唱过渡，装备能做的就做，选秀优先拿大剑。二阶段不能连胜也要多换怪。",
+    "mid": "3-1出野可以小抽一点，追瑟提的同时也要保留凯隐的数量，双战士c位作为四阶段前期的支撑点，前排可以选择俄洛伊或蜘蛛，哪个数量多追哪个。",
+    "final": "瑟提，凯隐三星后开始存钱，容错少可以在8级大抽两星永恩继承凯隐装备，抽到二星蕾欧娜直接继承主坦装备，可继续存钱寻求五费卡的上限。",
+    "tips": []
+   },
+   "equips": [
+    {
+     "unit": "DA_Sett19",
+     "builds": [
+      [
+       "DA_HandOfJustice",
+       "DA_InfinityEdge",
+       "DA_EdgeOfNight"
+      ],
+      [
+       "DA_Artifact_Mittens",
+       "DA_Artifact_InfinityForce",
+       "DA_Artifact_SilvermereDawn"
+      ],
+      [
+       "DA_SteraksGage",
+       "DA_TitansResolve",
+       "DA_Deathblade"
+      ]
+     ]
+    },
+    {
+     "unit": "DA_Kayn19",
+     "builds": [
+      [
+       "DA_InfinityEdge",
+       "DA_HandOfJustice",
+       "DA_SteraksGage"
+      ],
+      [
+       "DA_Artifact_Mittens",
+       "DA_Artifact_SilvermereDawn",
+       "DA_Artifact_GoldCollector"
+      ],
+      [
+       "DA_Bloodthirster",
+       "DA_TitansResolve",
+       "DA_EdgeOfNight"
+      ]
+     ]
+    },
+    {
+     "unit": "DA_Elise19",
+     "builds": [
+      [
+       "DA_Evenshroud",
+       "DA_SunfireCape",
+       "DA_GargoyleStoneplate"
+      ],
+      [
+       "DA_Artifact_MogulsMail",
+       "DA_Artifact_TheIndomitable",
+       "DA_Artifact_Hullcrusher"
+      ]
+     ]
+    }
+   ],
+   "conditions": "{\"filterOptionResults\":[{\"switchVal\":true,\"type\":\"hero\",\"name\":\"瑟提\",\"levelValue\":\"3+\",\"equipValue\":\"任意\",\"attackEquipValue\":\"2+\",\"id\":\"919875\",\"key\":\"DA_Sett19\"}],\"exclusionFilterOptionResults\":[],\"warnings\":[]}",
+   "team_url": "https://www.datatft.com/team-builder/DVI3CABxBw*3RlNTVlVixYmTakr3BuBcBZ*3-1bWl3BcBuBb*3-1%7CBOoupFCYrhCBrzszsws19",
+   "early_team_url": "https://www.datatft.com/team-builder/DVIOWlPkrVVd%7CBOoupFCYrhCBrzszsws19",
+   "updated_at": "2026-12-02T21:49:11"
+  },
+  {
+   "id": 16352,
+   "title": "kda妮蔻",
+   "tier": "A",
+   "difficulty": 2,
+   "tags": [
+    "4/5级追三星"
+   ],
+   "main_unit": "DA_Neeko19",
+   "title_api": [
+    "DA_Neeko19",
+    "DA_KDA19"
+   ],
+   "text": {
+    "core": "kda羁绊每提高一层会提供强大的战力，妮蔻完成击杀永久叠加法强，萨勒芬妮会在每回合结束后发棋子，棋子三星以及完成D牌任务后萨勒芬妮还会发更多奖励。",
+    "open": "野怪环节妮蔻数量多，法系装备多，或海克斯拿到数星星这种超强经济可定阵。",
+    "early": "前期前排莉莉娅搭配任意护卫，后排妮蔻搭配任意天才过渡，2阶段选秀前D四下解锁萨勒芬妮顺便看看能不能d到二星体系卡。",
+    "mid": "3-1出野后开始5级d妮蔻，尽量卡50利息，妮蔻三星以后上6级追古拉加斯三星，随口可上人口补充其他高费kda。选秀或海克斯有铲可拿，提升较大。如果萨勒芬妮数量少，可在4阶段换成其余KDA棋子，保证有更高的战力。",
+    "final": "凑齐其余KDA棋子星级，到达15星级后是质变。",
+    "tips": [
+     {
+      "id": 2482,
+      "labels": [
+       {
+        "id": "919147",
+        "type": "hero",
+        "key": "DA_Seraphine19_Indie"
+       }
+      ],
+      "description": "云铲差异：\n云顶萨勒芬妮玩家对战回合结束后发弈子，一个阶段发5次\n铲铲萨勒芬妮在野怪前一回合不计数，一个阶段发4次\n\n萨勒芬妮羁绊独立音乐人：战斗结束后，【萨勒芬妮】会吸引新粉丝，从而为你提供1个随机弈子",
+      "updateTime": "2026-12-04T14:55:21",
+      "comment": "",
+      "vipStatus": false,
+      "type": "unit",
+      "type2": 2,
+      "author": "云顶精神力"
+     },
+     {
+      "id": 2483,
+      "labels": [
+       {
+        "id": "919147",
+        "type": "hero",
+        "key": "DA_Seraphine19_Indie"
+       }
+      ],
+      "description": "云铲差异：\n云顶萨勒芬妮每个阶段发卡的费用有限制\n铲铲萨勒芬妮发弈子没有限制，每次发放的均值比云顶高\n\n萨勒芬妮羁绊独立音乐人：战斗结束后，【萨勒芬妮】会吸引新粉丝，从而为你提供1个随机弈子",
+      "updateTime": "2026-12-04T14:55:07",
+      "comment": "",
+      "vipStatus": false,
+      "type": "unit,trait",
+      "type2": 5,
+      "author": "云顶精神力"
+     },
+     {
+      "id": 2484,
+      "labels": [
+       {
+        "id": "919147",
+        "type": "hero",
+        "key": "DA_Seraphine19_Indie"
+       },
+       {
+        "levelStyle": 3,
+        "level": 1,
+        "id": "DA_Seraphine19_IndieTrait",
+        "type": "trait",
+        "key": "DA_Seraphine19_IndieTrait"
+       },
+       {
+        "levelStyle": 3,
+        "level": 1,
+        "id": "DA_Seraphine19_RisingStarTrait",
+        "type": "trait",
+        "key": "DA_Seraphine19_RisingStarTrait"
+       },
+       {
+        "levelStyle": 3,
+        "level": 1,
+        "id": "DA_Seraphine19_SuperstarTrait",
+        "type": "trait",
+        "key": "DA_Seraphine19_SuperstarTrait"
+       }
+      ],
+      "description": "云铲差异：\n云顶萨勒芬妮第四个三星弈子发放一个散件锻造器和5金币\n铲铲萨勒芬妮第四个三星弈子发放一个窃贼手套\n\n萨勒芬妮羁绊独立音乐人：当你将1个弈子升至3星时，她会成为“明日新星”，从而升级她的技能并为你带来专属订阅者奖励。\n在将4个弈子升到3星后，她会成为“超级巨星”！",
+      "updateTime": "2026-12-04T14:54:20",
+      "comment": "",
+      "vipStatus": false,
+      "type": "unit,trait",
+      "type2": 5,
+      "author": "云顶精神力"
+     }
+    ]
+   },
+   "equips": [
+    {
+     "unit": "DA_Neeko19",
+     "builds": [
+      [
+       "DA_JeweledGauntlet",
+       "DA_SpearOfShojin",
+       "DA_StrikersFlail"
+      ],
+      [
+       "DA_Artifact_Dawncore",
+       "DA_Artifact_LichBane",
+       "DA_Artifact_EternalPact"
+      ],
+      [
+       "DA_VoidStaff",
+       "DA_RabadonsDeathcap",
+       "DA_NashorsTooth"
+      ]
+     ]
+    },
+    {
+     "unit": "DA_SeraphineIndie19",
+     "builds": [
+      [
+       "DA_VoidStaff",
+       "DA_Morellonomicon",
+       "DA_KDA19_Emblem"
+      ],
+      [
+       "DA_BlueBuff",
+       "DA_JeweledGauntlet",
+       "DA_SpearOfShojin"
+      ]
+     ]
+    },
+    {
+     "unit": "DA_Gragas19",
+     "builds": [
+      [
+       "DA_GargoyleStoneplate",
+       "DA_GargoyleStoneplate",
+       "DA_WarmogsArmor"
+      ],
+      [
+       "DA_Artifact_MogulsMail",
+       "DA_Artifact_VoidGauntlet",
+       "DA_Artifact_LightshieldCrest"
+      ],
+      [
+       "DA_SteadfastHeart",
+       "DA_Crownguard",
+       "DA_WarmogsArmor"
+      ]
+     ]
+    }
+   ],
+   "conditions": "{\"filterOptionResults\":[{\"switchVal\":true,\"type\":\"hero\",\"name\":\"妮蔻\",\"levelValue\":\"3+\",\"equipValue\":\"任意\",\"attackEquipValue\":\"2+\",\"id\":\"919518\",\"key\":\"DA_Neeko19\"}],\"exclusionFilterOptionResults\":[],\"warnings\":[]}",
+   "team_url": "https://www.datatft.com/team-builder/DVb3BwBtCC*3JYlKUcLks*3MVlVdy3BpBYCD*3-1WWr3BoBYBf*3-1XmQ%7CoXrgrYtlsrpqCcAvpds19",
+   "early_team_url": "https://www.datatft.com/team-builder/DVbJksKVhVdyWWr%7CoXrgrYtlsrpqCcAvpds19",
+   "updated_at": "2026-12-02T21:49:11"
+  },
+  {
+   "id": 16362,
+   "title": "艾克玛尔扎哈",
+   "tier": "A",
+   "difficulty": 2,
+   "tags": [
+    "7/8级追三星"
+   ],
+   "main_unit": "DA_Malzahar19",
+   "title_api": [
+    "DA_Malzahar19",
+    "作曲人"
+   ],
+   "text": {
+    "core": "以玛尔扎哈为核心的3费赌狗阵容。在7级慢D追玛尔扎哈三星，输出装优先给玛尔扎哈。玛尔扎哈自带减抗，阵容不刚需虚空之杖",
+    "open": "开局拿到玛尔扎哈或无用大棒多可以考虑，前期多保留玛尔扎哈的数量。",
+    "early": "前期搭配低费主宰和天才过渡，尽量走连胜，存利息，散件优先合玛尔扎哈三神装",
+    "mid": "拉7D到全员2星，开始存钱卡利息慢D艾克蚂蚱三星。",
+    "final": "玛尔扎哈、艾克三星后再提升人口，补齐羁绊和前排，拉到9级可换掉拉克丝上纳什男爵。",
+    "tips": []
+   },
+   "equips": [
+    {
+     "unit": "DA_Malzahar19",
+     "builds": [
+      [
+       "DA_JeweledGauntlet",
+       "DA_RabadonsDeathcap",
+       "DA_StrikersFlail"
+      ],
+      [
+       "DA_Artifact_EternalPact",
+       "DA_Artifact_BlightingJewel",
+       "DA_Artifact_Dawncore"
+      ],
+      [
+       "DA_HextechGunblade",
+       "DA_GiantSlayer",
+       "DA_ArchangelsStaff"
+      ]
+     ]
+    },
+    {
+     "unit": "DA_Ekko19",
+     "builds": [
+      [
+       "DA_GargoyleStoneplate",
+       "DA_SpiritVisage",
+       "DA_WarmogsArmor"
+      ],
+      [
+       "DA_Artifact_TheIndomitable",
+       "DA_Artifact_MogulsMail",
+       "DA_Artifact_LightshieldCrest"
+      ],
+      [
+       "DA_Crownguard",
+       "DA_ProtectorsVow",
+       "DA_AdaptiveHelm"
+      ]
+     ]
+    },
+    {
+     "unit": "DA_Alune19",
+     "builds": [
+      [
+       "DA_Morellonomicon",
+       "DA_SpearOfShojin",
+       "DA_JeweledGauntlet"
+      ]
+     ]
+    }
+   ],
+   "conditions": "{\"filterOptionResults\":[{\"switchVal\":true,\"type\":\"hero\",\"name\":\"玛尔扎哈\",\"levelValue\":\"任意\",\"equipValue\":\"任意\",\"attackEquipValue\":\"2+\",\"id\":\"919090\",\"key\":\"DA_Malzahar19\"},{\"switchVal\":true,\"type\":\"hero\",\"name\":\"艾克\",\"levelValue\":\"任意\",\"equipValue\":\"任意\",\"attackEquipValue\":\"任意\",\"id\":\"919245\",\"key\":\"DA_Ekko19\"}],\"exclusionFilterOptionResults\":[],\"warnings\":[]}",
+   "team_url": "https://www.datatft.com/team-builder/DYl3BtBwCC*3QXtRVlVVvXdyYamamT3BoBYBp-1bVm3CDBpBk*3-1%7CoFoxokpXpqsFsEszqms19",
+   "early_team_url": "https://www.datatft.com/team-builder/DUsKUCZVvadybVm%7CoFoxokpXpqsFsEszqms19",
+   "updated_at": "2026-12-02T21:49:11"
+  },
+  {
+   "id": 16355,
+   "title": "雷克顿专属强化",
+   "tier": "A",
+   "difficulty": 2,
+   "tags": [
+    "6级追三星"
+   ],
+   "main_unit": "DA_Renekton19",
+   "title_api": [
+    "DA_Renekton19",
+    "海洋之歌"
+   ],
+   "text": {
+    "core": "拿到【救生员值班中】强化后，雷克顿变成物理战士，3阶段二星雷克顿前排输出配合二星艾希后排清场十分强势。",
+    "open": "第一个海克斯拿到【救生员值班中】强化后可玩这套阵容。",
+    "early": "前期三海之歌搭配两主唱或两主宰过渡，选秀优先拿暴风大剑或反曲之弓。",
+    "mid": "3-1拉6搜卡，搜到雷克顿和艾希双2星以后开始存钱慢D，4-1大搜一波找出雷克顿和艾希三星。",
+    "final": "2费双三后拉7，加里奥乌鸦可以选一个数量多的追三，数量如果都不可观，则拉8找龙女二星作为阵容主坦。9级可补泽丽，努努或功能性五费卡。",
+    "tips": []
+   },
+   "equips": [
+    {
+     "unit": "DA_Renekton19",
+     "builds": [
+      [
+       "DA_SteraksGage",
+       "DA_Bloodthirster",
+       "DA_InfinityEdge"
+      ],
+      [
+       "DA_Artifact_DeathsDefiance",
+       "DA_Artifact_HellfireHatchet",
+       "DA_Artifact_TitanicHydra"
+      ],
+      [
+       "DA_EdgeOfNight",
+       "DA_HandOfJustice",
+       "DA_Deathblade"
+      ]
+     ]
+    },
+    {
+     "unit": "DA_Swain19",
+     "builds": [
+      [
+       "DA_GargoyleStoneplate",
+       "DA_WarmogsArmor",
+       "DA_SpiritVisage"
+      ],
+      [
+       "DA_BrambleVest",
+       "DA_Crownguard",
+       "DA_SteadfastHeart"
+      ],
+      [
+       "DA_SunfireCape",
+       "DA_AdaptiveHelm",
+       "DA_ProtectorsVow"
+      ]
+     ]
+    },
+    {
+     "unit": "DA_Ashe19",
+     "builds": [
+      [
+       "DA_GuinsoosRageblade",
+       "DA_KrakensFury",
+       "DA_LastWhisper"
+      ],
+      [
+       "DA_Artifact_NavoriFlickerblade",
+       "DA_Artifact_GamblersBlade",
+       "DA_Artifact_GoldCollector"
+      ]
+     ]
+    }
+   ],
+   "conditions": "{\"filterOptionResults\":[{\"switchVal\":true,\"type\":\"hero\",\"name\":\"雷克顿\",\"levelValue\":\"3+\",\"equipValue\":\"任意\",\"attackEquipValue\":\"2+\",\"id\":\"919058\",\"key\":\"DA_Renekton19\"}],\"exclusionFilterOptionResults\":[],\"warnings\":[]}",
+   "team_url": "https://www.datatft.com/team-builder/DUy3BwBtCC*3HUDIVyOVG3BbBaBc*3-1QWmVUW3BeBhBj*3-1WcQ%7CBmoRrPqmprpMrzsVszs19",
+   "early_team_url": "https://www.datatft.com/team-builder/BUCCUsHkrPVGVWm%7CBmoRrPqmprpMrzsVszs19",
+   "updated_at": "2026-12-02T21:49:11"
+  },
+  {
+   "id": 16377,
+   "title": "爵士乐泽丽",
+   "tier": "A",
+   "difficulty": 3,
+   "tags": [
+    "速升8级"
+   ],
+   "main_unit": "DA_Zeri19",
+   "title_api": [
+    "DA_Zeri19",
+    "DA_Zeri19_UniqueTrait"
+   ],
+   "text": {
+    "core": "可以直接跳9的九五，依靠爵士乐的血量以及增伤能灵活变阵，泽丽技能全屏覆盖",
+    "open": "开局棋子质量较高，物理装多，拿到经济海克斯可考虑。",
+    "early": "前期用强势2星卡过渡，能用的装备全合尽量打连胜过渡，选秀优先拿暴风大剑。",
+    "mid": "大连胜可以接受四阶段扛着直接跳九，九级开8个羁绊解史密奇，然后d泽丽和蒙多的两星。不是大连胜可在8级小d一手稳稳血量，不推荐三经济连败速冲。",
+    "final": "泽丽和蒙多两星成型后，有经济可以继续上人口，补充优质的五费单卡。",
+    "tips": []
+   },
+   "equips": [
+    {
+     "unit": "DA_Zeri19",
+     "builds": [
+      [
+       "DA_InfinityEdge",
+       "DA_SpearOfShojin",
+       "DA_StrikersFlail"
+      ],
+      [
+       "DA_Artifact_GoldCollector",
+       "DA_Artifact_GamblersBlade",
+       "DA_Artifact_NavoriFlickerblade"
+      ],
+      [
+       "DA_LastWhisper",
+       "DA_RedBuff",
+       "DA_BlueBuff"
+      ]
+     ]
+    },
+    {
+     "unit": "DA_DrMundo19",
+     "builds": [
+      [
+       "DA_GargoyleStoneplate",
+       "DA_SpiritVisage",
+       "DA_WarmogsArmor"
+      ],
+      [
+       "DA_Artifact_MogulsMail",
+       "DA_Artifact_TheIndomitable",
+       "DA_Artifact_Hullcrusher"
+      ],
+      [
+       "DA_Crownguard",
+       "DA_DragonsClaw",
+       "DA_Evenshroud"
+      ]
+     ]
+    },
+    {
+     "unit": "DA_Nunu19",
+     "builds": [
+      [
+       "DA_VoidStaff",
+       "DA_Morellonomicon"
+      ],
+      [],
+      []
+     ]
+    },
+    {
+     "unit": "DA_Smeech19",
+     "builds": [
+      [
+       "DA_InfinityEdge",
+       "DA_EdgeOfNight",
+       "DA_SteraksGage"
+      ]
+     ]
+    }
+   ],
+   "conditions": "{\"filterOptionResults\":[{\"switchVal\":true,\"type\":\"hero\",\"name\":\"泽丽\",\"levelValue\":\"任意\",\"equipValue\":\"任意\",\"attackEquipValue\":\"2+\",\"id\":\"919221\",\"key\":\"DA_Zeri19\"}],\"exclusionFilterOptionResults\":[],\"warnings\":[]}",
+   "team_url": "https://www.datatft.com/team-builder/AVlBlNCUDDeGEUk3ByBtBwKUU1BoVcQamW3BcBZBbbYN3BcBYBj%7CoPodqZpRtHqSqisztDs19",
+   "early_team_url": "https://www.datatft.com/team-builder/DkrJVIVVdWWlXVD%7CoPodqZpRtHqSqisztDs19",
+   "updated_at": "2026-12-02T21:49:11"
+  },
+  {
+   "id": 16413,
+   "title": "牛头阿萝拉",
+   "tier": "A",
+   "difficulty": 2,
+   "tags": [
+    "速升8级"
+   ],
+   "main_unit": "DA_Aurora19",
+   "title_api": [
+    "DA_Aurora19",
+    "DA_Renegade19"
+   ],
+   "text": {
+    "core": "阿萝拉，派克，洛克都能打到敌方后排，牛头有大范围控制能晕到敌方C位。优先做阿萝拉装备，派克负责处决敌人，最好有夜刃更容易活到收尾，洛克捡破烂。牛头需对位敌方c位，左三右三站位，梅尔带功能装。",
+    "open": "开局法系装备居多，拿到经济海克斯即可玩这套阵容。",
+    "early": "野怪环节多留法系对子，天才或者法师谁2了用谁，前排用主唱主宰护卫都可以，能连胜尽量连胜，选秀优先拿大棒。",
+    "mid": "中期不能急着拉7解牛头，因为要凑够85金币解锁派克。最好的节奏是3-7拉7正好有85金币，牛头派克一起解锁。4-1开始大D，阿萝拉牛头双二即可攒钱上人口。",
+    "final": "牛头阿萝拉二星以后拉9，9级可补卡牌给阿萝拉牵线，可以补芮尔开两RNB,没钱可以补卢锡安开三爵士。把五费卡全D到二星阵容即可大成。",
+    "tips": []
+   },
+   "equips": [
+    {
+     "unit": "DA_Aurora19",
+     "builds": [
+      [
+       "DA_SpearOfShojin",
+       "DA_JeweledGauntlet",
+       "DA_RabadonsDeathcap"
+      ],
+      [
+       "DA_Artifact_EternalPact",
+       "DA_Artifact_Manazane",
+       "DA_Artifact_LudensTempest"
+      ],
+      [
+       "DA_BlueBuff",
+       "DA_StrikersFlail",
+       "DA_AdaptiveHelm"
+      ]
+     ]
+    },
+    {
+     "unit": "DA_Alistar19",
+     "builds": [
+      [
+       "DA_GargoyleStoneplate",
+       "DA_WarmogsArmor",
+       "DA_SpiritVisage"
+      ],
+      [
+       "DA_Artifact_TheIndomitable",
+       "DA_Artifact_HorizonFocus",
+       "DA_Artifact_AegisOfDawn"
+      ],
+      [
+       "DA_ProtectorsVow",
+       "DA_Crownguard",
+       "DA_AdaptiveHelm"
+      ]
+     ]
+    },
+    {
+     "unit": "DA_Pyke19",
+     "builds": [
+      [
+       "DA_SteraksGage",
+       "DA_EdgeOfNight",
+       "DA_Bloodthirster"
+      ],
+      [
+       "DA_Artifact_SilvermereDawn",
+       "DA_Artifact_GoldCollector",
+       "DA_Artifact_InfinityForce"
+      ]
+     ]
+    }
+   ],
+   "conditions": "{\"filterOptionResults\":[{\"switchVal\":true,\"name\":\"阿萝拉\",\"id\":\"919893\",\"type\":\"hero\",\"levelValue\":\"2-\",\"key\":\"DA_Aurora19\",\"equipValue\":\"3\"},{\"switchVal\":true,\"traitLevelText\":\"2\",\"traitLevelIdx\":\"0\",\"name\":\"混沌战士\",\"id\":\"DA_Renegade19\",\"type\":\"trait\",\"levelValue\":\"任意\",\"key\":\"DA_Renegade19\",\"equipValue\":\"任意\"},{\"switchVal\":true,\"name\":\"阿利斯塔\",\"id\":\"919012\",\"type\":\"hero\",\"levelValue\":\"2-\",\"key\":\"DA_Alistar19\",\"equipValue\":\"任意\"},{\"switchVal\":true,\"name\":\"派克\",\"id\":\"919555\",\"type\":\"hero\",\"levelValue\":\"2-\",\"key\":\"DA_Pyke19\",\"equipValue\":\"任意\"},{\"switchVal\":true,\"traitLevelText\":\"3\",\"traitLevelIdx\":\"0\",\"name\":\"摇滚乐\",\"id\":\"DA_DemonVision19\",\"type\":\"trait\",\"levelValue\":\"任意\",\"key\":\"DA_DemonVision19\",\"equipValue\":\"任意\"}],\"exclusionRewards\":false,\"exclusionDuplicateUnits\":false}",
+   "team_url": "https://www.datatft.com/team-builder/BUyCUDDjZEUM3BwBtCCKej3BaBbBZVcQXzCajU2BfBoblJ3BYBpBk%7CpEpRACswszoFpbCgAqs19",
+   "early_team_url": "https://www.datatft.com/team-builder/CVhDksVWGWdyXVv%7CpEpRACswszoFpbCgAqs19",
+   "updated_at": "2026-12-02T21:49:11"
+  },
+  {
+   "id": 16409,
+   "title": "爵士乐猫咪金克丝",
+   "tier": "A",
+   "difficulty": 2,
+   "tags": [
+    "速升8级"
+   ],
+   "main_unit": "DA_Jinx19",
+   "title_api": [
+    "DA_Yuumi19",
+    "DA_Jazz19"
+   ],
+   "text": {
+    "core": "以悠米金克丝梅尔三个C位为核心的常规八四拼多多阵容。",
+    "open": "法系装备开局，且拿到经济海克斯没办法玩九五就可以玩这套阵容。",
+    "early": "前期用三离子火花搭配两天才过渡，装备能做的直接做，选秀优先拿大棒，尽量连胜过渡。",
+    "mid": "7级把三件装备给到离子或制作人解锁金克丝，4-1开始大抽体系牌，抽到猫咪和龙女二星即可存钱上9。",
+    "final": "九级解锁史密奇，开出3爵士乐，抽到女枪二星可以替换掉卢锡安，五费卡全员二星阵容大成。",
+    "tips": []
+   },
+   "equips": [
+    {
+     "unit": "DA_Yuumi19",
+     "builds": [
+      [
+       "DA_BlueBuff",
+       "DA_JeweledGauntlet",
+       "DA_StrikersFlail"
+      ],
+      [
+       "DA_Artifact_LichBane",
+       "DA_Artifact_Dawncore",
+       "DA_Artifact_Manazane"
+      ],
+      [
+       "DA_VoidStaff",
+       "DA_SpearOfShojin",
+       "DA_ArchangelsStaff"
+      ]
+     ]
+    },
+    {
+     "unit": "DA_Shyvana19",
+     "builds": [
+      [
+       "DA_GargoyleStoneplate",
+       "DA_SpiritVisage",
+       "DA_WarmogsArmor"
+      ],
+      [
+       "DA_Artifact_ForbiddenIdol",
+       "DA_Artifact_MogulsMail",
+       "DA_Artifact_TheIndomitable"
+      ],
+      [
+       "DA_SteadfastHeart",
+       "DA_Crownguard",
+       "DA_ProtectorsVow"
+      ]
+     ]
+    },
+    {
+     "unit": "DA_Jinx19",
+     "builds": [
+      [
+       "DA_InfinityEdge",
+       "DA_GuinsoosRageblade",
+       "DA_LastWhisper"
+      ],
+      [
+       "DA_Artifact_GoldCollector",
+       "DA_Artifact_Fishbones",
+       "DA_Artifact_GamblersBlade"
+      ]
+     ]
+    }
+   ],
+   "conditions": "{\"filterOptionResults\":[{\"switchVal\":true,\"name\":\"悠米\",\"id\":\"919350\",\"type\":\"hero\",\"levelValue\":\"2-\",\"key\":\"DA_Yuumi19\",\"equipValue\":\"3\"},{\"switchVal\":true,\"name\":\"金克丝\",\"id\":\"919222\",\"type\":\"hero\",\"levelValue\":\"2-\",\"key\":\"DA_Jinx19\",\"equipValue\":\"任意\"},{\"switchVal\":true,\"traitLevelText\":\"2\",\"traitLevelIdx\":\"0\",\"name\":\"酷炫节拍\",\"id\":\"DA_Illbeats19\",\"type\":\"trait\",\"levelValue\":\"任意\",\"key\":\"DA_Illbeats19\",\"equipValue\":\"任意\"},{\"switchVal\":true,\"traitLevelText\":\"2\",\"traitLevelIdx\":\"0\",\"name\":\"炫音返场\",\"id\":\"DA_Encore19\",\"type\":\"trait\",\"levelValue\":\"任意\",\"key\":\"DA_Encore19\",\"equipValue\":\"任意\"},{\"switchVal\":true,\"name\":\"希瓦娜\",\"id\":\"919102\",\"type\":\"hero\",\"levelValue\":\"2-\",\"key\":\"DA_Shyvana19\",\"equipValue\":\"任意\"},{\"switchVal\":true,\"traitLevelText\":\"3\",\"traitLevelIdx\":\"0\",\"name\":\"离子火花\",\"id\":\"DA_IonicSpark19\",\"type\":\"trait\",\"levelValue\":\"任意\",\"key\":\"DA_IonicSpark19\",\"equipValue\":\"任意\"}],\"exclusionRewards\":false,\"exclusionDuplicateUnits\":false}",
+   "team_url": "https://www.datatft.com/team-builder/DVy3CCBwBtJUDKUBLXtVam3BqBpCDWjU1BfXmWaYO3BcBeBjbYc%7CpRACpEoFpBqZsEtEszs19",
+   "early_team_url": "https://www.datatft.com/team-builder/DVIJkrKUBVVvWdy%7CpRACpEoFpBqZsEtEszs19",
+   "updated_at": "2026-12-02T21:49:11"
+  },
+  {
+   "id": 16350,
+   "title": "凯南强化",
+   "tier": "A",
+   "difficulty": 2,
+   "tags": [
+    "4/5级追三星"
+   ],
+   "main_unit": "DA_Kennen19",
+   "title_api": [
+    "DA_Kennen19",
+    "DA_TrueDamage19"
+   ],
+   "text": {
+    "core": "拿到凯南专属强化后，变成一个魔法刺客，击杀可永久叠加真伤，后期伤害越打越高。",
+    "open": "野怪凯南数量多且拿到凯南专属强化。",
+    "early": "两护卫搭配任意羁绊过渡，有质量能换怪就可以，选秀优先拿拳套大棒。",
+    "mid": "3-1出野d到整体两星，凯南数量多可以多d一点，随后卡50慢d内瑟斯与凯南三星。",
+    "final": "凯南三星后再提升人口，上8找出一张蕾欧娜，随后上9补出二星五费阵容大成。",
+    "tips": []
+   },
+   "equips": [
+    {
+     "unit": "DA_Kennen19",
+     "builds": [
+      [
+       "DA_EdgeOfNight",
+       "DA_HandOfJustice",
+       "DA_JeweledGauntlet"
+      ],
+      [
+       "DA_Artifact_SeekersArmguard",
+       "DA_Artifact_ZhonyasParadox",
+       "DA_RabadonsDeathcap"
+      ],
+      [
+       "DA_HextechGunblade",
+       "DA_Bloodthirster",
+       "DA_NashorsTooth"
+      ]
+     ]
+    },
+    {
+     "unit": "DA_Nasus19",
+     "builds": [
+      [
+       "DA_SunfireCape",
+       "DA_IonicSpark",
+       "DA_WarmogsArmor"
+      ],
+      [
+       "DA_Artifact_LightshieldCrest",
+       "DA_Item_Artifact_TalismanOfAscension",
+       "DA_Artifact_MogulsMail"
+      ],
+      [
+       "DA_TitansResolve",
+       "DA_Crownguard",
+       "DA_SpiritVisage"
+      ]
+     ]
+    },
+    {
+     "unit": "DA_Jax19",
+     "builds": [
+      [
+       "DA_Bloodthirster",
+       "DA_SpearOfShojin",
+       "DA_TitansResolve"
+      ],
+      [
+       "DA_Artifact_LichBane",
+       "DA_Artifact_Dawncore",
+       "DA_Artifact_WitsEnd"
+      ]
+     ]
+    }
+   ],
+   "conditions": "{\"filterOptionResults\":[{\"switchVal\":true,\"type\":\"hero\",\"name\":\"凯南\",\"levelValue\":\"3+\",\"equipValue\":\"任意\",\"attackEquipValue\":\"2+\",\"id\":\"919085\",\"key\":\"DA_Kennen19\"}],\"exclusionFilterOptionResults\":[],\"warnings\":[]}",
+   "team_url": "https://www.datatft.com/team-builder/BVX3CCBxBn*3CYlDksEVlGlNHVh3BpBZBu*3-1OUY3BaBYBg*3-1VYb%7CCMoEoIrhrYrOsBsEszs19",
+   "early_team_url": "https://www.datatft.com/team-builder/DksPVhQWGVdyWVv%7CCMoEoIrhrYrOsBsEszs19",
+   "updated_at": "2026-12-02T21:49:11"
+  },
+  {
+   "id": 16416,
+   "title": "冰甲专属 俄洛伊",
+   "tier": "A",
+   "difficulty": 2,
+   "tags": [
+    "6/7级追三星"
+   ],
+   "main_unit": "DA_Illaoi19",
+   "title_api": [
+    "DA_Trickshot19",
+    "DA_Samira19",
+    "DA_Illaoi19"
+   ],
+   "text": {
+    "core": "常规二费赌狗阵容，俄洛伊释放技能能够叠加声望，叠满185可获得金币，能够帮助阵容快速成型且上人口补充高费提升上限，叠满声望还能获得15%伤害减免.",
+    "open": "开局有圣盾使的誓约专属海克斯《承诺之护》必拿，能够让俄洛伊快速叠加声望滚雪球发育经济，且有不俗过渡能力。",
+    "early": "俄洛伊搭配任意主唱作为前排，纳尔带装备解锁莎弥拉开两花式射手过渡，选秀优先拿暴风之剑。",
+    "mid": "3-2拉6级开始抽卡，D到俄洛伊莎弥拉双两星存钱慢d，6级补出琪亚娜进一步发育，再补古典乐羁绊以便解锁锤石，卡利息慢d三星，连胜过程观察外面过强可多d提升质量，阵容经济来源很多。",
+    "final": "莎弥拉俄洛伊双三星拉人口，把其余主唱换成锤石，纳尔换成薇恩补德莱文，顺便85金币解锁派克负责斩杀。存钱上9补出二星崔斯特阵容即可大成。",
+    "tips": []
+   },
+   "equips": [
+    {
+     "unit": "DA_Illaoi19",
+     "builds": [
+      [
+       "DA_ProtectorsVow",
+       "DA_GargoyleStoneplate",
+       "DA_SpiritVisage"
+      ],
+      [
+       "DA_Artifact_TheIndomitable",
+       "DA_Artifact_MogulsMail",
+       "DA_Artifact_LightshieldCrest"
+      ],
+      [
+       "DA_SunfireCape",
+       "DA_BrambleVest",
+       "DA_DragonsClaw"
+      ]
+     ]
+    },
+    {
+     "unit": "DA_Samira19",
+     "builds": [
+      [
+       "DA_SpearOfShojin",
+       "DA_LastWhisper",
+       "DA_Deathblade"
+      ],
+      [
+       "DA_Artifact_GoldCollector",
+       "DA_StrikersFlail",
+       "DA_InfinityEdge"
+      ]
+     ]
+    },
+    {
+     "unit": "DA_Qiyana19",
+     "builds": [
+      [
+       "DA_EdgeOfNight",
+       "DA_HandOfJustice",
+       "DA_HandOfJustice"
+      ],
+      [
+       "DA_Artifact_Mittens",
+       "DA_Artifact_GoldCollector",
+       "DA_Artifact_DeathsDefiance"
+      ],
+      [
+       "DA_SteraksGage",
+       "DA_Bloodthirster",
+       "DA_StrikersFlail"
+      ]
+     ]
+    }
+   ],
+   "conditions": "{\"filterOptionResults\":[{\"switchVal\":true,\"name\":\"俄洛伊\",\"id\":\"919420\",\"type\":\"hero\",\"levelValue\":\"3\",\"key\":\"DA_Illaoi19\",\"equipValue\":\"3\"},{\"switchVal\":true,\"name\":\"莎弥拉\",\"id\":\"919360\",\"type\":\"hero\",\"levelValue\":\"3\",\"key\":\"DA_Samira19\",\"equipValue\":\"3\"},{\"switchVal\":true,\"traitLevelText\":\"2\",\"traitLevelIdx\":\"0\",\"name\":\"非主流\",\"id\":\"DA_Renegade19\",\"type\":\"trait\",\"levelValue\":\"任意\",\"key\":\"DA_Renegade19\",\"equipValue\":\"任意\"},{\"switchVal\":true,\"traitLevelText\":\"4\",\"traitLevelIdx\":\"2\",\"name\":\"花式射手\",\"id\":\"DA_Trickshot19\",\"type\":\"trait\",\"levelValue\":\"任意\",\"key\":\"DA_Trickshot19\",\"equipValue\":\"任意\"},{\"switchVal\":true,\"traitLevelText\":\"2\",\"traitLevelIdx\":\"0\",\"name\":\"主唱\",\"id\":\"DA_Frontman19\",\"type\":\"trait\",\"levelValue\":\"任意\",\"key\":\"DA_Frontman19\",\"equipValue\":\"任意\"},{\"switchVal\":true,\"traitLevelText\":\"2\",\"traitLevelIdx\":\"0\",\"name\":\"古典乐\",\"id\":\"DA_Virtuosos19\",\"type\":\"trait\",\"levelValue\":\"任意\",\"key\":\"DA_Virtuosos19\",\"equipValue\":\"任意\"},{\"switchVal\":true,\"name\":\"奇亚娜\",\"id\":\"919246\",\"type\":\"hero\",\"levelValue\":\"任意\",\"key\":\"DA_Qiyana19\",\"equipValue\":\"任意\"}],\"exclusionRewards\":false,\"exclusionDuplicateUnits\":false}",
+   "team_url": "https://www.datatft.com/team-builder/DcE3BrBwBt*3JbwOYm3BZBuBu*3-1QejVaw3BYBjBV*3-1WUEaVPbWP%7CpbrgshtSszrzoyByqMs19",
+   "early_team_url": "https://www.datatft.com/team-builder/DcEJkrPYmVWuWaw%7CpbrgshtSszrzoyByqMs19",
+   "updated_at": "2026-12-04T14:47:46"
+  },
+  {
+   "id": 16414,
+   "title": "爵士乐薇恩",
+   "tier": "B",
+   "difficulty": 2,
+   "tags": [
+    "速升8级"
+   ],
+   "main_unit": "DA_Vayne19",
+   "title_api": [
+    "DA_Vayne19",
+    "DA_DemonVision19",
+    "DA_Jazz19"
+   ],
+   "text": {
+    "core": "以薇恩为核心的常规四费阵容，薇恩负责点杀，阿萝拉能打到敌方后排，派克负责快速斩杀收割。阵容多个输出位，保证经济情况下尽量多拿装备海克斯。",
+    "open": "野怪爆出羊刀可直接选择这套阵容，海克斯尽量第一个拿经济，剩下一装备，一战力，经济保证下限，装备战力保证上限。",
+    "early": "前期先用任意三恶魔或三五杀过渡，三恶魔召唤剑魔多一个单位很容易打出连胜，选秀优先拿攻速和大剑，法系装备开法爆帽子也可以准备阿萝拉装备。",
+    "mid": "三阶段中期不要着急拉7解锁薇恩，存够85金币七级把派克和薇恩一同解锁，随后拉8D牌，做吸血鬼解锁任务。阵容不刚需4费坦克，主要依靠爆杀，主c装备齐全尽量给派克做一个保命装让他稳定全场收割。",
+    "final": "拉到9级上永恩或凯隐凑够九个羁绊解锁史密奇，卡牌或芮尔二星也可以下掉卡米尔换上去，五费卡全二星阵容即大成。",
+    "tips": []
+   },
+   "equips": [
+    {
+     "unit": "DA_Vayne19",
+     "builds": [
+      [
+       "DA_GuinsoosRageblade",
+       "DA_LastWhisper",
+       "DA_KrakensFury"
+      ],
+      [
+       "DA_Artifact_GamblersBlade",
+       "DA_Artifact_NavoriFlickerblade",
+       "DA_Artifact_GoldCollector"
+      ],
+      [
+       "DA_RedBuff",
+       "DA_GiantSlayer",
+       "DA_Quicksilver"
+      ]
+     ]
+    },
+    {
+     "unit": "DA_Swain19",
+     "builds": [
+      [
+       "DA_Crownguard",
+       "DA_ProtectorsVow",
+       "DA_SpiritVisage"
+      ],
+      [
+       "DA_Artifact_TheIndomitable",
+       "DA_Artifact_AegisOfDawn",
+       "DA_Artifact_AegisOfDusk"
+      ],
+      [
+       "DA_WarmogsArmor",
+       "DA_SteadfastHeart",
+       "DA_AdaptiveHelm"
+      ]
+     ]
+    },
+    {
+     "unit": "DA_Pyke19",
+     "builds": [
+      [
+       "DA_EdgeOfNight",
+       "DA_HandOfJustice",
+       "DA_SteraksGage"
+      ]
+     ]
+    },
+    {
+     "unit": "DA_Aurora19",
+     "builds": [
+      [
+       "DA_Morellonomicon",
+       "DA_BlueBuff",
+       "DA_RabadonsDeathcap"
+      ]
+     ]
+    }
+   ],
+   "conditions": "{\"filterOptionResults\":[{\"switchVal\":true,\"traitLevelText\":\"2+\",\"traitLevelIdx\":\"0,1,2\",\"name\":\"迅捷射手\",\"id\":\"DA_Trickshot19\",\"type\":\"trait\",\"levelValue\":\"任意\",\"key\":\"DA_Trickshot19\",\"equipValue\":\"任意\"},{\"switchVal\":true,\"traitLevelText\":\"2+\",\"traitLevelIdx\":\"0,1,2\",\"name\":\"爵士乐\",\"id\":\"DA_Jazz19\",\"type\":\"trait\",\"levelValue\":\"任意\",\"key\":\"DA_Jazz19\",\"equipValue\":\"任意\"},{\"switchVal\":true,\"name\":\"派克\",\"id\":\"919555\",\"type\":\"hero\",\"levelValue\":\"任意\",\"key\":\"DA_Pyke19\",\"equipValue\":\"任意\"},{\"switchVal\":true,\"name\":\"薇恩\",\"id\":\"919067\",\"type\":\"hero\",\"levelValue\":\"2-\",\"key\":\"DA_Vayne19\",\"equipValue\":\"3\"},{\"switchVal\":true,\"name\":\"斯维因\",\"id\":\"919050\",\"type\":\"hero\",\"levelValue\":\"任意\",\"key\":\"DA_Swain19\",\"equipValue\":\"任意\"},{\"switchVal\":true,\"traitLevelText\":\"3+\",\"traitLevelIdx\":\"0,1,2,3\",\"name\":\"摇滚乐\",\"id\":\"DA_DemonVision19\",\"type\":\"trait\",\"levelValue\":\"任意\",\"key\":\"DA_DemonVision19\",\"equipValue\":\"任意\"}],\"exclusionRewards\":false,\"exclusionDuplicateUnits\":false}",
+   "team_url": "https://www.datatft.com/team-builder/CUy3BrBtBmDzCEUDJej3BbBZBuVVP3BeBjBhWlJ3BoBqBkXawYXIZUIamW%7CpRACpEoFqZtEszsloIs19",
+   "early_team_url": "https://www.datatft.com/team-builder/CUsDUCOzCPXIQWlVWG%7CpRACpEoFqZtEszsloIs19",
+   "updated_at": "2026-12-02T21:49:11"
+  },
+  {
+   "id": 16369,
+   "title": "七摇滚薇恩",
+   "tier": "B",
+   "difficulty": 2,
+   "tags": [
+    "速升8级"
+   ],
+   "main_unit": "DA_Vayne19",
+   "title_api": [
+    "DA_Vayne19",
+    "摇滚乐"
+   ],
+   "text": {
+    "core": "以薇恩和派克为主C的摇滚乐4费运营阵容，前期保血，快速上8级找薇恩或派克，输出装优先给薇恩或派克。",
+    "open": "起手羊刀或有经济海克斯时选择完这套阵容。",
+    "early": "前期物理棋子随意搭配过渡，慢慢转变成摇滚乐的过渡板子方便解锁薇恩，选秀优先拿攻速大剑。",
+    "mid": "3阶段不要着急升7级，存钱多换怪。保证3-7拉7解锁薇恩，有85块解锁派克，4-1大d，主宰和主唱任意4费二星，薇恩二星即可存钱上9。",
+    "final": "九级找出二星派克和二星卡牌阵容大成。",
+    "tips": []
+   },
+   "equips": [
+    {
+     "unit": "DA_Shyvana19",
+     "builds": [
+      [
+       "DA_GargoyleStoneplate",
+       "DA_SpiritVisage",
+       "DA_WarmogsArmor"
+      ],
+      [
+       "DA_Artifact_MogulsMail",
+       "DA_Artifact_LightshieldCrest",
+       "DA_Artifact_TheIndomitable"
+      ],
+      [
+       "DA_Crownguard",
+       "DA_SunfireCape",
+       "DA_ProtectorsVow"
+      ]
+     ]
+    },
+    {
+     "unit": "DA_Vayne19",
+     "builds": [
+      [
+       "DA_GuinsoosRageblade",
+       "DA_KrakensFury",
+       "DA_LastWhisper"
+      ],
+      [
+       "DA_Artifact_GoldCollector",
+       "DA_Artifact_GamblersBlade",
+       "DA_Artifact_NavoriFlickerblade"
+      ],
+      [
+       "DA_InfinityEdge",
+       "DA_GiantSlayer",
+       "DA_Deathblade"
+      ]
+     ]
+    },
+    {
+     "unit": "DA_Pyke19",
+     "builds": [
+      [
+       "DA_EdgeOfNight",
+       "DA_HandOfJustice",
+       "DA_InfinityEdge"
+      ],
+      [
+       "DA_Artifact_DeathsDefiance",
+       "DA_Artifact_GoldCollector",
+       "DA_Artifact_InfinityForce"
+      ]
+     ]
+    }
+   ],
+   "conditions": "{\"filterOptionResults\":[{\"switchVal\":true,\"conditionVal\":false,\"type\":\"hero\",\"name\":\"薇恩\",\"levelValue\":\"任意\",\"equipValue\":\"任意\",\"attackEquipValue\":\"2+\",\"id\":\"919067\",\"key\":\"DA_Vayne19\"},{\"switchVal\":true,\"conditionVal\":false,\"type\":\"hero\",\"name\":\"派克\",\"levelValue\":\"任意\",\"equipValue\":\"任意\",\"attackEquipValue\":\"2+\",\"id\":\"919555\",\"key\":\"DA_Pyke19\"},{\"switchVal\":true,\"conditionVal\":false,\"type\":\"hero\",\"name\":\"洛克\",\"levelValue\":\"任意\",\"equipValue\":\"任意\",\"attackEquipValue\":\"2+\",\"id\":\"919805\",\"key\":\"DA_Locke19\"},{\"switchVal\":true,\"type\":\"trait\",\"name\":\"摇滚乐\",\"levelValue\":\"任意\",\"equipValue\":\"任意\",\"traitLevelText\":\"4+\",\"id\":\"DA_DemonVision19\",\"key\":\"DA_DemonVision19\",\"traitLevelIdx\":\"1,2,3\"}],\"exclusionFilterOptionResults\":[],\"warnings\":[]}",
+   "team_url": "https://www.datatft.com/team-builder/DVy3CCBtBwMzCQUCRUySXITej3BcBuBZUjZZUEaWGbVP3BjBhBe%7CpEpRoRpFqmACszslsfs19",
+   "early_team_url": "https://www.datatft.com/team-builder/AzCCUCIUsPXIQWlVWG%7CpEpRoRpFqmACszslsfs19",
+   "updated_at": "2026-12-02T21:49:11"
+  },
+  {
+   "id": 16348,
+   "title": "莉莉娅强化",
+   "tier": "B",
+   "difficulty": 2,
+   "tags": [
+    "4/5级追三星"
+   ],
+   "main_unit": "DA_Lillia19",
+   "title_api": [
+    "DA_Lillia19",
+    "DA_KDA19"
+   ],
+   "text": {
+    "core": "拿到 我又蹦又唱 强化后，莉莉娅变成魔法战士，以莉莉娅为核心构筑高kda阵容，15星级是质变。",
+    "open": "开局莉莉娅数量多，第一个海克斯拿到莉莉娅专属即可玩这套阵容。",
+    "early": "前期用莉莉娅搭配三kda，任意两护卫过渡，2阶段选秀之前可以d萨勒芬妮，选秀优先拿大棒眼泪。",
+    "mid": "3-1在4级d牌，莉莉娅数量多可以多d一点，数量少d到二星停手，攒50块慢d。莉莉娅三星后拉6d三星酒桶。",
+    "final": "莉莉娅三星酒桶三相后再提升人口，补齐羁绊和前排，攒钱拉人口凑齐15星级kda阵容质变。",
+    "tips": []
+   },
+   "equips": [
+    {
+     "unit": "DA_Gragas19",
+     "builds": [
+      [
+       "DA_WarmogsArmor",
+       "DA_GargoyleStoneplate",
+       "DA_SpiritVisage"
+      ],
+      [
+       "DA_Artifact_TheIndomitable",
+       "DA_Artifact_LightshieldCrest",
+       "DA_Artifact_MogulsMail"
+      ],
+      [
+       "DA_Crownguard",
+       "DA_SteadfastHeart",
+       "DA_ProtectorsVow"
+      ]
+     ]
+    },
+    {
+     "unit": "DA_Neeko19",
+     "builds": [
+      [
+       "DA_SpearOfShojin",
+       "DA_Morellonomicon",
+       "DA_VoidStaff"
+      ],
+      [
+       "DA_Artifact_Dawncore",
+       "DA_Artifact_EternalPact",
+       "DA_Artifact_Manazane"
+      ],
+      [
+       "DA_NashorsTooth",
+       "DA_JeweledGauntlet",
+       "DA_StrikersFlail"
+      ]
+     ]
+    },
+    {
+     "unit": "DA_Lillia19",
+     "builds": [
+      [
+       "DA_ArchangelsStaff",
+       "DA_Bloodthirster",
+       "DA_TitansResolve"
+      ],
+      [
+       "DA_JeweledGauntlet",
+       "DA_HandOfJustice",
+       "DA_Crownguard"
+      ],
+      []
+     ]
+    }
+   ],
+   "conditions": "{\"filterOptionResults\":[{\"switchVal\":true,\"type\":\"hero\",\"name\":\"莉莉娅\",\"levelValue\":\"3+\",\"equipValue\":\"任意\",\"attackEquipValue\":\"2+\",\"id\":\"919876\",\"key\":\"DA_Lillia19\"}],\"exclusionFilterOptionResults\":[],\"warnings\":[]}",
+   "team_url": "https://www.datatft.com/team-builder/DVb3BwBtCC*3Oks3BlBgBa*3-1PYlQVlRUcSmQVdy3BfBoBY*3-1WWp%7CBXpMoXpcrYrhszsVsws19",
+   "early_team_url": "https://www.datatft.com/team-builder/CksIVhVdyWVvXWG%7CBXpMoXpcrYrhszsVsws19",
+   "updated_at": "2026-12-02T21:49:11"
+  },
+  {
+   "id": 16346,
+   "title": "狂斧渐强音 奥拉夫",
+   "tier": "B",
+   "difficulty": 2,
+   "tags": [
+    "4/5级追三星"
+   ],
+   "main_unit": "DA_Olaf19",
+   "title_api": [
+    "DA_Olaf19",
+    "五杀摇滚"
+   ],
+   "text": {
+    "core": "拿到【狂斧渐强音】强化后，奥拉夫变成物理射手。在5级慢D追奥拉夫三星，输出装优先给奥拉夫。",
+    "open": "野怪环节爆物理装多，奥拉夫数量多，拿到【狂斧渐强音】强化",
+    "early": "前期搭配任意主宰棋子过度，选秀优先拿反曲之弓和暴风大剑",
+    "mid": "打完野怪5级开始慢D，保持50金币左右利息，把前排补到2星，没有三星低费主宰和二星四费主宰，就用二星乌鸦带装备",
+    "final": "奥拉夫三星后再提升人口，纳尔看数量顺带着追，补齐羁绊和前排，没有约里克先用任意五杀棋子凑羁绊，后期有蔚替换掉挂件主宰。",
+    "tips": []
+   },
+   "equips": [
+    {
+     "unit": "DA_Olaf19",
+     "builds": [
+      [
+       "DA_GuinsoosRageblade",
+       "DA_InfinityEdge",
+       "DA_KrakensFury"
+      ],
+      [
+       "DA_Artifact_NavoriFlickerblade",
+       "DA_Artifact_GamblersBlade",
+       "DA_Artifact_Fishbones"
+      ],
+      [
+       "DA_Deathblade",
+       "DA_HextechGunblade",
+       "DA_GiantSlayer"
+      ]
+     ]
+    },
+    {
+     "unit": "DA_Annie19",
+     "builds": [
+      [
+       "DA_GargoyleStoneplate",
+       "DA_SpiritVisage",
+       "DA_WarmogsArmor"
+      ],
+      [
+       "DA_Artifact_AegisOfDusk",
+       "DA_Artifact_AegisOfDawn",
+       "DA_Artifact_LightshieldCrest"
+      ],
+      [
+       "DA_ProtectorsVow",
+       "DA_Crownguard",
+       "DA_AdaptiveHelm"
+      ]
+     ]
+    },
+    {
+     "unit": "DA_Gnar19",
+     "builds": [
+      [
+       "DA_KrakensFury",
+       "DA_Deathblade",
+       "DA_LastWhisper"
+      ],
+      [
+       "DA_Artifact_NavoriFlickerblade",
+       "DA_Artifact_GoldCollector",
+       "DA_Artifact_GamblersBlade"
+      ]
+     ]
+    }
+   ],
+   "conditions": "{\"filterOptionResults\":[{\"switchVal\":true,\"type\":\"hero\",\"name\":\"奥拉夫\",\"levelValue\":\"3+\",\"equipValue\":\"任意\",\"attackEquipValue\":\"2+\",\"id\":\"919002\",\"key\":\"DA_Olaf19\"}],\"exclusionFilterOptionResults\":[],\"warnings\":[]}",
+   "team_url": "https://www.datatft.com/team-builder/DUB3BtCCBw*3JVfKWyLYlRXtVUC3BcBhBe*3-1WWu3BVBjBh*3-1%7CBNoRprpXszsJBlqmsws19",
+   "early_team_url": "https://www.datatft.com/team-builder/CUsIUCVWuWUe%7CBNoRprpXszsJBlqmsws19",
+   "updated_at": "2026-12-02T21:49:11"
+  },
+  {
+   "id": 16360,
+   "title": "爵士专属卢锡安",
+   "tier": "B",
+   "difficulty": 2,
+   "tags": [
+    "6级追三星"
+   ],
+   "main_unit": "DA_Lucian19",
+   "title_api": [
+    "DA_Lucian19",
+    "DA_Jazz19"
+   ],
+   "text": {
+    "core": "拿到爵士乐专属海克斯（洗耳恭听）会给爵士乐棋子带来巨额加成，没有此海克斯强度降档。",
+    "open": "野怪爆出卢锡安或开局拿到洗耳恭听可以选择这套阵容。",
+    "early": "前期有两爵士就两爵士搭配主唱和安可过渡，装备尽量合了打连胜，选秀优先拿暴风大剑。",
+    "mid": "3-2拉6d出卢锡安二星，加里奥不2先给其他2星主唱带装备，卢锡安数量多可以直接拉7级d巴德和加里奥，没有烬先用ez代替。",
+    "final": "卢锡安加里奥三星后上人口，9级补出女枪，二星烬换掉EZ阵容成型。",
+    "tips": []
+   },
+   "equips": [
+    {
+     "unit": "DA_Lucian19",
+     "builds": [
+      [
+       "DA_InfinityEdge",
+       "DA_SpearOfShojin",
+       "DA_Deathblade"
+      ],
+      [
+       "DA_Artifact_GoldCollector",
+       "DA_Artifact_Dawncore",
+       "DA_Artifact_Manazane"
+      ],
+      [
+       "DA_GiantSlayer",
+       "DA_StrikersFlail",
+       "DA_LastWhisper"
+      ]
+     ]
+    },
+    {
+     "unit": "DA_Galio19",
+     "builds": [
+      [
+       "DA_Crownguard",
+       "DA_GargoyleStoneplate",
+       "DA_ProtectorsVow"
+      ],
+      [
+       "DA_Artifact_TheIndomitable",
+       "DA_Artifact_LightshieldCrest",
+       "DA_Artifact_VoidGauntlet"
+      ],
+      [
+       "DA_WarmogsArmor",
+       "DA_SteadfastHeart",
+       "DA_SpiritVisage"
+      ]
+     ]
+    },
+    {
+     "unit": "DA_Bard19",
+     "builds": [
+      [
+       "DA_Morellonomicon",
+       "DA_VoidStaff",
+       "DA_GuinsoosRageblade"
+      ],
+      [
+       "DA_Artifact_GamblersBlade",
+       "DA_Artifact_StatikkShiv",
+       "DA_Artifact_NavoriFlickerblade"
+      ]
+     ]
+    }
+   ],
+   "conditions": "{\"filterOptionResults\":[{\"switchVal\":true,\"type\":\"hero\",\"name\":\"卢锡安\",\"levelValue\":\"3+\",\"equipValue\":\"任意\",\"attackEquipValue\":\"2+\",\"id\":\"919236\",\"key\":\"DA_Lucian19\"}],\"exclusionFilterOptionResults\":[],\"warnings\":[]}",
+   "team_url": "https://www.datatft.com/team-builder/DUD3BwBtCC*3JkrKlNLVXVYc3BcBjBY*3-1WcQ3BfBoBe*3-1XVd%7CBnoFoypMrgrzsrsnBys19",
+   "early_team_url": "https://www.datatft.com/team-builder/DUDPWlRkrVYcWVd%7CBnoFoypMrgrzsrsnBys19",
+   "updated_at": "2026-12-02T21:49:11"
+  },
+  {
+   "id": 16366,
+   "title": "舞者佛耶戈阿木木",
+   "tier": "B",
+   "difficulty": 2,
+   "tags": [
+    "7/8级追三星"
+   ],
+   "main_unit": "DA_Viego19",
+   "title_api": [
+    "DA_Viego19",
+    "五杀摇滚"
+   ],
+   "text": {
+    "core": "佛耶戈高爆发，贝蕾亚的切后排快速给对手减员，阿木木的不俗坦度",
+    "open": "建议野怪爆出佛耶戈或贝蕾亚在考虑",
+    "early": "前期用凯隐搭配卡特琳娜拼任意前排，装备能做尽量做，尽量不要大连败，选秀多拿暴风大剑，阵容能消化很多暴风大剑",
+    "mid": "如果大连胜且对子多可拉7级d到全员两星，不要太纠结利息，没有掘墓之前任意五杀棋子开三五杀即可",
+    "final": "佛耶戈或贝蕾亚三星后再提升人口，可把没有三星的低费舞者替换成高费的编舞师追求阵容上限。",
+    "tips": []
+   },
+   "equips": [
+    {
+     "unit": "DA_Viego19",
+     "builds": [
+      [
+       "DA_EdgeOfNight",
+       "DA_HandOfJustice",
+       "DA_InfinityEdge"
+      ],
+      [
+       "DA_Artifact_RapidFireCannon",
+       "DA_Artifact_Mittens",
+       "DA_Artifact_GoldCollector"
+      ],
+      [
+       "DA_TitansResolve",
+       "DA_GiantSlayer",
+       "DA_Bloodthirster"
+      ]
+     ]
+    },
+    {
+     "unit": "DA_Amumu19",
+     "builds": [
+      [
+       "DA_GargoyleStoneplate",
+       "DA_SpiritVisage",
+       "DA_GargoyleStoneplate"
+      ],
+      [
+       "DA_Artifact_LightshieldCrest",
+       "DA_Artifact_TheIndomitable",
+       "DA_Artifact_AegisOfDawn"
+      ],
+      [
+       "DA_Crownguard",
+       "DA_WarmogsArmor",
+       "DA_ProtectorsVow"
+      ]
+     ]
+    },
+    {
+     "unit": "DA_Briar19",
+     "builds": [
+      [
+       "DA_Bloodthirster",
+       "DA_SteraksGage",
+       "DA_TitansResolve"
+      ],
+      [
+       "DA_ThiefsGloves"
+      ]
+     ]
+    }
+   ],
+   "conditions": "{\"filterOptionResults\":[{\"switchVal\":true,\"conditionVal\":false,\"type\":\"hero\",\"name\":\"佛耶戈\",\"levelValue\":\"3+\",\"equipValue\":\"任意\",\"attackEquipValue\":\"2+\",\"id\":\"919234\",\"key\":\"DA_Viego19\"},{\"switchVal\":true,\"conditionVal\":false,\"type\":\"hero\",\"name\":\"贝蕾亚\",\"levelValue\":\"3+\",\"equipValue\":\"任意\",\"attackEquipValue\":\"2+\",\"id\":\"919233\",\"key\":\"DA_Briar19\"}],\"exclusionFilterOptionResults\":[],\"warnings\":[]}",
+   "team_url": "https://www.datatft.com/team-builder/DUg3BwBtBw*3IVi3BxCABtVYa3BZBuBc*3-1XYZ3BgBaBb*3-1YVfZXIaUCbix%7CoRomqhqgrzsZslrMrLs19",
+   "early_team_url": "https://www.datatft.com/team-builder/DUsKUCTWlUVDs19",
+   "updated_at": "2026-12-02T21:49:11"
+  },
+  {
+   "id": 16407,
+   "title": "德莱文佛耶戈",
+   "tier": "B",
+   "difficulty": 2,
+   "tags": [
+    "7/8级追三星"
+   ],
+   "main_unit": "DA_Draven19",
+   "title_api": [
+    "DA_Draven19",
+    "DA_Trickshot19"
+   ],
+   "text": {
+    "core": "以德莱文为核心的常规三费赌狗阵容，依靠德莱文的持续输出和佛耶戈无限成长的技能作为上限。",
+    "open": "最优开局最好爆出佛耶戈，2阶段就可以开始叠击杀层数。或是开局物理装备较多观察外面四费物理坑位已经占满可以选择玩这套阵容。",
+    "early": "2阶段用三摇滚二主宰过渡，能做的装备尽量做，选秀优先拿大剑，装备要先规划德莱文的。",
+    "mid": "常规赌狗运营节奏，连败就3-5拉7d出整体二星质量开始反打。连胜的话可以小d或不d多存一点钱4-1启动卡利息慢d。",
+    "final": "德莱文佛耶戈布隆三个三星以后上人口继续补充花式射手，最后9级把卡牌d到二星阵容即可大成。",
+    "tips": []
+   },
+   "equips": [
+    {
+     "unit": "DA_Braum19",
+     "builds": [
+      [
+       "DA_Crownguard",
+       "DA_GargoyleStoneplate",
+       "DA_BrambleVest"
+      ],
+      [
+       "DA_Artifact_MogulsMail",
+       "DA_Artifact_LightshieldCrest",
+       "DA_Artifact_HorizonFocus"
+      ],
+      [
+       "DA_SpiritVisage",
+       "DA_WarmogsArmor",
+       "DA_ProtectorsVow"
+      ]
+     ]
+    },
+    {
+     "unit": "DA_Draven19",
+     "builds": [
+      [
+       "DA_BlueBuff",
+       "DA_InfinityEdge",
+       "DA_LastWhisper"
+      ],
+      [
+       "DA_Artifact_GoldCollector",
+       "DA_Artifact_Fishbones",
+       "DA_Artifact_Manazane"
+      ]
+     ]
+    },
+    {
+     "unit": "DA_Viego19",
+     "builds": [
+      [
+       "DA_EdgeOfNight",
+       "DA_HandOfJustice",
+       "DA_InfinityEdge"
+      ],
+      [
+       "DA_Artifact_RapidFireCannon",
+       "DA_Artifact_GoldCollector",
+       "DA_Artifact_Fishbones"
+      ]
+     ]
+    }
+   ],
+   "conditions": "{\"filterOptionResults\":[{\"switchVal\":true,\"name\":\"德莱文\",\"id\":\"919119\",\"type\":\"hero\",\"levelValue\":\"2+\",\"key\":\"DA_Draven19\",\"equipValue\":\"3\"},{\"switchVal\":true,\"traitLevelText\":\"2\",\"traitLevelIdx\":\"0\",\"name\":\"酷炫节拍\",\"id\":\"DA_Illbeats19\",\"type\":\"trait\",\"levelValue\":\"任意\",\"key\":\"DA_Illbeats19\",\"equipValue\":\"任意\"},{\"switchVal\":true,\"name\":\"佛耶戈\",\"id\":\"919234\",\"type\":\"hero\",\"levelValue\":\"2+\",\"key\":\"DA_Viego19\",\"equipValue\":\"任意\"},{\"switchVal\":true,\"traitLevelText\":\"2+\",\"traitLevelIdx\":\"0,1,2\",\"name\":\"迅捷射手\",\"id\":\"DA_Trickshot19\",\"type\":\"trait\",\"levelValue\":\"任意\",\"key\":\"DA_Trickshot19\",\"equipValue\":\"任意\"}],\"exclusionRewards\":false,\"exclusionDuplicateUnits\":false}",
+   "team_url": "https://www.datatft.com/team-builder/CXt3BwCCBt*3MViNVfVWP3BqBcBj*3-1WYa3BcBuBZ*3-1XixbWu%7CoRouoypeqgrDsrrzszs19",
+   "early_team_url": "https://www.datatft.com/team-builder/DUCJUBVWuWUe%7CoRouoypeqgrDsrrzszs19",
+   "updated_at": "2026-12-02T21:49:11"
+  },
+  {
+   "id": 16398,
+   "title": "6护卫烈娜塔",
+   "tier": "B",
+   "difficulty": 1,
+   "tags": [
+    "6级追三星"
+   ],
+   "main_unit": "DA_RenataGlasc19",
+   "title_api": [
+    "DA_RenataGlasc19",
+    "DA_Bodyguard19"
+   ],
+   "text": {
+    "core": "六护卫高双抗，搭配烈娜塔持续毒伤和内瑟斯的团队回血",
+    "open": "开局护卫数量多或爆出烈娜塔，或有炽天使之拥海克斯时",
+    "early": "可用两护卫搭配任意二星法系后排棋子",
+    "mid": "选秀优先拿大棒眼泪，3-2拉6D到烈娜塔和内瑟斯二星，蕾欧娜没来时先用提伯斯代替，烈娜塔和内瑟斯双三可上人口，武器看数量与是否有合适装备再决定追不追三",
+    "final": "上人口补充高费编舞师，武器三星可带蔚，如有护卫转可以替换掉莉莉娅",
+    "tips": []
+   },
+   "equips": [
+    {
+     "unit": "DA_RenataGlasc19",
+     "builds": [
+      [
+       "DA_ArchangelsStaff",
+       "DA_BlueBuff",
+       "DA_HextechGunblade"
+      ],
+      [
+       "DA_Artifact_BlightingJewel",
+       "DA_Artifact_Manazane",
+       "DA_Artifact_Dawncore"
+      ],
+      [
+       "DA_SpearOfShojin",
+       "DA_Morellonomicon",
+       "DA_VoidStaff"
+      ]
+     ]
+    },
+    {
+     "unit": "DA_Nasus19",
+     "builds": [
+      [
+       "DA_IonicSpark",
+       "DA_SpiritVisage",
+       "DA_SunfireCape"
+      ],
+      [
+       "DA_Artifact_LightshieldCrest",
+       "DA_Artifact_MogulsMail",
+       "DA_Artifact_AegisOfDusk"
+      ],
+      [
+       "DA_TitansResolve",
+       "DA_WarmogsArmor",
+       "DA_Crownguard"
+      ]
+     ]
+    },
+    {
+     "unit": "DA_Jax19",
+     "builds": [
+      [
+       "DA_Bloodthirster",
+       "DA_SpearOfShojin",
+       "DA_TitansResolve"
+      ],
+      [
+       "DA_Artifact_LichBane",
+       "DA_Artifact_SeekersArmguard",
+       "DA_Artifact_WitsEnd"
+      ],
+      [
+       "DA_ThiefsGloves"
+      ]
+     ]
+    }
+   ],
+   "conditions": "{\"filterOptionResults\":[{\"switchVal\":true,\"conditionVal\":false,\"type\":\"hero\",\"name\":\"贾克斯\",\"levelValue\":\"3+\",\"equipValue\":\"任意\",\"attackEquipValue\":\"2+\",\"id\":\"919024\",\"key\":\"DA_Jax19\"},{\"switchVal\":true,\"conditionVal\":false,\"type\":\"hero\",\"name\":\"烈娜塔·戈拉斯克\",\"levelValue\":\"3+\",\"equipValue\":\"任意\",\"attackEquipValue\":\"2+\",\"id\":\"919888\",\"key\":\"DA_RenataGlasc19\"}],\"exclusionFilterOptionResults\":[],\"warnings\":[]}",
+   "team_url": "https://www.datatft.com/team-builder/DVX3BtBnBx*3JksKVhQVlRViSlNVlE3BlBqBX*3-1WUY3BYBaBg*3-1%7CoxoIpcpYprCcszswsrs19",
+   "early_team_url": "https://www.datatft.com/team-builder/DVhJksVdyWVvXVd%7CoxoIpcpYprCcszswsrs19",
+   "updated_at": "2026-12-02T21:49:11"
+  },
+  {
+   "id": 16399,
+   "title": "4安可伊泽瑞尔",
+   "tier": "B",
+   "difficulty": 1,
+   "tags": [
+    "6级追三星"
+   ],
+   "main_unit": "DA_Ezreal19",
+   "title_api": [
+    "DA_Ezreal19",
+    "DA_Encore19"
+   ],
+   "text": {
+    "core": "以安可羁绊为核心，依靠ez中期的高爆发打出完美节奏。爵士乐提供不俗增伤，安可提供额外飞弹伤害，三心之刚给予ez技能升级。",
+    "open": "开局野怪爆出ez，物理装备多可以走这套阵容。",
+    "early": "前期依靠三心之刚二主唱过渡，能连胜尽量连胜，选秀优先拿暴风大剑",
+    "mid": "3-1或3-2开始上6级D牌，d到全员整体二星随后卡50块慢D，ez和内瑟斯双三星后可上人口，卢锡安看数量决定追不追，没有烬可以先用维鲁斯凑齐4安可羁绊。（如果外面带内瑟斯的阵容多，可以只三星ez上人口搜三星奎桑提或三星加里奥）",
+    "final": "上人口经济与血量不够可补巴德或金克丝。最优可存钱上9找出二星厄运小姐。",
+    "tips": []
+   },
+   "equips": [
+    {
+     "unit": "DA_Ezreal19",
+     "builds": [
+      [
+       "DA_BlueBuff",
+       "DA_InfinityEdge",
+       "DA_StrikersFlail"
+      ],
+      [
+       "DA_Artifact_GoldCollector",
+       "DA_Artifact_Dawncore",
+       "DA_Artifact_Manazane"
+      ],
+      [
+       "DA_Deathblade",
+       "DA_SpearOfShojin",
+       "DA_LastWhisper"
+      ]
+     ]
+    },
+    {
+     "unit": "DA_Nasus19",
+     "builds": [
+      [
+       "DA_TitansResolve",
+       "DA_SteadfastHeart",
+       "DA_Crownguard"
+      ],
+      [
+       "DA_Item_Artifact_TalismanOfAscension",
+       "DA_Artifact_LightshieldCrest",
+       "DA_Artifact_AegisOfDusk"
+      ],
+      [
+       "DA_SpiritVisage",
+       "DA_SunfireCape",
+       "DA_AdaptiveHelm"
+      ]
+     ]
+    },
+    {
+     "unit": "DA_Lucian19",
+     "builds": [
+      [
+       "DA_HextechGunblade",
+       "DA_InfinityEdge",
+       "DA_StrikersFlail"
+      ],
+      [
+       "DA_GiantSlayer",
+       "DA_SpearOfShojin",
+       "DA_Deathblade"
+      ],
+      [
+       "DA_ThiefsGloves"
+      ]
+     ]
+    }
+   ],
+   "conditions": "{\"filterOptionResults\":[{\"switchVal\":true,\"name\":\"伊泽瑞尔\",\"id\":\"919081\",\"type\":\"hero\",\"levelValue\":\"2+\",\"key\":\"DA_Ezreal19\",\"equipValue\":\"3\"},{\"switchVal\":true,\"traitLevelText\":\"2+\",\"traitLevelIdx\":\"0,1\",\"name\":\"炫音返场\",\"id\":\"DA_Encore19\",\"type\":\"trait\",\"levelValue\":\"任意\",\"key\":\"DA_Encore19\",\"equipValue\":\"任意\"},{\"switchVal\":true,\"traitLevelText\":\"3\",\"traitLevelIdx\":\"1\",\"name\":\"心之钢\",\"id\":\"DA_Heartsteel19\",\"type\":\"trait\",\"levelValue\":\"任意\",\"key\":\"DA_Heartsteel19\",\"equipValue\":\"任意\"},{\"switchVal\":true,\"name\":\"卢锡安\",\"id\":\"919236\",\"type\":\"hero\",\"levelValue\":\"2+\",\"key\":\"DA_Lucian19\",\"equipValue\":\"任意\"}],\"exclusionRewards\":false,\"exclusionDuplicateUnits\":false}",
+   "team_url": "https://www.datatft.com/team-builder/CVX3BmBgBy*3DUDEkrJlNVVd3BcBYCD*3-1WYc3BcBXCD*3-1XXubdy%7CoypYrgrzsrsGByoFBMs19",
+   "early_team_url": "https://www.datatft.com/team-builder/CkrIWlJVIVVdWdy%7CoypYrgrzsrsGByoFBMs19",
+   "updated_at": "2026-12-02T21:49:11"
+  },
+  {
+   "id": 16367,
+   "title": "国风霞",
+   "tier": "B",
+   "difficulty": 2,
+   "tags": [
+    "速升8级"
+   ],
+   "main_unit": "DA_Xayah19",
+   "title_api": [
+    "DA_Xayah19",
+    "DA_Heavenscale19"
+   ],
+   "text": {
+    "core": "以霞为主C的国风4费运营阵容，前期尽量走连胜，快速上8级找出两星霞和任意两星前排搭配，厄运小姐没来之前先用金克丝。能够解锁李青就开四国风，把卷轴给风女，解锁不了就拼优质橙卡",
+    "open": "开局拿到经济海克斯且物理装备多",
+    "early": "前期用二星物理棋子搭配任意前排，选秀优先拿暴风大剑",
+    "mid": "3阶段没有霞时如果连胜可拉人口解金克丝保连胜，4-1左右上8级，搜霞和优质前排组合，如果解锁孙悟空可直接孙悟空承担主坦，以便凑出国风羁绊。",
+    "final": "霞两星成型后，可上人口找到李青与风女的二星，搜可搭配的橙卡二星",
+    "tips": []
+   },
+   "equips": [
+    {
+     "unit": "DA_Xayah19",
+     "builds": [
+      [
+       "DA_InfinityEdge",
+       "DA_SpearOfShojin",
+       "DA_StrikersFlail"
+      ],
+      [
+       "DA_Artifact_GoldCollector",
+       "DA_Artifact_GamblersBlade",
+       "DA_Artifact_Fishbones"
+      ],
+      [
+       "DA_ThiefsGloves",
+       "DA_LastWhisper",
+       "DA_HextechGunblade"
+      ]
+     ]
+    },
+    {
+     "unit": "DA_Wukong19",
+     "builds": [
+      [
+       "DA_GargoyleStoneplate",
+       "DA_SpiritVisage",
+       "DA_Evenshroud"
+      ],
+      [
+       "DA_Artifact_MogulsMail",
+       "DA_Artifact_LightshieldCrest",
+       "DA_Artifact_TheIndomitable"
+      ],
+      [
+       "DA_ProtectorsVow",
+       "DA_ThiefsGloves",
+       "DA_Crownguard"
+      ]
+     ]
+    },
+    {
+     "unit": "DA_Janna19",
+     "builds": [
+      [
+       "DA_Heavenscale19_DangerousItem",
+       "DA_Morellonomicon",
+       "DA_SpearOfShojin"
+      ],
+      [
+       "DA_Artifact_Manazane",
+       "DA_Artifact_EternalPact",
+       "DA_Artifact_Dawncore"
+      ]
+     ]
+    }
+   ],
+   "conditions": "{\"filterOptionResults\":[{\"switchVal\":true,\"type\":\"hero\",\"name\":\"霞\",\"levelValue\":\"任意\",\"equipValue\":\"任意\",\"attackEquipValue\":\"2+\",\"id\":\"919498\",\"key\":\"DA_Xayah19\"},{\"switchVal\":true,\"type\":\"trait\",\"name\":\"国风\",\"levelValue\":\"任意\",\"equipValue\":\"任意\",\"traitLevelText\":\"3+\",\"id\":\"DA_Heavenscale19\",\"key\":\"DA_Heavenscale19\",\"traitLevelIdx\":\"1,2\"}],\"exclusionFilterOptionResults\":[],\"warnings\":[]}",
+   "team_url": "https://www.datatft.com/team-builder/DVK3BwBtCAJVlKeGLUkVmTXUVYVM1CEZUo3BqBdBfbde3BcBYCD%7CpEpRqZqnodrzszsAsVs19",
+   "early_team_url": "https://www.datatft.com/team-builder/DVIEkrSWlTVDbVd%7CpEpRqZqnodrzszsAsVs19",
+   "updated_at": "2026-12-02T21:49:11"
+  },
+  {
+   "id": 16371,
+   "title": "主宰格雷福斯",
+   "tier": "B",
+   "difficulty": 2,
+   "tags": [
+    "速升8级"
+   ],
+   "main_unit": "DA_Graves19",
+   "title_api": [
+    "DA_Taliyah19",
+    "海洋之歌"
+   ],
+   "text": {
+    "core": "主宰前排坦度支撑格雷福斯打出爆炸输出。男枪的神器以及转职能进一步提高阵容上限  \n（迅击转能额外触发平a特效）（主宰转让男枪全场免控）",
+    "open": "起手物理装备较多时可以玩这套。海克斯拿到适合男枪的神器或转职，具有吃鸡实力 ",
+    "early": "尽量连败，但要多观察外面换怪，三阶段有经济拉7算好钱再拉，需存到85金币解锁阵容核心卡派克",
+    "mid": "4-1拉8搜出扎克与格雷福斯的两星，如果天使没有解锁可以先用任意五杀棋子替代，男枪注意对位敌方弱侧。",
+    "final": "上9搜出派克两星，可补充三非主流或补充优质橙卡，没有功能装优先补功能性五费卡",
+    "tips": []
+   },
+   "equips": [
+    {
+     "unit": "DA_Zac19",
+     "builds": [
+      [
+       "DA_GargoyleStoneplate",
+       "DA_SpiritVisage",
+       "DA_WarmogsArmor"
+      ],
+      [
+       "DA_Artifact_MogulsMail",
+       "DA_Artifact_TheIndomitable",
+       "DA_Artifact_LightshieldCrest"
+      ],
+      [
+       "DA_SunfireCape",
+       "DA_Crownguard",
+       "DA_SteadfastHeart"
+      ]
+     ]
+    },
+    {
+     "unit": "DA_Graves19",
+     "builds": [
+      [
+       "DA_EdgeOfNight",
+       "DA_HandOfJustice",
+       "DA_StrikersFlail"
+      ],
+      [
+       "DA_Artifact_HellfireHatchet",
+       "DA_Artifact_TitanicHydra",
+       "DA_Artifact_InfinityForce"
+      ],
+      [
+       "DA_LastWhisper",
+       "DA_Swiftstriker19_Emblem",
+       "DA_Juggernaut19_Emblem"
+      ]
+     ]
+    }
+   ],
+   "conditions": "{\"filterOptionResults\":[{\"switchVal\":true,\"conditionVal\":false,\"type\":\"hero\",\"name\":\"格雷福斯\",\"levelValue\":\"任意\",\"equipValue\":\"任意\",\"attackEquipValue\":\"2+\",\"id\":\"919104\",\"key\":\"DA_Graves19\"},{\"switchVal\":true,\"conditionVal\":false,\"type\":\"hero\",\"name\":\"塔莉垭\",\"levelValue\":\"任意\",\"equipValue\":\"任意\",\"attackEquipValue\":\"2+\",\"id\":\"919163\",\"key\":\"DA_Taliyah19\"},{\"switchVal\":true,\"conditionVal\":false,\"type\":\"hero\",\"name\":\"扎克\",\"levelValue\":\"任意\",\"equipValue\":\"任意\",\"attackEquipValue\":\"2+\",\"id\":\"919154\",\"key\":\"DA_Zac19\"},{\"switchVal\":true,\"conditionVal\":false,\"type\":\"hero\",\"name\":\"辛德拉\",\"levelValue\":\"任意\",\"equipValue\":\"任意\",\"attackEquipValue\":\"2+\",\"id\":\"919134\",\"key\":\"DA_Syndra19\"},{\"switchVal\":true,\"type\":\"trait\",\"name\":\"海洋之歌\",\"levelValue\":\"任意\",\"equipValue\":\"任意\",\"traitLevelText\":\"5+\",\"id\":\"DA_OceanSong19\",\"key\":\"DA_OceanSong19\",\"traitLevelIdx\":\"1,2\"}],\"exclusionFilterOptionResults\":[],\"warnings\":[]}",
+   "team_url": "https://www.datatft.com/team-builder/BVf2CABxCWy3CCBwBtHWA3CDBZBuJUsPjZQejVUKaUCbzC%7CoVpEpRpeqWpWslsZsCs19",
+   "early_team_url": "https://www.datatft.com/team-builder/CUCIUsPUeVWu%7CoVpEpRpeqWpWslsZsCs19",
+   "updated_at": "2026-12-02T21:49:11"
+  },
+  {
+   "id": 16372,
+   "title": "古典乐 烬",
+   "tier": "B",
+   "difficulty": 2,
+   "tags": [
+    "速升8级"
+   ],
+   "main_unit": "DA_Jhin19",
+   "title_api": [
+    "DA_Vladimir19",
+    "DA_Virtuosos19"
+   ],
+   "text": {
+    "core": "古典乐提供大量增伤，烬与弗拉基米尔配合打伤害",
+    "open": "开局有两古典乐时可以玩这套，因为解锁锤石需要敌人被古典乐棋子沉醉275秒",
+    "early": "开局用内瑟斯搭配任意护卫，后排卡特琳娜先搭配凯隐过度，有烈娜塔可以把凯隐换掉，烈娜塔叠沉醉较快。",
+    "mid": "解锁锤石后4-1拉8，大D两星烬与两星锤石，不要忘记前两排只站一个棋子解锁弗拉基米尔。",
+    "final": "烬与锤石二星后存钱上人口，可以接受干拉解锁史密奇，慢慢搜到五费卡全二阵容即可大成。",
+    "tips": []
+   },
+   "equips": [
+    {
+     "unit": "DA_Jhin19",
+     "builds": [
+      [
+       "DA_Deathblade",
+       "DA_InfinityEdge",
+       "DA_LastWhisper"
+      ],
+      [
+       "DA_Artifact_GoldCollector",
+       "DA_Artifact_Fishbones",
+       "DA_Artifact_InfinityForce"
+      ],
+      [
+       "DA_StrikersFlail",
+       "DA_RedBuff",
+       "DA_HextechGunblade"
+      ]
+     ]
+    },
+    {
+     "unit": "DA_Thresh19",
+     "builds": [
+      [
+       "DA_GargoyleStoneplate",
+       "DA_Evenshroud",
+       "DA_SpiritVisage"
+      ],
+      [
+       "DA_Artifact_TheIndomitable",
+       "DA_Artifact_MogulsMail",
+       "DA_Artifact_Hullcrusher"
+      ],
+      [
+       "DA_ProtectorsVow",
+       "DA_SteadfastHeart",
+       "DA_Evenshroud"
+      ]
+     ]
+    },
+    {
+     "unit": "DA_Vladimir19",
+     "builds": [
+      [
+       "DA_BlueBuff",
+       "DA_JeweledGauntlet",
+       "DA_Morellonomicon"
+      ],
+      [
+       "DA_Artifact_Dawncore",
+       "DA_Artifact_EternalPact",
+       "DA_Artifact_Manazane"
+      ]
+     ]
+    }
+   ],
+   "conditions": "{\"filterOptionResults\":[{\"switchVal\":true,\"conditionVal\":false,\"type\":\"hero\",\"name\":\"烬\",\"levelValue\":\"任意\",\"equipValue\":\"任意\",\"attackEquipValue\":\"2+\",\"id\":\"919202\",\"key\":\"DA_Jhin19\"},{\"switchVal\":true,\"conditionVal\":false,\"type\":\"hero\",\"name\":\"弗拉基米尔\",\"levelValue\":\"任意\",\"equipValue\":\"任意\",\"attackEquipValue\":\"2+\",\"id\":\"919008\",\"key\":\"DA_Vladimir19\"},{\"switchVal\":true,\"conditionVal\":false,\"type\":\"hero\",\"name\":\"锤石\",\"levelValue\":\"任意\",\"equipValue\":\"任意\",\"attackEquipValue\":\"2+\",\"id\":\"919412\",\"key\":\"DA_Thresh19\"},{\"switchVal\":true,\"type\":\"trait\",\"name\":\"古典乐\",\"levelValue\":\"任意\",\"equipValue\":\"任意\",\"traitLevelText\":\"4+\",\"id\":\"DA_Virtuosos19\",\"key\":\"DA_Virtuosos19\",\"traitLevelIdx\":\"1,2\"}],\"exclusionFilterOptionResults\":[],\"warnings\":[]}",
+   "team_url": "https://www.datatft.com/team-builder/Dbw3BwBmBtIUDJUI3BoBqBpKVXLlNRmWVXu3BcBVBjWYcbjU%7CpEpRqZqmrzsGoyoRszs19",
+   "early_team_url": "https://www.datatft.com/team-builder/CVXHWlIVDJksVlE%7CpEpRqZqmrzsGoyoRszs19",
+   "updated_at": "2026-12-02T21:49:11"
+  },
+  {
+   "id": 16396,
+   "title": "7离子火花金克丝",
+   "tier": "B",
+   "difficulty": 2,
+   "tags": [
+    "速升8级"
+   ],
+   "main_unit": "DA_Jinx19",
+   "title_api": [
+    "DA_Jinx19",
+    "DA_IonicSpark19"
+   ],
+   "text": {
+    "core": "7离子火花补充经济快速上9 可以接受干拉7级解锁金克丝保血量 用7离子火花补充经济",
+    "open": "开局离子火花体系牌多，物理装备开",
+    "early": "可做物理装备给二星芸阿娜或任意二星物理棋子，前排两主唱或两护卫，两主宰都可以，主要看棋子质量扎不扎实，能走连胜尽量连胜。选秀尽量先拿反曲之弓或暴风大剑。",
+    "mid": "4阶段拉8大D整体质量全员两星，依靠7离子火花每两回合的奖励划水上9",
+    "final": "九级可以拆掉七离子火花，用五费卡补充阵容里的小羁绊来提升阵容上限。",
+    "tips": []
+   },
+   "equips": [
+    {
+     "unit": "DA_Jinx19",
+     "builds": [
+      [
+       "DA_GuinsoosRageblade",
+       "DA_InfinityEdge",
+       "DA_LastWhisper"
+      ],
+      [
+       "DA_KrakensFury",
+       "DA_Deathblade",
+       "DA_GiantSlayer"
+      ]
+     ]
+    },
+    {
+     "unit": "DA_Shyvana19",
+     "builds": [
+      [
+       "DA_GargoyleStoneplate",
+       "DA_SpiritVisage",
+       "DA_WarmogsArmor"
+      ],
+      [
+       "DA_Artifact_MogulsMail",
+       "DA_Artifact_TheIndomitable",
+       "DA_Artifact_LightshieldCrest"
+      ],
+      [
+       "DA_SunfireCape",
+       "DA_ProtectorsVow",
+       "DA_Crownguard"
+      ]
+     ]
+    },
+    {
+     "unit": "DA_Gwen19",
+     "builds": [
+      [
+       "DA_JeweledGauntlet",
+       "DA_RedBuff",
+       "DA_HandOfJustice"
+      ],
+      [
+       "DA_EdgeOfNight",
+       "DA_VoidStaff",
+       "DA_Morellonomicon"
+      ]
+     ]
+    }
+   ],
+   "conditions": "{\"filterOptionResults\":[{\"switchVal\":true,\"conditionVal\":false,\"type\":\"hero\",\"name\":\"金克丝\",\"levelValue\":\"任意\",\"equipValue\":\"任意\",\"attackEquipValue\":\"2+\",\"id\":\"919222\",\"key\":\"DA_Jinx19\"},{\"switchVal\":true,\"conditionVal\":false,\"type\":\"hero\",\"name\":\"格温\",\"levelValue\":\"任意\",\"equipValue\":\"任意\",\"attackEquipValue\":\"2+\",\"id\":\"919887\",\"key\":\"DA_Gwen19\"},{\"switchVal\":true,\"type\":\"trait\",\"name\":\"离子火花\",\"levelValue\":\"任意\",\"equipValue\":\"任意\",\"traitLevelText\":\"7+\",\"id\":\"DA_IonicSpark19\",\"key\":\"DA_IonicSpark19\",\"traitLevelIdx\":\"2,3\"}],\"exclusionFilterOptionResults\":[],\"warnings\":[]}",
+   "team_url": "https://www.datatft.com/team-builder/EVy3CCBwBtFVlKmyLlD3BpBuBdMVISUkTUBZlJaUVbYO3BcBeBj%7CoApRpmpssbsztJsssVs19",
+   "early_team_url": "https://www.datatft.com/team-builder/EVIKkrLUBaWLbjY%7CoApRpmpssbsztJsssVs19",
+   "updated_at": "2026-12-02T21:49:11"
+  },
+  {
+   "id": 16417,
+   "title": "寒冰露露",
+   "tier": "B",
+   "difficulty": 1,
+   "tags": [
+    "6级追三星"
+   ],
+   "main_unit": "DA_Ashe19",
+   "title_api": [
+    "DA_Ashe19",
+    "DA_OceanSong19"
+   ],
+   "text": {
+    "core": "露露能让队友普攻附加魔法伤害，而艾希技能是一次普攻变成三次，能高频率触发魔法伤害。",
+    "open": "起手有两星吉格斯可以选择玩这套阵容。",
+    "early": "前期两星吉格斯开解锁可酷伯，尽量能合装备就合，要尽早解锁露露。选秀优先拿暴风之剑",
+    "mid": "3-2拉6D全员二星，随后卡50利息慢D,前排坦克最好追安妮，追不出来就追雷克顿，但要构筑一个主唱上场。",
+    "final": "三个二费全部三星后上人口补出五海之歌，把质量补出全员二星阵容即可大成。",
+    "tips": []
+   },
+   "equips": [
+    {
+     "unit": "DA_Ashe19",
+     "builds": [
+      [
+       "DA_GiantSlayer",
+       "DA_InfinityEdge",
+       "DA_KrakensFury"
+      ],
+      [
+       "DA_Artifact_GoldCollector",
+       "DA_Artifact_NavoriFlickerblade",
+       "DA_Artifact_Fishbones"
+      ],
+      [
+       "DA_LastWhisper",
+       "DA_Deathblade",
+       "DA_StrikersFlail"
+      ]
+     ]
+    },
+    {
+     "unit": "DA_Annie19",
+     "builds": [
+      [
+       "DA_GargoyleStoneplate",
+       "DA_Crownguard",
+       "DA_WarmogsArmor"
+      ],
+      [
+       "DA_Artifact_Hullcrusher",
+       "DA_Artifact_AegisOfDawn",
+       "DA_Artifact_LightshieldCrest"
+      ],
+      [
+       "DA_SpiritVisage",
+       "DA_AdaptiveHelm",
+       "DA_ProtectorsVow"
+      ]
+     ]
+    },
+    {
+     "unit": "DA_Lulu19",
+     "builds": [
+      [
+       "DA_SpearOfShojin",
+       "DA_ArchangelsStaff",
+       "DA_BlueBuff"
+      ],
+      [
+       "DA_Artifact_Manazane",
+       "DA_Artifact_LichBane",
+       "DA_Artifact_EternalPact"
+      ],
+      []
+     ]
+    }
+   ],
+   "conditions": "{\"filterOptionResults\":[{\"switchVal\":true,\"name\":\"艾希\",\"id\":\"919022\",\"type\":\"hero\",\"levelValue\":\"任意\",\"key\":\"DA_Ashe19\",\"equipValue\":\"3\"},{\"switchVal\":true,\"name\":\"璐璐\",\"id\":\"919117\",\"type\":\"hero\",\"levelValue\":\"任意\",\"key\":\"DA_Lulu19\",\"equipValue\":\"任意\"},{\"switchVal\":true,\"traitLevelText\":\"3+\",\"traitLevelIdx\":\"0,1,2\",\"name\":\"海之歌\",\"id\":\"DA_OceanSong19\",\"type\":\"trait\",\"levelValue\":\"任意\",\"key\":\"DA_OceanSong19\",\"equipValue\":\"任意\"},{\"switchVal\":true,\"name\":\"安妮\",\"id\":\"919001\",\"type\":\"hero\",\"levelValue\":\"任意\",\"key\":\"DA_Annie19\",\"equipValue\":\"3\"}],\"exclusionRewards\":false,\"exclusionThreeStarFourFive\":false,\"exclusionDuplicateUnits\":false}",
+   "team_url": "https://www.datatft.com/team-builder/DUB3BwBmBt*3HVGIUsOWAVUW3BWBcBh*3-1WWN3BYBlBY*3-1aWebWL%7CoIompiswshszrgpMsrs19",
+   "early_team_url": "https://www.datatft.com/team-builder/CmSIkrVWLWWm%7CoIompiswshszrgpMsrs19",
+   "updated_at": "2026-12-04T19:08:53"
+  },
+  {
+   "id": 16353,
+   "title": "赌卡特琳娜",
+   "tier": "C",
+   "difficulty": 2,
+   "tags": [
+    "4/5级追三星"
+   ],
+   "main_unit": "DA_Katarina19",
+   "title_api": [
+    "DA_Katarina19",
+    "DA_Virtuosos19"
+   ],
+   "text": {
+    "core": "以卡特琳娜，凯隐为核心的1费赌狗阵容。在4，5级慢d双三星。",
+    "open": "开局卡特琳娜或者凯隐数量多可以考虑，海克斯拿到宝宝或者不侦察有吃鸡实力。",
+    "early": "前期三心之刚两舞者过渡，选秀先拿卡特琳娜或者凯隐装备的散件，能连胜尽量连胜。",
+    "mid": "出野3-1在4级开始d卡，d到全员2星可以存钱，每波卡50开始慢d，卡特凯隐双3上6级找出内瑟斯三星。其他坦克站在狗头两格内能吃到回血。",
+    "final": "上人口找出二星永恩继承凯隐装备，血量高可以继续存钱上9补豹女，二星盖伦或其他优质五费卡",
+    "tips": []
+   },
+   "equips": [
+    {
+     "unit": "DA_Katarina19",
+     "builds": [
+      [
+       "DA_HandOfJustice",
+       "DA_JeweledGauntlet",
+       "DA_StrikersFlail"
+      ],
+      [
+       "DA_Artifact_ZhonyasParadox",
+       "DA_Artifact_SeekersArmguard",
+       "DA_Artifact_LichBane"
+      ],
+      [
+       "DA_StrikersFlail",
+       "DA_NashorsTooth",
+       "DA_RabadonsDeathcap"
+      ]
+     ]
+    },
+    {
+     "unit": "DA_Kayn19",
+     "builds": [
+      [
+       "DA_Bloodthirster",
+       "DA_SteraksGage",
+       "DA_TitansResolve"
+      ],
+      [
+       "DA_Artifact_DeathsDefiance",
+       "DA_Artifact_GoldCollector",
+       "DA_Artifact_HellfireHatchet"
+      ],
+      [
+       "DA_InfinityEdge",
+       "DA_HandOfJustice",
+       "DA_EdgeOfNight"
+      ]
+     ]
+    },
+    {
+     "unit": "DA_Nasus19",
+     "builds": [
+      [
+       "DA_SunfireCape",
+       "DA_Evenshroud",
+       "DA_IonicSpark"
+      ],
+      [
+       "DA_GargoyleStoneplate",
+       "DA_WarmogsArmor",
+       "DA_SpiritVisage"
+      ]
+     ]
+    }
+   ],
+   "conditions": "{\"filterOptionResults\":[{\"switchVal\":true,\"type\":\"hero\",\"name\":\"卡特琳娜\",\"levelValue\":\"3+\",\"equipValue\":\"任意\",\"attackEquipValue\":\"2+\",\"id\":\"919055\",\"key\":\"DA_Katarina19\"}],\"exclusionFilterOptionResults\":[],\"warnings\":[]}",
+   "team_url": "https://www.datatft.com/team-builder/DVX3BnBxCA*3IlNJbwOVD3BuCDBp*3-1PixQWl3BgBbBa*3-1RYaVlE%7CoEoRrgpYpWomtNsltJs19",
+   "early_team_url": "https://www.datatft.com/team-builder/CkrIVIOVDPWlVVd%7CoEoRrgpYpWomtNsltJs19",
+   "updated_at": "2026-12-02T21:49:11"
+  },
+  {
+   "id": 16349,
+   "title": "伊莉丝强化",
+   "tier": "C",
+   "difficulty": 2,
+   "tags": [
+    "4/5级追三星"
+   ],
+   "main_unit": "DA_Elise19",
+   "title_api": [
+    "DA_Elise19",
+    "DA_IonicSpark19"
+   ],
+   "text": {
+    "core": "拿到齿痕强化后，以伊莉丝为核心的1费赌狗阵容，依靠6主唱的坦度让蜘蛛有输出空间。",
+    "open": "野怪环节伊莉丝数量多，法系装备开且拿到蛛牙印记强化时走这套",
+    "early": "用伊莉丝搭配任意主唱加三离子火花过渡，选秀优先拿大棒，不能连胜就走五连败保证经济。",
+    "mid": "3-1开始慢D，蜘蛛数量多就多D一点，数量少D到二星就开始存钱，卡50利息慢D。4-1之前搜出3星蜘蛛三星俄洛伊即可。没来龙女之前先用任意离子火花牌开三离子火花。",
+    "final": "伊莉丝，俄洛伊三星后再提升人口，血量多可直接跳九补出两星格温，没有解锁格温可补优质五费卡增加输出。",
+    "tips": []
+   },
+   "equips": [
+    {
+     "unit": "DA_Elise19",
+     "builds": [
+      [
+       "DA_JeweledGauntlet",
+       "DA_StrikersFlail",
+       "DA_HandOfJustice"
+      ],
+      [
+       "DA_Artifact_SeekersArmguard",
+       "DA_Artifact_LichBane",
+       "DA_Item_Artifact_TalismanOfAscension"
+      ],
+      [
+       "DA_Bloodthirster",
+       "DA_RabadonsDeathcap",
+       "DA_GiantSlayer"
+      ]
+     ]
+    },
+    {
+     "unit": "DA_Illaoi19",
+     "builds": [
+      [
+       "DA_GargoyleStoneplate",
+       "DA_SpiritVisage",
+       "DA_WarmogsArmor"
+      ],
+      [
+       "DA_Artifact_MogulsMail",
+       "DA_Artifact_LightshieldCrest",
+       "DA_Artifact_AegisOfDawn"
+      ],
+      [
+       "DA_SteadfastHeart",
+       "DA_Crownguard",
+       "DA_ProtectorsVow"
+      ]
+     ]
+    },
+    {
+     "unit": "DA_Gwen19",
+     "builds": [
+      [
+       "DA_JeweledGauntlet",
+       "DA_VoidStaff",
+       "DA_RabadonsDeathcap"
+      ],
+      [
+       "DA_Artifact_WitsEnd",
+       "DA_Artifact_InfinityForce",
+       "DA_Artifact_EternalPact"
+      ]
+     ]
+    }
+   ],
+   "conditions": "{\"filterOptionResults\":[{\"switchVal\":true,\"type\":\"hero\",\"name\":\"伊莉丝\",\"levelValue\":\"3+\",\"equipValue\":\"任意\",\"attackEquipValue\":\"2+\",\"id\":\"919060\",\"key\":\"DA_Elise19\"}],\"exclusionFilterOptionResults\":[],\"warnings\":[]}",
+   "team_url": "https://www.datatft.com/team-builder/AVI3BuBpCD*3-1BcE3BwBtCC*3CUBDkrEUDFUyGVyHlD3BfBpBk%7CCCoIrMrYrhAqszsrsws19",
+   "early_team_url": "https://www.datatft.com/team-builder/BUBCkrOVIVjYWWm%7CCCoIrMrYrhAqszsrsws19",
+   "updated_at": "2026-12-02T21:49:11"
+  },
+  {
+   "id": 16363,
+   "title": "赌卡莎伊芙琳",
+   "tier": "C",
+   "difficulty": 2,
+   "tags": [
+    "6/7级追三星"
+   ],
+   "main_unit": "DA_Kaisa19",
+   "title_api": [
+    "DA_Kaisa19",
+    "DA_KDA19"
+   ],
+   "text": {
+    "core": "以卡莎，伊芙琳为核心的3费赌狗阵容。在7级慢D追卡莎，伊芙琳三星，KDA15星级以后是质变。",
+    "open": "开局野怪爆出卡莎或其他kda数量多可以选择这套阵容。",
+    "early": "前期用莉莉娅搭配两护卫3Kda过渡，能连胜尽量连胜，选秀优先拿反曲之弓。",
+    "mid": "3阶段选完秀拉7d卡莎伊芙琳的二星，然后存钱卡50利息慢d，卡莎伊芙琳三一个就可以上人口，伊芙琳看数量决定追不追。卡牌没来之前用任意花式射手替代。",
+    "final": "卡莎三星后再提升人口，补齐羁绊和前排，有三星酒桶可多在7级停留一会追三星伊芙琳，没有则升8找二星蕾欧娜。若能上9级可补充卡牌。",
+    "tips": []
+   },
+   "equips": [
+    {
+     "unit": "DA_Gragas19",
+     "builds": [
+      [
+       "DA_GargoyleStoneplate",
+       "DA_WarmogsArmor",
+       "DA_SteadfastHeart"
+      ],
+      [
+       "DA_Artifact_AegisOfDusk",
+       "DA_Artifact_TheIndomitable",
+       "DA_Artifact_LightshieldCrest"
+      ],
+      [
+       "DA_ProtectorsVow",
+       "DA_Crownguard",
+       "DA_SpiritVisage"
+      ]
+     ]
+    },
+    {
+     "unit": "DA_Kaisa19",
+     "builds": [
+      [
+       "DA_GuinsoosRageblade",
+       "DA_KrakensFury",
+       "DA_RedBuff"
+      ],
+      [
+       "DA_Artifact_GamblersBlade",
+       "DA_Artifact_GoldCollector",
+       "DA_Artifact_NavoriFlickerblade"
+      ],
+      [
+       "DA_GiantSlayer",
+       "DA_InfinityEdge",
+       "DA_Deathblade"
+      ]
+     ]
+    },
+    {
+     "unit": "DA_Evelynn19",
+     "builds": [
+      [
+       "DA_HandOfJustice",
+       "DA_JeweledGauntlet",
+       "DA_StrikersFlail"
+      ],
+      [
+       "DA_Artifact_Dawncore",
+       "DA_Artifact_LichBane",
+       "DA_Artifact_SeekersArmguard"
+      ]
+     ]
+    }
+   ],
+   "conditions": "{\"filterOptionResults\":[{\"switchVal\":true,\"type\":\"hero\",\"name\":\"卡莎\",\"levelValue\":\"3+\",\"equipValue\":\"任意\",\"attackEquipValue\":\"2+\",\"id\":\"919145\",\"key\":\"DA_Kaisa19\"}],\"exclusionFilterOptionResults\":[],\"warnings\":[]}",
+   "team_url": "https://www.datatft.com/team-builder/DVb3BwCCBy*3QksRVlSUc3BuBpCD*3-1TmQZdybWp3BeBhBd*3-1%7CoXpXqmrgsrpdByCLpMs19",
+   "early_team_url": "https://www.datatft.com/team-builder/DksIVhVdyWWGXVv%7CoXpXqmrgsrpdByCLpMs19",
+   "updated_at": "2026-12-02T21:49:11"
+  },
+  {
+   "id": 16370,
+   "title": "心之钢厄斐琉斯",
+   "tier": "C",
+   "difficulty": 3,
+   "tags": [
+    "速升8级"
+   ],
+   "main_unit": "DA_Alune19",
+   "title_api": [
+    "DA_Aphelios19",
+    "DA_Heartsteel19"
+   ],
+   "text": {
+    "core": "以拉露恩和厄斐琉斯为主C的心之钢运营阵容，前期保血，快速上8级找二星拉露恩或二星永恩，这两个8级谁来c由你手上装备是物理还是法系决定，解锁厄斐琉斯快速攒钱上9。",
+    "open": "开局拿到大经济强化符文或拿到心之钢纹章考虑走这套阵容。",
+    "early": "没有纹章建议必须连胜，有什么二星卡用什么，物理法系装备都直接和，不连胜阵容很难成型。",
+    "mid": "4-1左右上8级，搜两星拉露恩或者两星永恩，任意主唱或护卫4费前排当作主坦，随后存钱上9。",
+    "final": "拉到9级大d两星厄斐琉斯，拉9拉的早可以直接开始养蒙多提高阵容上限，五费全二阵容即可大成。",
+    "tips": []
+   },
+   "equips": [
+    {
+     "unit": "DA_Aphelios19",
+     "builds": [
+      [
+       "DA_GuinsoosRageblade",
+       "DA_InfinityEdge",
+       "DA_HextechGunblade"
+      ],
+      [
+       "DA_Artifact_GoldCollector",
+       "DA_Artifact_NavoriFlickerblade",
+       "DA_Artifact_GamblersBlade"
+      ],
+      [
+       "DA_LastWhisper",
+       "DA_Deathblade",
+       "DA_GiantSlayer"
+      ]
+     ]
+    },
+    {
+     "unit": "DA_Alune19",
+     "builds": [
+      [
+       "DA_JeweledGauntlet",
+       "DA_BlueBuff",
+       "DA_StrikersFlail"
+      ],
+      [
+       "DA_Artifact_LichBane",
+       "DA_Artifact_EternalPact",
+       "DA_Artifact_Dawncore"
+      ],
+      [
+       "DA_RedBuff",
+       "DA_VoidStaff",
+       "DA_AdaptiveHelm"
+      ]
+     ]
+    },
+    {
+     "unit": "DA_DrMundo19",
+     "builds": [
+      [
+       "DA_SteadfastHeart",
+       "DA_SpiritVisage",
+       "DA_GargoyleStoneplate"
+      ],
+      [
+       "DA_Artifact_TheIndomitable",
+       "DA_Artifact_MogulsMail",
+       "DA_Artifact_LightshieldCrest"
+      ]
+     ]
+    }
+   ],
+   "conditions": "{\"filterOptionResults\":[{\"switchVal\":true,\"type\":\"hero\",\"name\":\"厄斐琉斯\",\"levelValue\":\"任意\",\"equipValue\":\"任意\",\"attackEquipValue\":\"2+\",\"id\":\"919523\",\"key\":\"DA_Aphelios19\"},{\"switchVal\":true,\"type\":\"trait\",\"name\":\"心之钢\",\"levelValue\":\"任意\",\"equipValue\":\"任意\",\"traitLevelText\":\"5+\",\"id\":\"DA_Heartsteel19\",\"key\":\"DA_Heartsteel19\",\"traitLevelIdx\":\"2,3,4\"}],\"exclusionFilterOptionResults\":[],\"warnings\":[]}",
+   "team_url": "https://www.datatft.com/team-builder/DUk3ByBtBwHVlIWlJixKUULlNMkrZVdamT2BfBnbeD3BcBeBas19",
+   "early_team_url": "https://www.datatft.com/team-builder/DkrQVIRWlVVdXVDs19",
+   "updated_at": "2026-12-02T21:49:11"
+  },
+  {
+   "id": 16365,
+   "title": "四射德莱文",
+   "tier": "C",
+   "difficulty": 2,
+   "tags": [
+    "7/8级追三星"
+   ],
+   "main_unit": "DA_Draven19",
+   "title_api": [
+    "DA_Draven19",
+    "酷炫节拍"
+   ],
+   "text": {
+    "core": "以德莱文，卡莎为核心的3费赌狗阵容。在7级慢D追三个三费卡三星，输出装优先给德莱文。",
+    "open": "开局物理装备居多或者起手爆出德莱文时候可以玩这套。",
+    "early": "前期两主唱搭配任意物理棋子过渡，选秀优先拿暴风之剑，大触打击乐效果先选打钱发育。",
+    "mid": "7级开始慢D，D到德莱文和布隆全部二星，随后存50慢d。布隆木木皆可作为追三前排，优先开出4射手 全3即可上9，卡莎看数量决定追不追。",
+    "final": "德莱文三星后再提升人口，8级找到一张猫咪开高大触，大触效果选攻击力，有卡牌可替换低费射手",
+    "tips": []
+   },
+   "equips": [
+    {
+     "unit": "DA_Draven19",
+     "builds": [
+      [
+       "DA_Deathblade",
+       "DA_InfinityEdge",
+       "DA_SpearOfShojin"
+      ],
+      [
+       "DA_Artifact_GoldCollector",
+       "DA_Artifact_Manazane",
+       "DA_Artifact_GamblersBlade"
+      ],
+      [
+       "DA_BlueBuff",
+       "DA_StrikersFlail",
+       "DA_GiantSlayer"
+      ]
+     ]
+    },
+    {
+     "unit": "DA_Braum19",
+     "builds": [
+      [
+       "DA_GargoyleStoneplate",
+       "DA_SpiritVisage",
+       "DA_WarmogsArmor"
+      ],
+      [
+       "DA_Artifact_TheIndomitable",
+       "DA_Artifact_MogulsMail",
+       "DA_Artifact_AegisOfDawn"
+      ],
+      [
+       "DA_ProtectorsVow",
+       "DA_DragonsClaw",
+       "DA_Crownguard"
+      ]
+     ]
+    },
+    {
+     "unit": "DA_Kaisa19",
+     "builds": [
+      [
+       "DA_GuinsoosRageblade",
+       "DA_LastWhisper",
+       "DA_RedBuff"
+      ],
+      [
+       "DA_Artifact_GamblersBlade",
+       "DA_Artifact_NavoriFlickerblade",
+       "DA_Artifact_GoldCollector"
+      ]
+     ]
+    }
+   ],
+   "conditions": "{\"filterOptionResults\":[{\"switchVal\":true,\"type\":\"hero\",\"name\":\"德莱文\",\"levelValue\":\"3+\",\"equipValue\":\"任意\",\"attackEquipValue\":\"2+\",\"id\":\"919119\",\"key\":\"DA_Draven19\"}],\"exclusionFilterOptionResults\":[],\"warnings\":[]}",
+   "team_url": "https://www.datatft.com/team-builder/DXt3BwBtCC*3-1JVbKcENUgVWP3BVBcBY*3-1WUEXWp3BeBjBd*3-1bWu%7CojoFoyrgBysrszrzqgs19",
+   "early_team_url": "https://www.datatft.com/team-builder/CkrIcEPWlQVDVVd%7CojoFoyrgBysrszrzqgs19",
+   "updated_at": "2026-12-02T21:49:11"
+  },
+  {
+   "id": 16402,
+   "title": "爵士乐凯尔",
+   "tier": "C",
+   "difficulty": 2,
+   "tags": [
+    "速升8级"
+   ],
+   "main_unit": "DA_Kayle19",
+   "title_api": [
+    "DA_Galio19",
+    "DA_Jazz19"
+   ],
+   "text": {
+    "core": "依靠爵士乐提供高坦度增伤，凯尔负责输出频率，梅尔负责清理残局，上9自动解锁史密奇提高上限",
+    "open": "开局五杀弈子数量多且起手有羊刀，拿到经济海克斯玩这套最优。",
+    "early": "三五杀两主宰打工，装备能做的尽量都做，选秀优先拿羊刀散件。",
+    "mid": "连胜可以三阶段亏一两块钱利息拉7解锁凯尔续连胜，4-1拉8D约里克凯尔双2星，随后存钱上人口。",
+    "final": "上9自动解锁史密奇，可以根据史密奇发的文章调整阵容构筑换成高费卡，尽量不要亏太多羁绊，史密奇二星阵容大成。",
+    "tips": []
+   },
+   "equips": [
+    {
+     "unit": "DA_Kayle19",
+     "builds": [
+      [
+       "DA_GuinsoosRageblade",
+       "DA_JeweledGauntlet",
+       "DA_StrikersFlail"
+      ],
+      [
+       "DA_Artifact_StatikkShiv",
+       "DA_Artifact_GamblersBlade",
+       "DA_Artifact_NavoriFlickerblade"
+      ],
+      [
+       "DA_RabadonsDeathcap",
+       "DA_GiantSlayer",
+       "DA_HextechGunblade"
+      ]
+     ]
+    },
+    {
+     "unit": "DA_Yorick19",
+     "builds": [
+      [
+       "DA_GargoyleStoneplate",
+       "DA_SpiritVisage",
+       "DA_WarmogsArmor"
+      ],
+      [
+       "DA_Artifact_MogulsMail",
+       "DA_Artifact_LightshieldCrest",
+       "DA_Artifact_TheIndomitable"
+      ],
+      [
+       "DA_ProtectorsVow",
+       "DA_Crownguard",
+       "DA_SteadfastHeart"
+      ]
+     ]
+    },
+    {
+     "unit": "DA_Mel19",
+     "builds": [
+      [
+       "DA_Morellonomicon",
+       "DA_SpearOfShojin",
+       "DA_VoidStaff"
+      ],
+      [
+       "DA_Artifact_BlightingJewel",
+       "DA_Artifact_Dawncore",
+       "DA_Artifact_Manazane"
+      ]
+     ]
+    }
+   ],
+   "conditions": "{\"filterOptionResults\":[{\"switchVal\":true,\"type\":\"hero\",\"name\":\"凯尔\",\"levelValue\":\"任意\",\"equipValue\":\"任意\",\"attackEquipValue\":\"2+\",\"id\":\"919010\",\"key\":\"DA_Kayle19\"},{\"switchVal\":true,\"type\":\"trait\",\"name\":\"爵士乐\",\"levelValue\":\"任意\",\"equipValue\":\"任意\",\"traitLevelText\":\"3+\",\"id\":\"DA_Jazz19\",\"key\":\"DA_Jazz19\",\"traitLevelIdx\":\"1,2\"}],\"exclusionFilterOptionResults\":[],\"warnings\":[]}",
+   "team_url": "https://www.datatft.com/team-builder/DVf3BwBtCCGzCJUDKUCLUyVUK3BeCDBpWjU3BoBfBYXmWYXIZcQ%7CoBoFoIpRACrGsAszsls19",
+   "early_team_url": "https://www.datatft.com/team-builder/CUCIUsOWmVWuWUe%7CoBoFoIpRACrGsAszsls19",
+   "updated_at": "2026-12-02T21:49:11"
+  },
+  {
+   "id": 16356,
+   "title": "安妮专属强化",
+   "tier": "C",
+   "difficulty": 2,
+   "tags": [
+    "6级追三星"
+   ],
+   "main_unit": "DA_Annie19",
+   "title_api": [
+    "DA_Annie19",
+    "DA_IonicSpark19"
+   ],
+   "text": {
+    "core": "拿到【举高点，提伯斯！我看不见舞台】强化后，安妮变成魔法术士，开局安妮直接跳到提伯斯身上，由提伯斯承受所有伤害。",
+    "open": "第一个海克斯拿到【举高点，提伯斯！我看不见舞台】强化后",
+    "early": "前期两主唱或者两主宰搭配任意三离子火花过渡，选秀优先拿大棒，尽量走连胜。",
+    "mid": "3-2拉6搜到全员两星转连胜，安妮三星后即可上人口。开7离子火花吃奖励上9。",
+    "final": "安妮三星后用7离子火花给的奖励划水上9，9级补上吸血鬼给安妮开法师羁绊，d到吸血鬼与格温的二星阵容即可大成。",
+    "tips": []
+   },
+   "equips": [
+    {
+     "unit": "DA_Annie19",
+     "builds": [
+      [
+       "DA_JeweledGauntlet",
+       "DA_NashorsTooth",
+       "DA_StrikersFlail"
+      ],
+      [
+       "DA_Artifact_Dawncore",
+       "DA_Artifact_LichBane",
+       "DA_Artifact_EternalPact"
+      ],
+      [
+       "DA_SpearOfShojin",
+       "DA_BlueBuff",
+       "DA_HextechGunblade"
+      ]
+     ]
+    },
+    {
+     "unit": "DA_Tibbers19",
+     "builds": [
+      [
+       "DA_GargoyleStoneplate",
+       "DA_SpiritVisage",
+       "DA_WarmogsArmor"
+      ],
+      [
+       "DA_Artifact_MogulsMail",
+       "DA_Artifact_ForbiddenIdol",
+       "DA_Artifact_LightshieldCrest"
+      ],
+      [
+       "DA_Crownguard",
+       "DA_SteadfastHeart",
+       "DA_ProtectorsVow"
+      ]
+     ]
+    },
+    {
+     "unit": "DA_Gwen19",
+     "builds": [
+      [
+       "DA_VoidStaff",
+       "DA_JeweledGauntlet",
+       "DA_EdgeOfNight"
+      ],
+      [
+       "DA_Artifact_WitsEnd",
+       "DA_Artifact_InfinityForce",
+       "DA_Artifact_Mittens"
+      ]
+     ]
+    }
+   ],
+   "conditions": "{\"filterOptionResults\":[{\"switchVal\":true,\"type\":\"hero\",\"name\":\"安妮\",\"levelValue\":\"3+\",\"equipValue\":\"任意\",\"attackEquipValue\":\"2+\",\"id\":\"919001\",\"key\":\"DA_Annie19\"}],\"exclusionFilterOptionResults\":[],\"warnings\":[]}",
+   "team_url": "https://www.datatft.com/team-builder/Emy3BwBtCC*3FVyKVILlD3BfBpBZSVlTUB3BpCDBi*3-1aYOblJ%7CBzpMrLrYsrstswszogs19",
+   "early_team_url": "https://www.datatft.com/team-builder/CVIIkrVUBWVvXWm%7CBzpMrLrYsrstswszogs19",
+   "updated_at": "2026-12-02T21:49:11"
+  },
+  {
+   "id": 16397,
+   "title": "7五杀凯尔",
+   "tier": "D",
+   "difficulty": 2,
+   "tags": [
+    "速升8级"
+   ],
+   "main_unit": "DA_Kayle19",
+   "title_api": [
+    "DA_Mordekaiser19",
+    "五杀摇滚"
+   ],
+   "text": {
+    "core": "7五杀乐队高属性和处决，凯尔打频率，莫德凯撒打控制。",
+    "open": "起手有鬼索的狂暴之刃或五杀乐队弈子数量多可以选择这套阵容。",
+    "early": "三五杀乐队搭配任意主宰前排，纳尔带鬼索的狂暴之刃打工，能连胜尽量连胜，没鬼索的狂暴之刃选秀拿无用大棒攻速。",
+    "mid": "五杀乐队棋子二星直接合，因为解锁莫德凯撒需要星级。4-1钱够直接拉到8级大D，找出凯尔和约里克双二星，随后存钱上9。",
+    "final": "上到9级找到二星莫德凯撒阵容即可大成，有五杀乐队转可以下掉纳尔补优质五费弈子。",
+    "tips": []
+   },
+   "equips": [
+    {
+     "unit": "DA_Kayle19",
+     "builds": [
+      [
+       "DA_GuinsoosRageblade",
+       "DA_JeweledGauntlet",
+       "DA_StrikersFlail"
+      ],
+      [
+       "DA_Artifact_StatikkShiv",
+       "DA_Artifact_NavoriFlickerblade",
+       "DA_Artifact_GamblersBlade"
+      ],
+      [
+       "DA_VoidStaff",
+       "DA_RedBuff",
+       "DA_GiantSlayer"
+      ]
+     ]
+    },
+    {
+     "unit": "DA_Yorick19",
+     "builds": [
+      [
+       "DA_GargoyleStoneplate",
+       "DA_SpiritVisage",
+       "DA_WarmogsArmor"
+      ],
+      [
+       "DA_Artifact_MogulsMail",
+       "DA_Artifact_TheIndomitable",
+       "DA_Artifact_LightshieldCrest"
+      ],
+      [
+       "DA_ProtectorsVow",
+       "DA_IonicSpark",
+       "DA_SunfireCape"
+      ]
+     ]
+    },
+    {
+     "unit": "DA_Mordekaiser19",
+     "builds": [
+      [
+       "DA_GuinsoosRageblade",
+       "DA_Quicksilver",
+       "DA_EdgeOfNight"
+      ]
+     ]
+    }
+   ],
+   "conditions": "{\"filterOptionResults\":[{\"switchVal\":true,\"type\":\"trait\",\"name\":\"五杀摇滚\",\"levelValue\":\"任意\",\"equipValue\":\"任意\",\"traitLevelText\":\"7+\",\"id\":\"DA_Pentakill19\",\"key\":\"DA_Pentakill19\",\"traitLevelIdx\":\"2,3\"}],\"exclusionFilterOptionResults\":[],\"warnings\":[]}",
+   "team_url": "https://www.datatft.com/team-builder/DVf3BwBtCCJUyOVe3BeBZCBQjZRYaVUK3BeCDBpWUeXWuazCbUC%7CpEoIompipRswshszs19",
+   "early_team_url": "https://www.datatft.com/team-builder/CUCDUsVWuWUeXWm%7CpEoIompipRACswshszs19",
+   "updated_at": "2026-12-04T05:38:38"
+  },
+  {
+   "id": 16373,
+   "title": "真实伤害 亚索",
+   "tier": "D",
+   "difficulty": 2,
+   "tags": [
+    "速升8级"
+   ],
+   "main_unit": "DA_Yasuo19",
+   "title_api": [
+    "DA_Akali_TrueDamage19",
+    "DA_TrueDamage19"
+   ],
+   "text": {
+    "core": "通过真实伤害羁绊获得额外奖励，速度上9补出上限",
+    "open": "起手野怪爆出真实伤害二三费棋子，能迅速开出三真实伤害。或第一个海克斯获得真实伤害转职能开出三真实伤害。",
+    "early": "前期开出三真实伤害尽量选择B面连败，因为选择A面很难四阶段解锁阿卡丽",
+    "mid": "连败到3-7，拉8之前一回合先7级存够85金币解锁派克。如果经济足够4-1回合拉8搜卡，D到亚索二星，四费主宰或者护卫任意前排二星。随后立刻把真实伤害从B面切换到A面，根据场面质量判断是否收菜，需要考虑如果不收会不会没有容错，这些需要精准战力判断。",
+    "final": "九级D出2星派克和2星阿卡丽，没有功能装可以补功能五费卡，或者开两经纪人或单挂芮尔。",
+    "tips": []
+   },
+   "equips": [
+    {
+     "unit": "DA_Yasuo19",
+     "builds": [
+      [
+       "DA_Bloodthirster",
+       "DA_SteraksGage",
+       "DA_TitansResolve"
+      ],
+      [
+       "DA_Artifact_DeathsDefiance",
+       "DA_Artifact_HellfireHatchet",
+       "DA_Artifact_GoldCollector"
+      ],
+      [
+       "DA_EdgeOfNight",
+       "DA_InfinityEdge",
+       "DA_HandOfJustice"
+      ]
+     ]
+    },
+    {
+     "unit": "DA_Leona19",
+     "builds": [
+      [
+       "DA_WarmogsArmor",
+       "DA_SpiritVisage",
+       "DA_GargoyleStoneplate"
+      ],
+      [
+       "DA_Artifact_TheIndomitable",
+       "DA_Artifact_Hullcrusher",
+       "DA_Artifact_MogulsMail"
+      ],
+      [
+       "DA_Crownguard",
+       "DA_SteadfastHeart",
+       "DA_SunfireCape"
+      ]
+     ]
+    },
+    {
+     "unit": "DA_Akali_TrueDamage19",
+     "builds": [
+      [
+       "DA_EdgeOfNight",
+       "DA_JeweledGauntlet",
+       "DA_HandOfJustice"
+      ],
+      [
+       "DA_Artifact_ZhonyasParadox",
+       "DA_Artifact_SeekersArmguard",
+       "DA_Artifact_InfinityForce"
+      ],
+      [
+       "DA_Bloodthirster",
+       "DA_RabadonsDeathcap",
+       "DA_TitansResolve"
+      ]
+     ]
+    }
+   ],
+   "conditions": "{\"filterOptionResults\":[{\"switchVal\":true,\"type\":\"hero\",\"name\":\"阿卡丽（真实伤害）\",\"levelValue\":\"任意\",\"equipValue\":\"任意\",\"attackEquipValue\":\"2+\",\"id\":\"919953\",\"key\":\"DA_Akali_TrueDamage19\"},{\"switchVal\":true,\"type\":\"trait\",\"name\":\"真实伤害\",\"levelValue\":\"任意\",\"equipValue\":\"任意\",\"traitLevelText\":\"3+\",\"id\":\"DA_TrueDamage19\",\"key\":\"DA_TrueDamage19\",\"traitLevelIdx\":\"0,1,2,3,4,5\"}],\"exclusionFilterOptionResults\":[],\"warnings\":[]}",
+   "team_url": "https://www.datatft.com/team-builder/DVl3BwCCBtJYl2BxCAKVhVXB3BgBbBaWmR3BZBuBpXejZYuaYmbix%7CoVpRqWpeqZtjtEslous19",
+   "early_team_url": "https://www.datatft.com/team-builder/PVhVYbWYm%7CoVpRqWpeqZtjtEslous19",
+   "updated_at": "2026-12-02T21:49:11"
+  }
+ ]
+}

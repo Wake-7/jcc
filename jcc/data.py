@@ -39,6 +39,7 @@ class SetData:
     traits: dict[str, dict]
     items: dict[str, dict]
     augments: dict[str, dict]
+    aliases: dict[str, dict[str, str]] = field(default_factory=dict, repr=False)
     _name_index: dict[str, list[str]] = field(default_factory=dict, repr=False)
 
     # ---------- 规则表 ----------
@@ -73,9 +74,20 @@ class SetData:
     def item_key(self, name_or_key: str) -> str | None:
         if name_or_key in self.items:
             return name_or_key
+        name_or_key = self.aliases.get("items", {}).get(name_or_key.strip(), name_or_key)
         n = _norm(name_or_key)
         for k, it in self.items.items():
             if n in (_norm(it.get("name_zh") or ""), _norm(it.get("name_en") or "")):
+                return k
+        return None
+
+    def trait_key(self, name_or_key: str) -> str | None:
+        if name_or_key in self.traits:
+            return name_or_key
+        name_or_key = self.aliases.get("traits", {}).get(name_or_key.strip(), name_or_key)
+        n = _norm(name_or_key)
+        for k, t in self.traits.items():
+            if n in (_norm(t.get("name_zh") or ""), _norm(t.get("name_en") or "")):
                 return k
         return None
 
@@ -83,6 +95,7 @@ class SetData:
     def champion(self, name_or_key: str) -> Champion:
         if name_or_key in self.champions:
             return self.champions[name_or_key]
+        name_or_key = self.aliases.get("champions", {}).get(name_or_key.strip(), name_or_key)
         keys = self._name_index.get(_norm(name_or_key), [])
         if len(keys) == 1:
             return self.champions[keys[0]]
@@ -138,5 +151,6 @@ def load_set(set_number: int = 19, root: Path | None = None) -> SetData:
         traits={t["key"]: t for t in read("traits")},
         items={i["key"]: i for i in read("items")},
         augments={a["key"]: a for a in read("augments")},
+        aliases=read("aliases") if (d / "aliases.json").exists() else {},
         _name_index=index,
     )

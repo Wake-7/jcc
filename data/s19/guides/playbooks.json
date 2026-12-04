@@ -1,0 +1,556 @@
+{
+ "meta": {
+  "source": "data/s19/guides/datatft.json（datatft.com 热门阵容的文字攻略）",
+  "extracted_by": "LLM（Claude）按 docs/playbook-extraction.md 的格式逐条抽取，每一步都附原文引用，由 jcc/playbook.py 校验",
+  "extracted_at": "2026-12-04",
+  "notes": "棋子、羁绊、装备、海克斯写中文名（可用俗称），加载时解析成游戏键；until/after 写成 \"名字:星级\"。"
+ },
+ "playbooks": [
+  {
+   "source_id": 16415, "name": "合奏十七 娑娜", "style": "fast10", "carry": "娑娜",
+   "core": ["娑娜:1"],
+   "open": {"traits": ["合奏:2"], "econ_augment": true,
+            "quote": "开局有二到三合奏，有质量能过渡且拿到经济海克斯即可考虑玩这套阵容"},
+   "early": {"streak": "any", "traits": ["合奏:3"], "carousel": [],
+             "quote": "2阶段越早开出三合奏越好"},
+   "steps": [
+    {"phase": "mid", "do": "roll", "level": 8, "condition": "血量不健康，且合奏里有能构筑主流阵容的四费卡（迫降 8 级四费阵容）",
+     "quote": "如果血量不健康且合奏里有能构筑主流阵容的四费卡可迫降84"},
+    {"phase": "mid", "do": "no_roll", "level": 9, "quote": "九级解锁史密奇后不D牌"},
+    {"phase": "mid", "do": "level", "level": 10, "quote": "存钱一波冲到10级解锁琴女"},
+    {"phase": "late", "do": "roll", "level": 10, "board_star": 2, "quote": "把整体质量D到全员二星阵容即可大成"}
+   ],
+   "unlocks": [{"unit": "史密奇", "how": "9 级", "quote": "九级解锁史密奇"},
+               {"unit": "娑娜", "how": "10 级", "quote": "十级解锁琴女"}],
+   "late_adds": [],
+   "notes": ["海克斯三经济速冲十人口，保留三合奏", "琴女可以消化除青龙刀以外的所有输出装备，琴女选择 K/DA 羁绊减蓝条"]
+  },
+  {
+   "source_id": 16351, "name": "高能流行吉格斯", "style": "reroll", "roll_level": 5, "carry": "吉格斯",
+   "core": ["吉格斯:3", "可酷伯:3"],
+   "open": {"units": ["吉格斯:2"], "item_type": "AP", "quote": "开局白嫖两星吉格斯且装备法系"},
+   "early": {"streak": "any", "traits": [], "carousel": [], "quote": "前期用手里的强势卡过渡，存利息"},
+   "steps": [
+    {"phase": "early", "do": "roll", "rolls": 4, "by": "2-4", "quote": "在选秀回合前d四次商店解锁芬妮"},
+    {"phase": "mid", "do": "roll", "level": 5, "board_star": 2, "quote": "5级d到全员两星"},
+    {"phase": "mid", "do": "slow_roll", "level": 5, "keep_gold": 30, "until": ["吉格斯:3", "可酷伯:3"], "quote": "卡30慢d"},
+    {"phase": "late", "do": "level", "level": 6, "after": ["吉格斯:3"], "quote": "吉格斯三星后升6级"},
+    {"phase": "late", "do": "slow_roll", "level": 6, "until": ["芬妮:3", "璐璐:3", "崔丝塔娜:3"], "quote": "6级d芬妮露露和崔丝塔娜三星"},
+    {"phase": "late", "do": "level", "quote": "即可上人口上高费卡"}
+   ],
+   "unlocks": [{"unit": "芬妮", "how": "2 阶段选秀前 D 牌 4 次", "quote": "在选秀回合前d四次商店解锁芬妮"}],
+   "late_adds": [],
+   "notes": ["输出装优先给吉格斯", "散件优先合吉格斯能用的输出装"]
+  },
+  {
+   "source_id": 16408, "name": "拼多多阿狸梅尔", "style": "fast8", "carry": "阿狸",
+   "core": ["阿狸:2", "梅尔:2"],
+   "open": {"item_type": "AP", "quote": "开局法系装备居多，场面质量不足以走出大连胜玩到九五"},
+   "early": {"streak": "any", "traits": ["法师:2"], "carousel": ["无用大棒", "女神之泪"], "quote": "选秀优先拿大棒眼泪"},
+   "steps": [
+    {"phase": "mid", "at": "4-1", "do": "level", "level": 8, "quote": "4-1或4-2上8大搜"},
+    {"phase": "mid", "at": "4-1", "do": "roll", "level": 8, "until": ["梅尔:2", "阿狸:2"],
+     "condition": "再找一个两星四费前排（蕾欧娜或盖伦，哪个先 2 星用哪个当主坦）",
+     "quote": "上8大搜两星梅尔、两星狐狸以及两星四费前排"},
+    {"phase": "late", "do": "level", "level": 9, "quote": "9级解锁史密奇换掉巴德"}
+   ],
+   "unlocks": [{"unit": "史密奇", "how": "9 级", "quote": "9级解锁史密奇"}],
+   "late_adds": ["芮尔", "蒙多", "豹女", "洛"],
+   "notes": ["过渡不了留意三真实伤害或三合奏补充经济", "能解锁洛优先补洛", "9 级没钱时开三爵士乐即可大成"]
+  },
+  {
+   "source_id": 16347, "name": "爆梗重拳瑟提", "style": "reroll", "roll_level": 5, "carry": "瑟提",
+   "core": ["瑟提:3", "凯隐:3"],
+   "open": {"augments": ["爆梗重拳"], "hero_augment_required": true, "units": ["瑟提"],
+            "quote": "野怪环节瑟提数量多，海克斯拿到 爆梗重拳 可以选择这套阵容"},
+   "early": {"streak": "any", "traits": ["心之钢:3", "主唱:2"], "carousel": ["暴风大剑"], "quote": "选秀优先拿大剑"},
+   "steps": [
+    {"phase": "mid", "at": "3-1", "do": "slow_roll", "until": ["瑟提:3", "凯隐:3"], "quote": "3-1出野可以小抽一点"},
+    {"phase": "late", "do": "save", "after": ["瑟提:3", "凯隐:3"], "quote": "瑟提，凯隐三星后开始存钱"},
+    {"phase": "late", "do": "roll", "level": 8, "until": ["永恩:2"], "condition": "容错少（血量低）",
+     "quote": "容错少可以在8级大抽两星永恩继承凯隐装备"}
+   ],
+   "unlocks": [],
+   "late_adds": ["蕾欧娜"],
+   "notes": ["二阶段不能连胜也要多换怪", "前排可以选择俄洛伊或蜘蛛，哪个数量多追哪个", "抽到二星蕾欧娜直接继承主坦装备"]
+  },
+  {
+   "source_id": 16352, "name": "kda妮蔻", "style": "reroll", "roll_level": 5, "carry": "妮蔻",
+   "core": ["妮蔻:3", "古拉加斯:3"],
+   "open": {"units": ["妮蔻"], "item_type": "AP", "quote": "野怪环节妮蔻数量多，法系装备多"},
+   "early": {"streak": "any", "traits": ["护卫:2", "天才:2"], "carousel": ["金铲铲"], "quote": "选秀或海克斯有铲可拿"},
+   "steps": [
+    {"phase": "early", "do": "roll", "rolls": 4, "by": "2-4", "quote": "2阶段选秀前D四下解锁萨勒芬妮"},
+    {"phase": "mid", "at": "3-1", "do": "slow_roll", "level": 5, "keep_gold": 50, "until": ["妮蔻:3"],
+     "quote": "3-1出野后开始5级d妮蔻，尽量卡50利息"},
+    {"phase": "mid", "do": "level", "level": 6, "after": ["妮蔻:3"], "quote": "妮蔻三星以后上6级"},
+    {"phase": "mid", "do": "slow_roll", "level": 6, "until": ["古拉加斯:3"], "quote": "追古拉加斯三星"},
+    {"phase": "late", "do": "level", "quote": "凑齐其余KDA棋子星级"}
+   ],
+   "unlocks": [{"unit": "萨勒芬妮", "how": "2 阶段选秀前 D 牌 4 次", "quote": "2阶段选秀前D四下解锁萨勒芬妮"}],
+   "late_adds": [],
+   "notes": ["K/DA 到达 15 星级后是质变", "萨勒芬妮数量少时，4 阶段可换成其余 K/DA 棋子", "海克斯拿到超强经济可定阵"]
+  },
+  {
+   "source_id": 16362, "name": "艾克玛尔扎哈", "style": "reroll", "roll_level": 7, "carry": "玛尔扎哈",
+   "core": ["玛尔扎哈:3", "艾克:3"],
+   "open": {"units": ["玛尔扎哈"], "items": ["无用大棒"], "quote": "开局拿到玛尔扎哈或无用大棒多可以考虑"},
+   "early": {"streak": "win", "traits": ["主宰:2", "天才:2"], "carousel": [], "quote": "尽量走连胜，存利息"},
+   "steps": [
+    {"phase": "mid", "do": "roll", "level": 7, "board_star": 2, "quote": "拉7D到全员2星"},
+    {"phase": "mid", "do": "slow_roll", "level": 7, "keep_gold": 50, "until": ["艾克:3", "玛尔扎哈:3"], "quote": "开始存钱卡利息慢D艾克蚂蚱三星"},
+    {"phase": "late", "do": "level", "after": ["玛尔扎哈:3", "艾克:3"], "quote": "玛尔扎哈、艾克三星后再提升人口"},
+    {"phase": "late", "do": "level", "level": 9, "quote": "拉到9级可换掉拉克丝上纳什男爵"}
+   ],
+   "unlocks": [],
+   "late_adds": ["纳什男爵"],
+   "notes": ["输出装优先给玛尔扎哈", "玛尔扎哈自带减抗，阵容不刚需虚空之杖", "前期多保留玛尔扎哈的数量"]
+  },
+  {
+   "source_id": 16355, "name": "雷克顿专属强化", "style": "reroll", "roll_level": 6, "carry": "雷克顿",
+   "core": ["雷克顿:3", "艾希:3"],
+   "open": {"augments": ["救生员值班中"], "hero_augment_required": true, "quote": "第一个海克斯拿到【救生员值班中】强化后可玩这套阵容"},
+   "early": {"streak": "any", "traits": ["海之歌:3", "主唱:2"], "carousel": ["暴风大剑", "反曲之弓"], "quote": "选秀优先拿暴风大剑或反曲之弓"},
+   "steps": [
+    {"phase": "mid", "at": "3-1", "do": "level", "level": 6, "quote": "3-1拉6搜卡"},
+    {"phase": "mid", "at": "3-1", "do": "roll", "level": 6, "until": ["雷克顿:2", "艾希:2"], "quote": "搜到雷克顿和艾希双2星"},
+    {"phase": "mid", "do": "slow_roll", "level": 6, "until": ["雷克顿:3", "艾希:3"], "quote": "开始存钱慢D"},
+    {"phase": "mid", "at": "4-1", "do": "roll", "level": 6, "until": ["雷克顿:3", "艾希:3"], "quote": "4-1大搜一波找出雷克顿和艾希三星"},
+    {"phase": "late", "do": "level", "level": 7, "after": ["雷克顿:3", "艾希:3"], "quote": "2费双三后拉7"},
+    {"phase": "late", "do": "slow_roll", "level": 7, "until": ["加里奥:3", "乌鸦:3"], "any": true, "quote": "加里奥乌鸦可以选一个数量多的追三"},
+    {"phase": "late", "do": "roll", "level": 8, "until": ["龙女:2"], "condition": "加里奥、乌鸦数量都不可观",
+     "quote": "则拉8找龙女二星作为阵容主坦"}
+   ],
+   "unlocks": [],
+   "late_adds": ["泽丽", "努努"],
+   "notes": ["9 级可补泽丽、努努或功能性五费卡"]
+  },
+  {
+   "source_id": 16377, "name": "爵士乐泽丽", "style": "fast9", "carry": "泽丽",
+   "core": ["泽丽:2", "蒙多:2"],
+   "open": {"item_type": "AD", "econ_augment": true, "quote": "开局棋子质量较高，物理装多，拿到经济海克斯可考虑"},
+   "early": {"streak": "win", "traits": [], "carousel": ["暴风大剑"], "quote": "尽量打连胜过渡，选秀优先拿暴风大剑"},
+   "steps": [
+    {"phase": "mid", "do": "level", "level": 9, "condition": "大连胜", "quote": "大连胜可以接受四阶段扛着直接跳九"},
+    {"phase": "mid", "do": "roll", "level": 8, "condition": "不是大连胜，小 D 稳血", "quote": "不是大连胜可在8级小d一手稳稳血量"},
+    {"phase": "mid", "do": "roll", "level": 9, "until": ["泽丽:2", "蒙多:2"], "quote": "然后d泽丽和蒙多的两星"},
+    {"phase": "late", "do": "level", "after": ["泽丽:2", "蒙多:2"], "quote": "泽丽和蒙多两星成型后，有经济可以继续上人口"}
+   ],
+   "unlocks": [{"unit": "史密奇", "how": "9 级开 8 个羁绊", "quote": "九级开8个羁绊解史密奇"}],
+   "late_adds": [],
+   "notes": ["不推荐三经济连败速冲", "依靠爵士乐的血量和增伤灵活变阵"]
+  },
+  {
+   "source_id": 16413, "name": "牛头阿萝拉", "style": "fast8", "carry": "阿萝拉",
+   "core": ["阿萝拉:2", "牛头:2"],
+   "open": {"item_type": "AP", "econ_augment": true, "quote": "开局法系装备居多，拿到经济海克斯即可玩这套阵容"},
+   "early": {"streak": "win", "traits": [], "carousel": ["无用大棒"], "quote": "能连胜尽量连胜，选秀优先拿大棒"},
+   "steps": [
+    {"phase": "mid", "at": "3-7", "do": "level", "level": 7, "condition": "升级时手里有 85 金币，牛头和派克一起解锁",
+     "quote": "最好的节奏是3-7拉7正好有85金币"},
+    {"phase": "mid", "at": "4-1", "do": "roll", "until": ["阿萝拉:2", "牛头:2"], "quote": "4-1开始大D，阿萝拉牛头双二即可攒钱上人口"},
+    {"phase": "late", "do": "level", "level": 9, "after": ["阿萝拉:2", "牛头:2"], "quote": "牛头阿萝拉二星以后拉9"},
+    {"phase": "late", "do": "roll", "level": 9, "board_star": 2, "quote": "把五费卡全D到二星阵容即可大成"}
+   ],
+   "unlocks": [{"unit": "牛头", "how": "7 级", "quote": "中期不能急着拉7解牛头"},
+               {"unit": "派克", "how": "85 金币", "quote": "因为要凑够85金币解锁派克"}],
+   "late_adds": ["卡牌", "芮尔", "卢锡安"],
+   "notes": ["优先做阿萝拉装备，派克最好有夜刃", "9 级可补卡牌给阿萝拉牵线，或补芮尔开两 R&B，没钱补卢锡安开三爵士乐"]
+  },
+  {
+   "source_id": 16409, "name": "爵士乐猫咪金克丝", "style": "fast8", "carry": "金克丝",
+   "core": ["悠米:2", "龙女:2"],
+   "open": {"item_type": "AP", "econ_augment": true, "quote": "法系装备开局，且拿到经济海克斯没办法玩九五就可以玩这套阵容"},
+   "early": {"streak": "win", "traits": ["离子火花:3", "天才:2"], "carousel": ["无用大棒"], "quote": "选秀优先拿大棒，尽量连胜过渡"},
+   "steps": [
+    {"phase": "mid", "do": "level", "level": 7, "quote": "7级把三件装备给到离子或制作人解锁金克丝"},
+    {"phase": "mid", "at": "4-1", "do": "roll", "until": ["猫咪:2", "龙女:2"], "quote": "4-1开始大抽体系牌，抽到猫咪和龙女二星"},
+    {"phase": "mid", "do": "level", "level": 9, "after": ["猫咪:2", "龙女:2"], "quote": "即可存钱上9"},
+    {"phase": "late", "do": "roll", "level": 9, "until": ["女枪:2"], "quote": "抽到女枪二星可以替换掉卢锡安"},
+    {"phase": "late", "do": "roll", "level": 9, "board_star": 2, "quote": "五费卡全员二星阵容大成"}
+   ],
+   "unlocks": [{"unit": "金克丝", "how": "7 级给离子火花或音乐制作人棋子 3 件装备", "quote": "7级把三件装备给到离子或制作人解锁金克丝"},
+               {"unit": "史密奇", "how": "9 级", "quote": "九级解锁史密奇"}],
+   "late_adds": ["女枪"],
+   "notes": ["9 级开出 3 爵士乐"]
+  },
+  {
+   "source_id": 16350, "name": "凯南强化", "style": "reroll", "roll_level": 5, "carry": "凯南",
+   "core": ["凯南:3", "内瑟斯:3"],
+   "open": {"augments": ["他是电 他是光"], "hero_augment_required": true, "units": ["凯南"], "quote": "野怪凯南数量多且拿到凯南专属强化"},
+   "early": {"streak": "any", "traits": ["护卫:2"], "carousel": ["拳套", "无用大棒"], "quote": "选秀优先拿拳套大棒"},
+   "steps": [
+    {"phase": "mid", "at": "3-1", "do": "roll", "board_star": 2, "quote": "3-1出野d到整体两星"},
+    {"phase": "mid", "do": "slow_roll", "keep_gold": 50, "until": ["内瑟斯:3", "凯南:3"], "quote": "随后卡50慢d内瑟斯与凯南三星"},
+    {"phase": "late", "do": "level", "after": ["凯南:3"], "quote": "凯南三星后再提升人口"},
+    {"phase": "late", "do": "roll", "level": 8, "until": ["蕾欧娜:1"], "quote": "上8找出一张蕾欧娜"},
+    {"phase": "late", "do": "roll", "level": 9, "board_star": 2, "quote": "随后上9补出二星五费阵容大成"}
+   ],
+   "unlocks": [],
+   "late_adds": ["蕾欧娜"],
+   "notes": ["凯南数量多可以多 D 一点"]
+  },
+  {
+   "source_id": 16416, "name": "冰甲专属 俄洛伊", "style": "reroll", "roll_level": 6, "carry": "莎弥拉",
+   "core": ["俄洛伊:3", "莎弥拉:3"],
+   "open": {"augments": ["承诺之护"], "quote": "开局有圣盾使的誓约专属海克斯《承诺之护》必拿"},
+   "early": {"streak": "any", "traits": ["主唱:2", "花式射手:2"], "carousel": ["暴风大剑"], "quote": "选秀优先拿暴风之剑"},
+   "steps": [
+    {"phase": "mid", "at": "3-2", "do": "level", "level": 6, "quote": "3-2拉6级开始抽卡"},
+    {"phase": "mid", "at": "3-2", "do": "roll", "level": 6, "until": ["俄洛伊:2", "莎弥拉:2"], "quote": "D到俄洛伊莎弥拉双两星存钱慢d"},
+    {"phase": "mid", "do": "slow_roll", "level": 6, "keep_gold": 50, "until": ["俄洛伊:3", "莎弥拉:3"], "quote": "卡利息慢d三星"},
+    {"phase": "late", "do": "level", "after": ["莎弥拉:3", "俄洛伊:3"], "quote": "莎弥拉俄洛伊双三星拉人口"},
+    {"phase": "late", "do": "roll", "level": 9, "until": ["崔斯特:2"], "quote": "存钱上9补出二星崔斯特阵容即可大成"}
+   ],
+   "unlocks": [{"unit": "莎弥拉", "how": "纳尔带装备", "quote": "纳尔带装备解锁莎弥拉"},
+               {"unit": "锤石", "how": "古典乐羁绊", "quote": "再补古典乐羁绊以便解锁锤石"},
+               {"unit": "派克", "how": "85 金币", "quote": "85金币解锁派克"}],
+   "late_adds": ["琪亚娜", "锤石", "德莱文", "派克", "崔斯特"],
+   "notes": ["连胜时外面过强可多 D 提升质量", "后期把其余主唱换成锤石，纳尔换成薇恩补德莱文"]
+  },
+  {
+   "source_id": 16414, "name": "爵士乐薇恩", "style": "fast8", "carry": "薇恩",
+   "core": ["薇恩:2"],
+   "open": {"items": ["羊刀"], "econ_augment": true, "quote": "野怪爆出羊刀可直接选择这套阵容"},
+   "early": {"streak": "any", "traits": ["摇滚恶魔:3"], "carousel": ["反曲之弓", "暴风大剑"], "quote": "选秀优先拿攻速和大剑"},
+   "steps": [
+    {"phase": "mid", "do": "level", "level": 7, "condition": "存够 85 金币再升，派克和薇恩一起解锁", "quote": "存够85金币七级把派克和薇恩一同解锁"},
+    {"phase": "mid", "do": "roll", "level": 8, "quote": "随后拉8D牌"},
+    {"phase": "late", "do": "level", "level": 9, "quote": "拉到9级上永恩或凯隐凑够九个羁绊解锁史密奇"},
+    {"phase": "late", "do": "roll", "level": 9, "board_star": 2, "quote": "五费卡全二星阵容即大成"}
+   ],
+   "unlocks": [{"unit": "薇恩", "how": "7 级", "quote": "七级把派克和薇恩一同解锁"},
+               {"unit": "派克", "how": "85 金币", "quote": "存够85金币"},
+               {"unit": "史密奇", "how": "9 级凑够 9 个羁绊", "quote": "凑够九个羁绊解锁史密奇"}],
+   "late_adds": ["卡牌", "芮尔"],
+   "notes": ["三阶段中期不要着急拉 7", "海克斯第一个拿经济，剩下一装备一战力", "做吸血鬼解锁任务", "主 C 装备齐全后给派克做保命装"]
+  },
+  {
+   "source_id": 16369, "name": "七摇滚薇恩", "style": "fast8", "carry": "薇恩",
+   "core": ["薇恩:2", "派克:2"],
+   "open": {"items": ["羊刀"], "econ_augment": true, "quote": "起手羊刀或有经济海克斯时选择完这套阵容"},
+   "early": {"streak": "any", "traits": ["摇滚恶魔:3"], "carousel": ["反曲之弓", "暴风大剑"], "quote": "选秀优先拿攻速大剑"},
+   "steps": [
+    {"phase": "mid", "at": "3-7", "do": "level", "level": 7, "condition": "手里有 85 金币，顺便解锁派克", "quote": "保证3-7拉7解锁薇恩"},
+    {"phase": "mid", "at": "4-1", "do": "roll", "until": ["薇恩:2"], "condition": "再加任意主宰或主唱四费二星", "quote": "4-1大d"},
+    {"phase": "mid", "do": "level", "level": 9, "after": ["薇恩:2"], "quote": "薇恩二星即可存钱上9"},
+    {"phase": "late", "do": "roll", "level": 9, "until": ["派克:2", "卡牌:2"], "quote": "九级找出二星派克和二星卡牌阵容大成"}
+   ],
+   "unlocks": [{"unit": "薇恩", "how": "7 级", "quote": "保证3-7拉7解锁薇恩"},
+               {"unit": "派克", "how": "85 金币", "quote": "有85块解锁派克"}],
+   "late_adds": ["卡牌"],
+   "notes": ["前期保血", "3 阶段不要着急升 7 级，存钱多换怪"]
+  },
+  {
+   "source_id": 16348, "name": "莉莉娅强化", "style": "reroll", "roll_level": 4, "carry": "莉莉娅",
+   "core": ["莉莉娅:3", "古拉加斯:3"],
+   "open": {"augments": ["我又蹦又唱"], "hero_augment_required": true, "units": ["莉莉娅"],
+            "quote": "开局莉莉娅数量多，第一个海克斯拿到莉莉娅专属即可玩这套阵容"},
+   "early": {"streak": "any", "traits": ["K/DA:3", "护卫:2"], "carousel": ["无用大棒", "女神之泪"], "quote": "选秀优先拿大棒眼泪"},
+   "steps": [
+    {"phase": "early", "do": "roll", "rolls": 4, "by": "2-4", "condition": "可选", "quote": "2阶段选秀之前可以d萨勒芬妮"},
+    {"phase": "mid", "at": "3-1", "do": "roll", "level": 4, "until": ["莉莉娅:2"], "quote": "3-1在4级d牌"},
+    {"phase": "mid", "do": "slow_roll", "level": 4, "keep_gold": 50, "until": ["莉莉娅:3"], "quote": "攒50块慢d"},
+    {"phase": "mid", "do": "level", "level": 6, "after": ["莉莉娅:3"], "quote": "莉莉娅三星后拉6"},
+    {"phase": "mid", "do": "slow_roll", "level": 6, "until": ["酒桶:3"], "quote": "d三星酒桶"},
+    {"phase": "late", "do": "level", "after": ["莉莉娅:3", "酒桶:3"], "quote": "莉莉娅三星酒桶三相后再提升人口"}
+   ],
+   "unlocks": [{"unit": "萨勒芬妮", "how": "2 阶段选秀前 D 牌", "quote": "2阶段选秀之前可以d萨勒芬妮"}],
+   "late_adds": [],
+   "notes": ["莉莉娅数量多可以多 D 一点，数量少 D 到二星停手", "K/DA 凑齐 15 星级质变"]
+  },
+  {
+   "source_id": 16346, "name": "狂斧渐强音 奥拉夫", "style": "reroll", "roll_level": 5, "carry": "奥拉夫",
+   "core": ["奥拉夫:3"],
+   "open": {"augments": ["狂斧渐强音"], "hero_augment_required": true, "units": ["奥拉夫"], "item_type": "AD",
+            "quote": "野怪环节爆物理装多，奥拉夫数量多，拿到【狂斧渐强音】强化"},
+   "early": {"streak": "any", "traits": ["主宰:2"], "carousel": ["反曲之弓", "暴风大剑"], "quote": "选秀优先拿反曲之弓和暴风大剑"},
+   "steps": [
+    {"phase": "mid", "do": "slow_roll", "level": 5, "keep_gold": 50, "until": ["奥拉夫:3"], "quote": "打完野怪5级开始慢D，保持50金币左右利息"},
+    {"phase": "late", "do": "level", "after": ["奥拉夫:3"], "quote": "奥拉夫三星后再提升人口"}
+   ],
+   "unlocks": [],
+   "late_adds": ["约里克", "蔚"],
+   "notes": ["输出装优先给奥拉夫", "前排补到 2 星；没有三星低费主宰和二星四费主宰就用二星乌鸦带装备", "纳尔看数量顺带着追"]
+  },
+  {
+   "source_id": 16360, "name": "爵士专属卢锡安", "style": "reroll", "roll_level": 6, "carry": "卢锡安",
+   "core": ["卢锡安:3", "加里奥:3"],
+   "open": {"augments": ["洗耳恭听"], "units": ["卢锡安"], "quote": "野怪爆出卢锡安或开局拿到洗耳恭听可以选择这套阵容"},
+   "early": {"streak": "win", "traits": ["爵士乐:2", "主唱:2"], "carousel": ["暴风大剑"], "quote": "装备尽量合了打连胜，选秀优先拿暴风大剑"},
+   "steps": [
+    {"phase": "mid", "at": "3-2", "do": "roll", "level": 6, "until": ["卢锡安:2"], "quote": "3-2拉6d出卢锡安二星"},
+    {"phase": "mid", "do": "slow_roll", "level": 7, "until": ["巴德:2", "加里奥:3"], "condition": "卢锡安数量多", "quote": "卢锡安数量多可以直接拉7级d巴德和加里奥"},
+    {"phase": "late", "do": "level", "after": ["卢锡安:3", "加里奥:3"], "quote": "卢锡安加里奥三星后上人口"},
+    {"phase": "late", "do": "roll", "level": 9, "until": ["女枪:1"], "quote": "9级补出女枪"}
+   ],
+   "unlocks": [],
+   "late_adds": ["女枪", "烬"],
+   "notes": ["没有洗耳恭听强度降档", "加里奥不 2 先给其他 2 星主唱带装备", "没有烬先用 EZ 代替，二星烬换掉 EZ"]
+  },
+  {
+   "source_id": 16366, "name": "舞者佛耶戈阿木木", "style": "reroll", "roll_level": 7, "carry": "佛耶戈",
+   "core": ["佛耶戈:3", "贝蕾亚:3"], "core_any": true,
+   "open": {"units": ["佛耶戈", "贝蕾亚"], "quote": "建议野怪爆出佛耶戈或贝蕾亚在考虑"},
+   "early": {"streak": "any", "traits": [], "carousel": ["暴风大剑"], "quote": "选秀多拿暴风大剑"},
+   "steps": [
+    {"phase": "mid", "do": "roll", "level": 7, "board_star": 2, "condition": "大连胜且对子多", "quote": "如果大连胜且对子多可拉7级d到全员两星"},
+    {"phase": "late", "do": "level", "after": ["佛耶戈:3", "贝蕾亚:3"], "any": true, "quote": "佛耶戈或贝蕾亚三星后再提升人口"}
+   ],
+   "unlocks": [],
+   "late_adds": [],
+   "notes": ["尽量不要大连败", "不要太纠结利息", "没有掘墓之前用任意五杀棋子开三五杀", "后期可把没三星的低费舞者换成高费编舞师"]
+  },
+  {
+   "source_id": 16407, "name": "德莱文佛耶戈", "style": "reroll", "roll_level": 7, "carry": "德莱文",
+   "core": ["德莱文:3", "佛耶戈:3", "布隆:3"],
+   "open": {"units": ["佛耶戈"], "item_type": "AD", "quote": "最优开局最好爆出佛耶戈"},
+   "early": {"streak": "any", "traits": ["摇滚恶魔:3", "主宰:2"], "carousel": ["暴风大剑"], "quote": "选秀优先拿大剑"},
+   "steps": [
+    {"phase": "mid", "at": "3-5", "do": "roll", "level": 7, "board_star": 2, "condition": "连败", "quote": "连败就3-5拉7d出整体二星质量开始反打"},
+    {"phase": "mid", "at": "4-1", "do": "slow_roll", "level": 7, "keep_gold": 50, "until": ["德莱文:3", "佛耶戈:3", "布隆:3"], "condition": "连胜",
+     "quote": "连胜的话可以小d或不d多存一点钱4-1启动卡利息慢d"},
+    {"phase": "late", "do": "level", "after": ["德莱文:3", "佛耶戈:3", "布隆:3"], "quote": "德莱文佛耶戈布隆三个三星以后上人口"},
+    {"phase": "late", "do": "roll", "level": 9, "until": ["卡牌:2"], "quote": "最后9级把卡牌d到二星阵容即可大成"}
+   ],
+   "unlocks": [],
+   "late_adds": ["卡牌"],
+   "notes": ["装备先规划德莱文的", "开局物理装多且外面四费物理坑位已满也可以玩"]
+  },
+  {
+   "source_id": 16398, "name": "6护卫烈娜塔", "style": "reroll", "roll_level": 6, "carry": "烈娜塔",
+   "core": ["烈娜塔:3", "内瑟斯:3"],
+   "open": {"units": ["烈娜塔"], "traits": ["护卫:2"], "augments": ["炽天使之拥"], "quote": "开局护卫数量多或爆出烈娜塔，或有炽天使之拥海克斯时"},
+   "early": {"streak": "any", "traits": ["护卫:2"], "carousel": ["无用大棒", "女神之泪"], "quote": "可用两护卫搭配任意二星法系后排棋子"},
+   "steps": [
+    {"phase": "mid", "at": "3-2", "do": "roll", "level": 6, "until": ["烈娜塔:2", "内瑟斯:2"], "quote": "3-2拉6D到烈娜塔和内瑟斯二星"},
+    {"phase": "late", "do": "level", "after": ["烈娜塔:3", "内瑟斯:3"], "quote": "烈娜塔和内瑟斯双三可上人口"}
+   ],
+   "unlocks": [],
+   "late_adds": ["蔚"],
+   "notes": ["蕾欧娜没来时先用提伯斯代替", "武器（贾克斯）看数量和装备决定追不追三，三星可带蔚", "上人口补高费编舞师"]
+  },
+  {
+   "source_id": 16399, "name": "4安可伊泽瑞尔", "style": "reroll", "roll_level": 6, "carry": "伊泽瑞尔",
+   "core": ["伊泽瑞尔:3", "内瑟斯:3"],
+   "open": {"units": ["伊泽瑞尔"], "item_type": "AD", "quote": "开局野怪爆出ez，物理装备多可以走这套阵容"},
+   "early": {"streak": "win", "traits": ["心之钢:3", "主唱:2"], "carousel": ["暴风大剑"], "quote": "能连胜尽量连胜，选秀优先拿暴风大剑"},
+   "steps": [
+    {"phase": "mid", "at": "3-1", "do": "roll", "level": 6, "board_star": 2, "quote": "3-1或3-2开始上6级D牌，d到全员整体二星"},
+    {"phase": "mid", "do": "slow_roll", "level": 6, "keep_gold": 50, "until": ["伊泽瑞尔:3", "内瑟斯:3"], "quote": "随后卡50块慢D"},
+    {"phase": "late", "do": "level", "after": ["伊泽瑞尔:3", "内瑟斯:3"], "quote": "ez和内瑟斯双三星后可上人口"},
+    {"phase": "late", "do": "roll", "level": 9, "until": ["厄运小姐:2"], "quote": "最优可存钱上9找出二星厄运小姐"}
+   ],
+   "unlocks": [],
+   "late_adds": ["巴德", "金克丝", "厄运小姐"],
+   "notes": ["卢锡安看数量决定追不追", "没有烬先用维鲁斯凑 4 安可", "外面带内瑟斯的阵容多，可以只三星 EZ 上人口搜三星奎桑提或三星加里奥"]
+  },
+  {
+   "source_id": 16367, "name": "国风霞", "style": "fast8", "carry": "霞",
+   "core": ["霞:2"],
+   "open": {"item_type": "AD", "econ_augment": true, "quote": "开局拿到经济海克斯且物理装备多"},
+   "early": {"streak": "win", "traits": [], "carousel": ["暴风大剑"], "quote": "前期尽量走连胜"},
+   "steps": [
+    {"phase": "mid", "do": "level", "level": 7, "condition": "3 阶段还没有霞且在连胜", "quote": "3阶段没有霞时如果连胜可拉人口解金克丝保连胜"},
+    {"phase": "mid", "at": "4-1", "do": "roll", "level": 8, "until": ["霞:2"], "condition": "再找一个优质二星前排", "quote": "4-1左右上8级，搜霞和优质前排组合"},
+    {"phase": "late", "do": "roll", "level": 9, "after": ["霞:2"], "until": ["李青:2", "风女:2"], "quote": "可上人口找到李青与风女的二星"}
+   ],
+   "unlocks": [{"unit": "金克丝", "how": "拉人口", "quote": "可拉人口解金克丝"}],
+   "late_adds": ["李青", "风女"],
+   "notes": ["厄运小姐没来之前先用金克丝", "能解锁李青就开四国风，把卷轴给风女，解锁不了就拼优质橙卡", "解锁孙悟空可让他当主坦"]
+  },
+  {
+   "source_id": 16371, "name": "主宰格雷福斯", "style": "fast8", "carry": "格雷福斯",
+   "core": ["格雷福斯:2", "扎克:2"],
+   "open": {"item_type": "AD", "quote": "起手物理装备较多时可以玩这套"},
+   "early": {"streak": "lose", "traits": [], "carousel": [], "quote": "尽量连败，但要多观察外面换怪"},
+   "steps": [
+    {"phase": "mid", "do": "level", "level": 7, "condition": "3 阶段算好钱，存到 85 金币再升", "quote": "三阶段有经济拉7算好钱再拉"},
+    {"phase": "mid", "at": "4-1", "do": "roll", "level": 8, "until": ["扎克:2", "格雷福斯:2"], "quote": "4-1拉8搜出扎克与格雷福斯的两星"},
+    {"phase": "late", "do": "roll", "level": 9, "until": ["派克:2"], "quote": "上9搜出派克两星"}
+   ],
+   "unlocks": [{"unit": "派克", "how": "85 金币", "quote": "需存到85金币解锁阵容核心卡派克"}],
+   "late_adds": ["派克"],
+   "notes": ["男枪的神器或转职能进一步提高上限", "天使没解锁先用任意五杀棋子", "没有功能装优先补功能性五费卡"]
+  },
+  {
+   "source_id": 16372, "name": "古典乐 烬", "style": "fast8", "carry": "烬",
+   "core": ["烬:2", "锤石:2"],
+   "open": {"traits": ["古典乐:2"], "quote": "开局有两古典乐时可以玩这套"},
+   "early": {"streak": "any", "traits": ["护卫:2"], "carousel": [], "quote": "开局用内瑟斯搭配任意护卫"},
+   "steps": [
+    {"phase": "mid", "at": "4-1", "do": "roll", "level": 8, "until": ["烬:2", "锤石:2"], "condition": "锤石已解锁", "quote": "解锁锤石后4-1拉8，大D两星烬与两星锤石"},
+    {"phase": "late", "do": "level", "after": ["烬:2", "锤石:2"], "quote": "烬与锤石二星后存钱上人口"},
+    {"phase": "late", "do": "roll", "level": 9, "board_star": 2, "quote": "慢慢搜到五费卡全二阵容即可大成"}
+   ],
+   "unlocks": [{"unit": "锤石", "how": "敌人被古典乐棋子沉醉 275 秒", "quote": "解锁锤石需要敌人被古典乐棋子沉醉275秒"},
+               {"unit": "弗拉基米尔", "how": "前两排只站一个棋子", "quote": "不要忘记前两排只站一个棋子解锁弗拉基米尔"},
+               {"unit": "史密奇", "how": "9 级", "quote": "可以接受干拉解锁史密奇"}],
+   "late_adds": [],
+   "notes": ["有烈娜塔可以把凯隐换掉，烈娜塔叠沉醉较快"]
+  },
+  {
+   "source_id": 16396, "name": "7离子火花金克丝", "style": "fast9", "carry": "金克丝",
+   "core": ["金克丝:2"],
+   "open": {"traits": ["离子火花:2"], "item_type": "AD", "quote": "开局离子火花体系牌多，物理装备开"},
+   "early": {"streak": "win", "traits": [], "carousel": ["反曲之弓", "暴风大剑"], "quote": "选秀尽量先拿反曲之弓或暴风大剑"},
+   "steps": [
+    {"phase": "mid", "do": "level", "level": 7, "quote": "可以接受干拉7级解锁金克丝保血量"},
+    {"phase": "mid", "at": "4", "do": "roll", "level": 8, "board_star": 2, "quote": "4阶段拉8大D整体质量全员两星"},
+    {"phase": "mid", "do": "level", "level": 9, "quote": "依靠7离子火花每两回合的奖励划水上9"}
+   ],
+   "unlocks": [{"unit": "金克丝", "how": "7 级", "quote": "干拉7级解锁金克丝"}],
+   "late_adds": [],
+   "notes": ["9 级可以拆掉七离子火花，用五费卡补小羁绊提升上限"]
+  },
+  {
+   "source_id": 16417, "name": "寒冰露露", "style": "reroll", "roll_level": 6, "carry": "艾希",
+   "core": ["艾希:3", "璐璐:3"],
+   "open": {"units": ["吉格斯:2"], "quote": "起手有两星吉格斯可以选择玩这套阵容"},
+   "early": {"streak": "any", "traits": [], "carousel": ["暴风大剑"], "quote": "选秀优先拿暴风之剑"},
+   "steps": [
+    {"phase": "mid", "at": "3-2", "do": "roll", "level": 6, "board_star": 2, "quote": "3-2拉6D全员二星"},
+    {"phase": "mid", "do": "slow_roll", "level": 6, "keep_gold": 50, "until": ["艾希:3", "璐璐:3", "安妮:3"], "quote": "随后卡50利息慢D"},
+    {"phase": "late", "do": "level", "after": ["艾希:3", "璐璐:3", "安妮:3"], "quote": "三个二费全部三星后上人口"}
+   ],
+   "unlocks": [{"unit": "可酷伯", "how": "二星吉格斯", "quote": "前期两星吉格斯开解锁可酷伯"},
+               {"unit": "璐璐", "how": "尽早解锁", "quote": "要尽早解锁露露"}],
+   "late_adds": [],
+   "notes": ["前排坦克最好追安妮，追不出来就追雷克顿，但要有一个主唱上场", "上人口补出五海之歌，质量补到全员二星即可大成"]
+  },
+  {
+   "source_id": 16353, "name": "赌卡特琳娜", "style": "reroll", "roll_level": 4, "carry": "卡特琳娜",
+   "core": ["卡特琳娜:3", "凯隐:3"],
+   "open": {"units": ["卡特琳娜", "凯隐"], "augments": ["宝宝学院", "不侦察，不变阵"], "quote": "开局卡特琳娜或者凯隐数量多可以考虑"},
+   "early": {"streak": "win", "traits": ["心之钢:3", "舞者:2"], "carousel": [], "quote": "前期三心之刚两舞者过渡"},
+   "steps": [
+    {"phase": "mid", "at": "3-1", "do": "roll", "level": 4, "board_star": 2, "quote": "出野3-1在4级开始d卡，d到全员2星可以存钱"},
+    {"phase": "mid", "do": "slow_roll", "level": 4, "keep_gold": 50, "until": ["卡特琳娜:3", "凯隐:3"], "quote": "每波卡50开始慢d"},
+    {"phase": "mid", "do": "slow_roll", "level": 6, "after": ["卡特琳娜:3", "凯隐:3"], "until": ["内瑟斯:3"], "quote": "卡特凯隐双3上6级找出内瑟斯三星"},
+    {"phase": "late", "do": "roll", "until": ["永恩:2"], "quote": "上人口找出二星永恩继承凯隐装备"},
+    {"phase": "late", "do": "level", "level": 9, "condition": "血量高", "quote": "血量高可以继续存钱上9补豹女"}
+   ],
+   "unlocks": [],
+   "late_adds": ["永恩", "豹女", "盖伦"],
+   "notes": ["选秀先拿卡特琳娜或凯隐装备的散件", "海克斯拿到宝宝学院或不侦察不变阵有吃鸡实力", "其他坦克站在狗头两格内能吃到回血"]
+  },
+  {
+   "source_id": 16349, "name": "伊莉丝强化", "style": "reroll", "roll_level": 5, "carry": "伊莉丝",
+   "core": ["伊莉丝:3", "俄洛伊:3"],
+   "open": {"augments": ["齿痕"], "hero_augment_required": true, "units": ["伊莉丝"], "item_type": "AP", "quote": "野怪环节伊莉丝数量多，法系装备开"},
+   "early": {"streak": "any", "traits": ["主唱:2", "离子火花:3"], "carousel": ["无用大棒"], "quote": "不能连胜就走五连败保证经济"},
+   "steps": [
+    {"phase": "mid", "at": "3-1", "do": "slow_roll", "keep_gold": 50, "until": ["蜘蛛:3", "俄洛伊:3"], "by": "4-1", "quote": "3-1开始慢D"},
+    {"phase": "late", "do": "level", "after": ["伊莉丝:3", "俄洛伊:3"], "quote": "伊莉丝，俄洛伊三星后再提升人口"},
+    {"phase": "late", "do": "roll", "level": 9, "until": ["格温:2"], "condition": "血量多可直接跳 9", "quote": "血量多可直接跳九补出两星格温"}
+   ],
+   "unlocks": [],
+   "late_adds": ["格温"],
+   "notes": ["蜘蛛数量多就多 D 一点，数量少 D 到二星就存钱", "4-1 之前搜出三星蜘蛛和三星俄洛伊", "龙女没来之前用任意离子火花棋子开三离子火花"]
+  },
+  {
+   "source_id": 16363, "name": "赌卡莎伊芙琳", "style": "reroll", "roll_level": 7, "carry": "卡莎",
+   "core": ["卡莎:3", "伊芙琳:3"],
+   "open": {"units": ["卡莎"], "traits": ["K/DA:2"], "quote": "开局野怪爆出卡莎或其他kda数量多可以选择这套阵容"},
+   "early": {"streak": "win", "traits": ["K/DA:3", "护卫:2"], "carousel": ["反曲之弓"], "quote": "选秀优先拿反曲之弓"},
+   "steps": [
+    {"phase": "mid", "at": "3-5", "do": "roll", "level": 7, "until": ["卡莎:2", "伊芙琳:2"], "quote": "3阶段选完秀拉7d卡莎伊芙琳的二星"},
+    {"phase": "mid", "do": "slow_roll", "level": 7, "keep_gold": 50, "until": ["卡莎:3", "伊芙琳:3"], "quote": "然后存钱卡50利息慢d"},
+    {"phase": "late", "do": "level", "after": ["卡莎:3"], "quote": "卡莎三星后再提升人口"},
+    {"phase": "late", "do": "roll", "level": 8, "until": ["蕾欧娜:2"], "condition": "没有三星酒桶", "quote": "没有则升8找二星蕾欧娜"}
+   ],
+   "unlocks": [],
+   "late_adds": ["蕾欧娜", "卡牌"],
+   "notes": ["K/DA 15 星级以后是质变", "伊芙琳看数量决定追不追", "卡牌没来之前用任意花式射手替代"]
+  },
+  {
+   "source_id": 16370, "name": "心之钢厄斐琉斯", "style": "fast9", "carry": "厄斐琉斯",
+   "core": ["厄斐琉斯:2"],
+   "open": {"items": ["心之钢纹章"], "econ_augment": true, "quote": "开局拿到大经济强化符文或拿到心之钢纹章考虑走这套阵容"},
+   "early": {"streak": "win", "traits": [], "carousel": [], "quote": "没有纹章建议必须连胜"},
+   "steps": [
+    {"phase": "mid", "at": "4-1", "do": "roll", "level": 8, "until": ["拉露恩:2", "永恩:2"], "any": true,
+     "condition": "物理装追永恩，法系装追拉露恩；再找任意主唱或护卫四费前排", "quote": "4-1左右上8级，搜两星拉露恩或者两星永恩"},
+    {"phase": "mid", "do": "level", "level": 9, "quote": "随后存钱上9"},
+    {"phase": "late", "do": "roll", "level": 9, "until": ["厄斐琉斯:2"], "quote": "拉到9级大d两星厄斐琉斯"}
+   ],
+   "unlocks": [{"unit": "厄斐琉斯", "how": "9 级前解锁", "quote": "解锁厄斐琉斯快速攒钱上9"}],
+   "late_adds": ["蒙多"],
+   "notes": ["前期保血", "拉 9 拉得早可以直接开始养蒙多"]
+  },
+  {
+   "source_id": 16365, "name": "四射德莱文", "style": "reroll", "roll_level": 7, "carry": "德莱文",
+   "core": ["德莱文:3", "布隆:3"],
+   "open": {"units": ["德莱文"], "item_type": "AD", "quote": "开局物理装备居多或者起手爆出德莱文时候可以玩这套"},
+   "early": {"streak": "any", "traits": ["主唱:2"], "carousel": ["暴风大剑"], "quote": "选秀优先拿暴风之剑"},
+   "steps": [
+    {"phase": "mid", "do": "roll", "level": 7, "until": ["德莱文:2", "布隆:2"], "quote": "D到德莱文和布隆全部二星"},
+    {"phase": "mid", "do": "slow_roll", "level": 7, "keep_gold": 50, "until": ["德莱文:3", "布隆:3"], "quote": "随后存50慢d"},
+    {"phase": "late", "do": "level", "after": ["德莱文:3"], "quote": "德莱文三星后再提升人口"},
+    {"phase": "late", "do": "roll", "level": 8, "until": ["猫咪:1"], "quote": "8级找到一张猫咪开高大触"}
+   ],
+   "unlocks": [],
+   "late_adds": ["猫咪", "卡牌"],
+   "notes": ["输出装优先给德莱文", "大触打击乐效果前期选打钱发育，后期选攻击力", "布隆和阿木木都可以作为追三前排，卡莎看数量决定追不追"]
+  },
+  {
+   "source_id": 16402, "name": "爵士乐凯尔", "style": "fast8", "carry": "凯尔",
+   "core": ["约里克:2", "凯尔:2"],
+   "open": {"traits": ["五杀乐队:2"], "items": ["羊刀"], "econ_augment": true, "quote": "开局五杀弈子数量多且起手有羊刀，拿到经济海克斯玩这套最优"},
+   "early": {"streak": "win", "traits": ["五杀乐队:3", "主宰:2"], "carousel": ["反曲之弓", "无用大棒"], "quote": "选秀优先拿羊刀散件"},
+   "steps": [
+    {"phase": "mid", "do": "level", "level": 7, "condition": "连胜时可以亏一两块利息", "quote": "连胜可以三阶段亏一两块钱利息拉7解锁凯尔续连胜"},
+    {"phase": "mid", "at": "4-1", "do": "roll", "level": 8, "until": ["约里克:2", "凯尔:2"], "quote": "4-1拉8D约里克凯尔双2星"},
+    {"phase": "mid", "do": "level", "level": 9, "quote": "随后存钱上人口"},
+    {"phase": "late", "do": "roll", "level": 9, "until": ["史密奇:2"], "quote": "史密奇二星阵容大成"}
+   ],
+   "unlocks": [{"unit": "凯尔", "how": "7 级", "quote": "拉7解锁凯尔"},
+               {"unit": "史密奇", "how": "9 级", "quote": "上9自动解锁史密奇"}],
+   "late_adds": ["史密奇"],
+   "notes": ["根据史密奇发的文章调整阵容换成高费卡，尽量不要亏太多羁绊"]
+  },
+  {
+   "source_id": 16356, "name": "安妮专属强化", "style": "reroll", "roll_level": 6, "carry": "安妮",
+   "core": ["安妮:3"],
+   "open": {"augments": ["举高点，提伯斯！我看不到舞台"], "hero_augment_required": true, "quote": "第一个海克斯拿到【举高点，提伯斯！我看不见舞台】强化后"},
+   "early": {"streak": "win", "traits": ["主唱:2", "离子火花:3"], "carousel": ["无用大棒"], "quote": "选秀优先拿大棒，尽量走连胜"},
+   "steps": [
+    {"phase": "mid", "at": "3-2", "do": "roll", "level": 6, "board_star": 2, "quote": "3-2拉6搜到全员两星转连胜"},
+    {"phase": "mid", "do": "level", "after": ["安妮:3"], "quote": "安妮三星后即可上人口"},
+    {"phase": "mid", "do": "level", "level": 9, "quote": "开7离子火花吃奖励上9"},
+    {"phase": "late", "do": "roll", "level": 9, "until": ["吸血鬼:2", "格温:2"], "quote": "d到吸血鬼与格温的二星阵容即可大成"}
+   ],
+   "unlocks": [],
+   "late_adds": ["吸血鬼", "格温"],
+   "notes": ["9 级补上吸血鬼给安妮开法师羁绊"]
+  },
+  {
+   "source_id": 16397, "name": "7五杀凯尔", "style": "fast8", "carry": "凯尔",
+   "core": ["凯尔:2", "约里克:2", "莫德凯撒:2"],
+   "open": {"traits": ["五杀乐队:2"], "items": ["羊刀"], "quote": "起手有鬼索的狂暴之刃或五杀乐队弈子数量多可以选择这套阵容"},
+   "early": {"streak": "win", "traits": ["五杀乐队:3", "主宰:2"], "carousel": ["无用大棒", "反曲之弓"], "quote": "没鬼索的狂暴之刃选秀拿无用大棒攻速"},
+   "steps": [
+    {"phase": "mid", "at": "4-1", "do": "roll", "level": 8, "until": ["凯尔:2", "约里克:2"], "quote": "4-1钱够直接拉到8级大D，找出凯尔和约里克双二星"},
+    {"phase": "mid", "do": "level", "level": 9, "quote": "随后存钱上9"},
+    {"phase": "late", "do": "roll", "level": 9, "until": ["莫德凯撒:2"], "quote": "上到9级找到二星莫德凯撒阵容即可大成"}
+   ],
+   "unlocks": [{"unit": "莫德凯撒", "how": "五杀乐队棋子星级", "quote": "解锁莫德凯撒需要星级"}],
+   "late_adds": [],
+   "notes": ["五杀乐队棋子二星直接合", "有五杀乐队转可以下掉纳尔补优质五费"]
+  },
+  {
+   "source_id": 16373, "name": "真实伤害 亚索", "style": "fast8", "carry": "亚索",
+   "core": ["亚索:2", "派克:2", "阿卡丽(真实伤害):2"],
+   "open": {"traits": ["真实伤害:3"], "quote": "起手野怪爆出真实伤害二三费棋子，能迅速开出三真实伤害"},
+   "early": {"streak": "lose", "traits": ["真实伤害:3"], "carousel": [], "quote": "前期开出三真实伤害尽量选择B面连败"},
+   "steps": [
+    {"phase": "mid", "at": "3-7", "do": "level", "level": 7, "condition": "存够 85 金币解锁派克", "quote": "拉8之前一回合先7级存够85金币解锁派克"},
+    {"phase": "mid", "at": "4-1", "do": "roll", "level": 8, "until": ["亚索:2"], "condition": "经济足够；再找四费主宰或护卫二星前排", "quote": "如果经济足够4-1回合拉8搜卡，D到亚索二星"},
+    {"phase": "late", "do": "roll", "level": 9, "until": ["派克:2", "阿卡丽(真实伤害):2"], "quote": "九级D出2星派克和2星阿卡丽"}
+   ],
+   "unlocks": [{"unit": "派克", "how": "85 金币", "quote": "存够85金币解锁派克"}],
+   "late_adds": ["芮尔"],
+   "notes": ["连败到 3-7", "4-1 拉 8 后立刻把真实伤害从 B 面切到 A 面，根据场面质量判断是否收菜"]
+  }
+ ]
+}

@@ -8,7 +8,7 @@
 | 模块 | 文件 | 内容 |
 |---|---|---|
 | 数据抓取 | `tools/fetch_opgg.py` | 从 OP.GG 游戏指南抓 S19 的棋子、羁绊、装备、海克斯（中英文） |
-| 数据抓取 | `tools/fetch_datatft.py` | 从 datatft.com 抓棋子俗称、规则表、开局事件、海克斯回合 |
+| 数据抓取 | `tools/fetch_datatft.py` | 从 datatft.com 抓棋子俗称、规则表、开局事件、海克斯回合，以及棋子和装备的数字 id（攻略里用） |
 | 赛季数据 | `data/s19/` | 94 个棋子、50 个羁绊、175 件装备、345 个海克斯；`rules.json` 是商店概率、卡池、经济、经验、扣血规则；`datatft.json` 是 datatft 的补充数据，测试会自动和 `rules.json` 交叉核对 |
 | 数据加载 | `jcc/data.py` | 按中文名、英文名、别名、俗称（如"蜘蛛""风男"）查棋子 |
 | 局面 | `jcc/state.py` | 局面 JSON 格式、持有张数、卡池剩余 |
@@ -48,6 +48,32 @@ python tools/fetch_opgg_stats.py --out data/s19/stats
 ```
 
 注意：S19 刚上线，OP.GG 目前只提供全段位统计（不分段位），等数据积累后可以改用高段位数据。
+
+### 运营剧本（攻略 → 结构化打法）
+
+| 模块 | 文件 | 内容 |
+|---|---|---|
+| 攻略抓取 | `tools/fetch_datatft_guides.py` | 抓 datatft.com 热门阵容的文字攻略（成型思路、开启条件、前中后期打法、装备、云铲差异），棋子和装备 id 转成游戏键 |
+| 攻略原文 | `data/s19/guides/datatft.json` | 35 套热门阵容攻略 |
+| 运营剧本 | `data/s19/guides/playbooks.json` | 大模型从攻略抽取的结构化打法：开启条件、前期连胜/连败和过渡羁绊、选秀优先、按回合的升级/大 D/慢 D 步骤（D 到谁几星为止、卡多少利息）、解锁条件、后期补充 |
+| 俗称表 | `data/s19/aliases.json` | 攻略和输入里常见的俗称、错别字（"露露""kda""羊刀""大剑"） |
+| 剧本加载 | `jcc/playbook.py` | 解析名字、校验剧本（每一步的原文引用必须真实出现在攻略里），并对应到 OP.GG 阵容卡片 |
+
+抽取格式和给大模型的提示见 [docs/playbook-extraction.md](docs/playbook-extraction.md)。
+
+```bash
+python -m jcc playbooks
+```
+
+```bash
+python -m jcc playbook 雷克顿专属强化 --quotes
+```
+
+更新攻略原文（35 个请求，约 1 分钟）：
+
+```bash
+python tools/fetch_datatft_guides.py --set 19 --out data/s19/guides
+```
 
 ## 用法
 

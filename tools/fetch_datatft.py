@@ -63,7 +63,11 @@ def normalize(raw: dict, set_number: int, url: str) -> dict:
         names.discard("")
         names.discard(h["displayName"])
         aliases[h["key"]] = {"name_zh": h["displayName"], "cost": h["price"], "aliases": sorted(names),
-                             "unlock_condition_zh": h.get("unlockDesc")}
+                             "unlock_condition_zh": h.get("unlockDesc"), "chess_id": str(h.get("chessId"))}
+
+    equips = {}
+    for e in raw.get(f"equips{s}", []):
+        equips[str(e["equipId"])] = {"key": e.get("key"), "name_zh": e.get("name"), "name_jcc": e.get("jccname")}
 
     rates = [pct(x) for x in raw[f"rates{s}"]]
     rows = [rates[i : i + 5] for i in range(0, len(rates), 5)]
@@ -103,6 +107,7 @@ def normalize(raw: dict, set_number: int, url: str) -> dict:
             "fetched_at": dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds"),
         },
         "champions": aliases,
+        "equip_ids": equips,
         "rules": {
             "shop_odds": shop_odds,
             "pool_size_per_champion": dict(zip(["1", "2", "3", "4", "5"], raw[f"quantitys{s}"])),

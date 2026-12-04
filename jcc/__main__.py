@@ -7,6 +7,8 @@
     python -m jcc comps
     python -m jcc comp "迅击鼓手 雷克顿"
     python -m jcc augment 法师之环
+    python -m jcc playbooks
+    python -m jcc playbook 雷克顿专属强化
 目标写法：名字:星级（3 星 = 9 张），或 名字=张数。
 """
 
@@ -18,6 +20,7 @@ import sys
 from .data import SetData, load_set
 from .econ import gold_to_level, interest, xp_to_next
 from .knowledge import load_knowledge
+from .playbook import PHASES, STREAKS, load_playbooks, match_comp
 from .rolldown import Target, rolldown, rolldown_monte_carlo
 from .shop import ShopModel
 from .state import GameState
@@ -200,6 +203,77 @@ def cmd_augment(args) -> None:
         print("需要它的阵容：" + "、".join(c.name for c in related))
 
 
+def cmd_playbooks(args) -> None:
+    pbs = load_playbooks(args.set)
+    kn = load_knowledge(args.set)
+    print(f"运营剧本 {len(pbs.items)} 套（datatft 热门阵容攻略，LLM 抽取）")
+    print("评级  平均名次  打法 / 剧本 / 对应的 OP.GG 阵容")
+    for p in pbs.items:
+        c, _ = match_comp(p, kn.comps)
+        stat = f"{c.avg_placement:6.2f}" if c else "     —"
+        print(f"{p.tier or '-':<4}  {stat}    {p.style_text}  {p.name}" + (f"  ← {c.name}" if c else ""))
+
+
+def cmd_playbook(args) -> None:
+    pbs = load_playbooks(args.set)
+    kn = load_knowledge(args.set)
+    sd = pbs.sd
+    p = pbs.find(args.name)
+    print(f"{p.name}  [{p.tier}]  {p.style_text}，主 C {sd.champions[p.carry].display}"
+          f"（datatft 攻略 {p.source_id}）")
+    joiner = " 或 " if p.core_any else "、"
+    print("核心：" + joiner.join(g.text(sd) for g in p.core))
+    c, overlap = match_comp(p, kn.comps)
+    if c:
+        print(f"对应统计：{c.name}（{c.style}），平均名次 {c.avg_placement:.2f}，前四率 {c.top4_rate * 100:.1f}%，"
+              f"{c.games} 场，核心重合 {overlap * 100:.0f}%")
+    else:
+        print("对应统计：OP.GG 没有打法一致的阵容")
+
+    o = p.open
+    print("\n开启条件：")
+    bits = []
+    if o["augments"]:
+        names = "、".join(sd.augments[a]["name_zh"] for a in o["augments"])
+        bits.append(("必须拿到 " if o["hero_augment_required"] else "有 ") + names)
+    if o["units"]:
+        bits.append("前期有 " + "、".join(
+            sd.champions[u].display + (f"{o['unit_stars'][u]}星" if u in o["unit_stars"] else "") for u in o["units"]))
+    if o["traits"]:
+        bits.append("有 " + "、".join(f"{t['count'] or ''}{sd.traits[t['key']]['name_zh']}" for t in o["traits"]))
+    if o["items"]:
+        bits.append("有装备 " + _names(sd, o["items"]))
+    if o["item_type"]:
+        bits.append({"AD": "物理装多", "AP": "法系装多"}[o["item_type"]])
+    if o["econ_augment"]:
+        bits.append("拿到经济海克斯")
+    print("  " + "；".join(bits))
+    print(f"  原文：{o['quote']}")
+
+    e = p.early
+    print("\n前期：" + f"{STREAKS[e['streak']]}" +
+          (f"，过渡 " + "、".join(f"{t['count'] or ''}{sd.traits[t['key']]['name_zh']}" for t in e["traits"]) if e["traits"] else "") +
+          (f"，选秀拿 {_names(sd, e['carousel'])}" if e["carousel"] else ""))
+
+    for phase, label in PHASES.items():
+        steps = p.phase_steps(phase)
+        if not steps:
+            continue
+        print(f"\n{label}：")
+        for i, st in enumerate(steps, start=1):
+            print(f"  {i}. {st.describe(sd)}")
+            if args.quotes:
+                print(f"     原文：{st.quote}")
+    if p.unlocks:
+        print("\n解锁：" + "；".join(f"{sd.champions[u['unit']].display}（{u['how']}）" for u in p.unlocks))
+    if p.late_adds:
+        print("后期补充：" + _names(sd, p.late_adds))
+    if p.notes:
+        print("\n要点：")
+        for n in p.notes:
+            print(f"  · {n}")
+
+
 def main(argv: list[str] | None = None) -> None:
     ap = argparse.ArgumentParser(prog="python -m jcc", description="金铲铲 AI 工具（S19）")
     ap.add_argument("--set", type=int, default=19)
@@ -237,6 +311,14 @@ def main(argv: list[str] | None = None) -> None:
     p = sub.add_parser("augment", help="查看海克斯评级和标签")
     p.add_argument("name")
     p.set_defaults(func=cmd_augment)
+
+    p = sub.add_parser("playbooks", help="运营剧本列表（攻略抽取）")
+    p.set_defaults(func=cmd_playbooks)
+
+    p = sub.add_parser("playbook", help="查看一套阵容的运营剧本")
+    p.add_argument("name", help="剧本名、datatft id 或主 C 名字")
+    p.add_argument("--quotes", action="store_true", help="每一步附攻略原文")
+    p.set_defaults(func=cmd_playbook)
 
     args = ap.parse_args(argv)
     try:

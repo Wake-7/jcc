@@ -3,7 +3,7 @@
   "set": 19,
   "source": "https://www.datatft.com/assets/h5-data-cn-19-BkIdjSVP.json",
   "database_update_time": 1796317180888,
-  "fetched_at": "2026-12-04T15:57:05+00:00"
+  "fetched_at": "2026-12-04T16:25:26+00:00"
  },
  "champions": {
   "DA_Elise19": {
@@ -14,7 +14,8 @@
     "蜘蛛",
     "蜘蛛女皇"
    ],
-   "unlock_condition_zh": null
+   "unlock_condition_zh": null,
+   "chess_id": "919060"
   },
   "DA_Zoe19": {
    "name_zh": "佐伊",
@@ -23,7 +24,8 @@
     "Zoe",
     "暮光星灵"
    ],
-   "unlock_condition_zh": null
+   "unlock_condition_zh": null,
+   "chess_id": "919142"
   },
   "DA_Kennen19": {
    "name_zh": "凯南",
@@ -32,7 +34,8 @@
     "Kennen",
     "狂暴之心"
    ],
-   "unlock_condition_zh": null
+   "unlock_condition_zh": null,
+   "chess_id": "919085"
   },
   "DA_Kayn19": {
    "name_zh": "凯隐",
@@ -41,7 +44,8 @@
     "Kayn",
     "影流之镰"
    ],
-   "unlock_condition_zh": null
+   "unlock_condition_zh": null,
+   "chess_id": "919141"
   },
   "DA_Katarina19": {
    "name_zh": "卡特琳娜",
@@ -51,7 +55,8 @@
     "不祥之刃",
     "卡特"
    ],
-   "unlock_condition_zh": null
+   "unlock_condition_zh": null,
+   "chess_id": "919055"
   },
   "DA_Kobuko19": {
    "name_zh": "可酷伯",
@@ -61,7 +66,8 @@
     "老登",
     "胖猫"
    ],
-   "unlock_condition_zh": "2星【吉格斯】携带着1件装备。"
+   "unlock_condition_zh": "2星【吉格斯】携带着1件装备。",
+   "chess_id": "919954"
   },
   "DA_Ziggs19": {
    "name_zh": "吉格斯",
@@ -71,7 +77,8 @@
     "炸弹人",
     "爆破鬼才"
    ],
-   "unlock_condition_zh": null
+   "unlock_condition_zh": null,
+   "chess_id": "919115"
   },
   "DA_Taric19": {
    "name_zh": "塔里克",
@@ -81,7 +88,8 @@
     "宝石",
     "瓦洛兰之盾"
    ],
-   "unlock_condition_zh": null
+   "unlock_condition_zh": null,
+   "chess_id": "919044"
   },
   "DA_Olaf19": {
    "name_zh": "奥拉夫",
@@ -91,7 +99,8 @@
     "拉夫",
     "狂战士"
    ],
-   "unlock_condition_zh": null
+   "unlock_condition_zh": null,
+   "chess_id": "919002"
   },
   "DA_Neeko19": {
    "name_zh": "妮蔻",
@@ -100,7 +109,8 @@
     "Neeko",
     "万花通灵"
    ],
-   "unlock_condition_zh": null
+   "unlock_condition_zh": null,
+   "chess_id": "919518"
   },
   "DA_Sett19": {
    "name_zh": "瑟提",
@@ -110,7 +120,8 @@
     "劲夫",
     "腕豪"
    ],
-   "unlock_condition_zh": null
+   "unlock_condition_zh": null,
+   "chess_id": "919875"
   },
   "DA_Gnar19": {
    "name_zh": "纳尔",
@@ -119,7 +130,8 @@
     "Gnar",
     "迷失之牙"
    ],
-   "unlock_condition_zh": null
+   "unlock_condition_zh": null,
+   "chess_id": "919150"
   },
   "DA_Yunara19": {
    "name_zh": "芸阿娜",
@@ -128,7 +140,8 @@
     "Yunara",
     "不破之誓"
    ],
-   "unlock_condition_zh": null
+   "unlock_condition_zh": null,
+   "chess_id": "919804"
   },
   "DA_Lillia19": {
    "name_zh": "莉莉娅",
@@ -137,7 +150,8 @@
     "Lillia",
     "含羞蓓蕾"
    ],
-   "unlock_condition_zh": null
+   "unlock_condition_zh": null,
+   "chess_id": "919876"
   },
   "DA_Varus19": {
    "name_zh": "韦鲁斯",
@@ -146,7 +160,8 @@
     "Varus",
     "惩戒之箭"
    ],
-   "unlock_condition_zh": null
+   "unlock_condition_zh": null,
+   "chess_id": "919110"
   },
   "DA_Ezreal19": {
    "name_zh": "伊泽瑞尔",
@@ -156,7 +171,8 @@
     "Ezreal",
     "探险家"
    ],
-   "unlock_condition_zh": null
+   "unlock_condition_zh": null,
+   "chess_id": "919081"
   },
   "DA_Illaoi19": {
    "name_zh": "俄洛伊",
@@ -167,7 +183,8 @@
     "章鱼妈",
     "触手妈"
    ],
-   "unlock_condition_zh": null
+   "unlock_condition_zh": null,
+   "chess_id": "919420"
   },
   "DA_Nasus19": {
    "name_zh": "内瑟斯",
@@ -177,7 +194,8 @@
     "沙漠死神",
     "狗头"
    ],
-   "unlock_condition_zh": null
+   "unlock_condition_zh": null,
+   "chess_id": "919075"
   },
   "DA_Karthus19": {
    "name_zh": "卡尔萨斯",
@@ -187,7 +205,8 @@
     "死亡颂唱者",
     "死歌"
    ],
-   "unlock_condition_zh": null
+   "unlock_condition_zh": null,
+   "chess_id": "919030"
   },
   "DA_Camille19": {
    "name_zh": "卡蜜尔",
@@ -196,7 +215,8 @@
     "Camille",
     "青钢影"
    ],
-   "unlock_condition_zh": null
+   "unlock_condition_zh": null,
+   "chess_id": "919164"
   },
   "DA_Lucian19": {
    "name_zh": "卢锡安",
@@ -205,7 +225,8 @@
     "Lucian",
     "圣枪游侠"
    ],
-   "unlock_condition_zh": null
+   "unlock_condition_zh": null,
+   "chess_id": "919236"
   },
   "DA_Gragas19": {
    "name_zh": "古拉加斯",
@@ -214,7 +235,8 @@
     "Gragas",
     "酒桶"
    ],
-   "unlock_condition_zh": null
+   "unlock_condition_zh": null,
+   "chess_id": "919079"
   },
   "DA_Qiyana19": {
    "name_zh": "奇亚娜",
@@ -223,7 +245,8 @@
     "Qiyana",
     "元素女皇"
    ],
-   "unlock_condition_zh": null
+   "unlock_condition_zh": null,
+   "chess_id": "919246"
   },
   "DA_Annie19": {
    "name_zh": "安妮",
@@ -233,7 +256,8 @@
     "火女",
     "黑暗之女"
    ],
-   "unlock_condition_zh": null
+   "unlock_condition_zh": null,
+   "chess_id": "919001"
   },
   "DA_Tristana19": {
    "name_zh": "崔丝塔娜",
@@ -243,7 +267,8 @@
     "小炮",
     "麦林炮手"
    ],
-   "unlock_condition_zh": "在激活【高能流行】的情况下达成5次击杀。"
+   "unlock_condition_zh": "在激活【高能流行】的情况下达成5次击杀。",
+   "chess_id": "919018"
   },
   "DA_Lux19": {
    "name_zh": "拉克丝",
@@ -253,7 +278,8 @@
     "光辉",
     "光辉女郎"
    ],
-   "unlock_condition_zh": null
+   "unlock_condition_zh": null,
+   "chess_id": "919099"
   },
   "DA_RenataGlasc19": {
    "name_zh": "烈娜塔·戈拉斯克",
@@ -264,7 +290,8 @@
     "烈娜塔",
     "烈娜塔戈拉斯克"
    ],
-   "unlock_condition_zh": null
+   "unlock_condition_zh": null,
+   "chess_id": "919888"
   },
   "DA_Lulu19": {
    "name_zh": "璐璐",
@@ -273,7 +300,8 @@
     "Lulu",
     "仙灵女巫"
    ],
-   "unlock_condition_zh": "使你的【高能流行】弈子在该羁绊激活时施放10次技能。"
+   "unlock_condition_zh": "使你的【高能流行】弈子在该羁绊激活时施放10次技能。",
+   "chess_id": "919117"
   },
   "DA_Ashe19": {
    "name_zh": "艾希",
@@ -283,7 +311,8 @@
     "寒冰",
     "寒冰射手"
    ],
-   "unlock_condition_zh": "1个【海之歌】弈子携带着2件装备。"
+   "unlock_condition_zh": "1个【海之歌】弈子携带着2件装备。",
+   "chess_id": "919022"
   },
   "DA_Samira19": {
    "name_zh": "莎弥拉",
@@ -292,7 +321,8 @@
     "Samira",
     "沙漠玫瑰"
    ],
-   "unlock_condition_zh": "2件装备配备在1个【古典乐】、【非主流】或【花式射手】弈子身上。"
+   "unlock_condition_zh": "2件装备配备在1个【古典乐】、【非主流】或【花式射手】弈子身上。",
+   "chess_id": "919360"
   },
   "DA_SeraphineIndie19": {
    "name_zh": "萨勒芬妮",
@@ -303,7 +333,8 @@
     "芬妮",
     "酸辣粉"
    ],
-   "unlock_condition_zh": "在第2阶段选秀前刷新4次。"
+   "unlock_condition_zh": "在第2阶段选秀前刷新4次。",
+   "chess_id": "919147"
   },
   "DA_Jax19": {
    "name_zh": "贾克斯",
@@ -312,7 +343,8 @@
     "Jax",
     "武器大师"
    ],
-   "unlock_condition_zh": null
+   "unlock_condition_zh": null,
+   "chess_id": "919024"
   },
   "DA_Renekton19": {
    "name_zh": "雷克顿",
@@ -322,7 +354,8 @@
     "荒漠屠夫",
     "鳄鱼"
    ],
-   "unlock_condition_zh": null
+   "unlock_condition_zh": null,
+   "chess_id": "919058"
   },
   "DA_Evelynn19": {
    "name_zh": "伊芙琳",
@@ -332,7 +365,8 @@
     "寡妇",
     "痛苦之拥"
    ],
-   "unlock_condition_zh": "3个不同的【K/DA】或【非主流】弈子。"
+   "unlock_condition_zh": "3个不同的【K/DA】或【非主流】弈子。",
+   "chess_id": "919028"
   },
   "DA_Viego19": {
    "name_zh": "佛耶戈",
@@ -342,7 +376,8 @@
     "佛爷",
     "破败之王"
    ],
-   "unlock_condition_zh": null
+   "unlock_condition_zh": null,
+   "chess_id": "919234"
   },
   "DA_Galio19": {
    "name_zh": "加里奥",
@@ -351,7 +386,8 @@
     "Galio",
     "正义巨像"
    ],
-   "unlock_condition_zh": null
+   "unlock_condition_zh": null,
+   "chess_id": "919003"
   },
   "DA_Kaisa19": {
    "name_zh": "卡莎",
@@ -360,7 +396,8 @@
     "Kaisa",
     "虚空之女"
    ],
-   "unlock_condition_zh": null
+   "unlock_condition_zh": null,
+   "chess_id": "919145"
   },
   "DA_KSante19": {
    "name_zh": "奎桑提",
@@ -369,7 +406,8 @@
     "KSante",
     "纳祖芒荣耀"
    ],
-   "unlock_condition_zh": null
+   "unlock_condition_zh": null,
+   "chess_id": "919897"
   },
   "DA_Bard19": {
    "name_zh": "巴德",
@@ -378,7 +416,8 @@
     "Bard",
     "星界游神"
    ],
-   "unlock_condition_zh": null
+   "unlock_condition_zh": null,
+   "chess_id": "919432"
   },
   "DA_Braum19": {
    "name_zh": "布隆",
@@ -387,7 +426,8 @@
     "Braum",
     "弗雷尔卓德之心"
    ],
-   "unlock_condition_zh": null
+   "unlock_condition_zh": null,
+   "chess_id": "919201"
   },
   "DA_Draven19": {
    "name_zh": "德莱文",
@@ -397,7 +437,8 @@
     "德子",
     "荣耀行刑官"
    ],
-   "unlock_condition_zh": null
+   "unlock_condition_zh": null,
+   "chess_id": "919119"
   },
   "DA_Tibbers19": {
    "name_zh": "提伯斯",
@@ -406,7 +447,8 @@
     "tibosi",
     "熊"
    ],
-   "unlock_condition_zh": "2星【安妮】携带着1件装备。"
+   "unlock_condition_zh": "2星【安妮】携带着1件装备。",
+   "chess_id": "919986"
   },
   "DA_Swain19": {
    "name_zh": "斯维因",
@@ -416,7 +458,8 @@
     "乌鸦",
     "诺克萨斯统领"
    ],
-   "unlock_condition_zh": null
+   "unlock_condition_zh": null,
+   "chess_id": "919050"
   },
   "DA_Malzahar19": {
    "name_zh": "玛尔扎哈",
@@ -426,7 +469,8 @@
     "虚空先知",
     "蚂蚱"
    ],
-   "unlock_condition_zh": null
+   "unlock_condition_zh": null,
+   "chess_id": "919090"
   },
   "DA_Ekko19": {
    "name_zh": "艾克",
@@ -435,7 +479,8 @@
     "Ekko",
     "时间刺客"
    ],
-   "unlock_condition_zh": null
+   "unlock_condition_zh": null,
+   "chess_id": "919245"
   },
   "DA_Briar19": {
    "name_zh": "贝蕾亚",
@@ -445,7 +490,8 @@
     "狂厄蔷薇",
     "玉足"
    ],
-   "unlock_condition_zh": null
+   "unlock_condition_zh": null,
+   "chess_id": "919233"
   },
   "DA_Senna19": {
    "name_zh": "赛娜",
@@ -454,7 +500,8 @@
     "Senna",
     "涤魂圣枪"
    ],
-   "unlock_condition_zh": null
+   "unlock_condition_zh": null,
+   "chess_id": "919235"
   },
   "DA_Syndra19": {
    "name_zh": "辛德拉",
@@ -463,7 +510,8 @@
     "Syndra",
     "暗黑元首"
    ],
-   "unlock_condition_zh": null
+   "unlock_condition_zh": null,
+   "chess_id": "919134"
   },
   "DA_Amumu19": {
    "name_zh": "阿木木",
@@ -473,7 +521,8 @@
     "木木",
     "殇之木乃伊"
    ],
-   "unlock_condition_zh": null
+   "unlock_condition_zh": null,
+   "chess_id": "919032"
   },
   "DA_Yasuo19": {
    "name_zh": "亚索",
@@ -483,7 +532,8 @@
     "疾风剑豪",
     "风男"
    ],
-   "unlock_condition_zh": "达到7级后，6独特星级总数的【真实伤害】或【舞者】弈子。"
+   "unlock_condition_zh": "达到7级后，6独特星级总数的【真实伤害】或【舞者】弈子。",
+   "chess_id": "919157"
   },
   "DA_Kayle19": {
    "name_zh": "凯尔",
@@ -493,7 +543,8 @@
     "天使",
     "正义天使"
    ],
-   "unlock_condition_zh": "达到7级后，4个不同的【五杀乐队】或【迅击鼓手】弈子。"
+   "unlock_condition_zh": "达到7级后，4个不同的【五杀乐队】或【迅击鼓手】弈子。",
+   "chess_id": "919010"
   },
   "DA_Wukong19": {
    "name_zh": "孙悟空",
@@ -503,7 +554,8 @@
     "猴子",
     "齐天大圣"
    ],
-   "unlock_condition_zh": "在登场了【霞】的状态下，友军们造成25000伤害。"
+   "unlock_condition_zh": "在登场了【霞】的状态下，友军们造成25000伤害。",
+   "chess_id": "919062"
   },
   "DA_Shyvana19": {
    "name_zh": "希瓦娜",
@@ -513,7 +565,8 @@
     "龙女",
     "龙血武姬"
    ],
-   "unlock_condition_zh": null
+   "unlock_condition_zh": null,
+   "chess_id": "919102"
   },
   "DA_Yuumi19": {
    "name_zh": "悠米",
@@ -523,7 +576,8 @@
     "猫咪",
     "魔法猫咪"
    ],
-   "unlock_condition_zh": null
+   "unlock_condition_zh": null,
+   "chess_id": "919350"
   },
   "DA_Zac19": {
    "name_zh": "扎克",
@@ -532,7 +586,8 @@
     "Zac",
     "生化魔人"
    ],
-   "unlock_condition_zh": "达到7级后，5个不同的【海之歌】或【主宰】弈子。"
+   "unlock_condition_zh": "达到7级后，5个不同的【海之歌】或【主宰】弈子。",
+   "chess_id": "919154"
   },
   "DA_Alune19": {
    "name_zh": "拉露恩",
@@ -540,7 +595,8 @@
    "aliases": [
     "Alune"
    ],
-   "unlock_condition_zh": "达到7级后，4个不同的【心之钢】或【天才】弈子。"
+   "unlock_condition_zh": "达到7级后，4个不同的【心之钢】或【天才】弈子。",
+   "chess_id": "919955"
   },
   "DA_Graves19": {
    "name_zh": "格雷福斯",
@@ -551,7 +607,8 @@
     "法外狂徒",
     "男枪"
    ],
-   "unlock_condition_zh": null
+   "unlock_condition_zh": null,
+   "chess_id": "919104"
   },
   "DA_Mel19": {
    "name_zh": "梅尔",
@@ -560,7 +617,8 @@
     "Mel",
     "流光镜影"
    ],
-   "unlock_condition_zh": null
+   "unlock_condition_zh": null,
+   "chess_id": "919800"
   },
   "DA_Yone19": {
    "name_zh": "永恩",
@@ -569,13 +627,15 @@
     "Yone",
     "封魔剑魂"
    ],
-   "unlock_condition_zh": null
+   "unlock_condition_zh": null,
+   "chess_id": "919777"
   },
   "DA_Locke19": {
    "name_zh": "洛克",
    "cost": 4,
    "aliases": [],
-   "unlock_condition_zh": null
+   "unlock_condition_zh": null,
+   "chess_id": "919805"
   },
   "DA_Jhin19": {
    "name_zh": "烬",
@@ -584,7 +644,8 @@
     "Jhin",
     "戏命师"
    ],
-   "unlock_condition_zh": null
+   "unlock_condition_zh": null,
+   "chess_id": "919202"
   },
   "DA_Garen19": {
    "name_zh": "盖伦",
@@ -593,7 +654,8 @@
     "Garen",
     "德玛西亚之力"
    ],
-   "unlock_condition_zh": null
+   "unlock_condition_zh": null,
+   "chess_id": "919086"
   },
   "DA_Yorick19": {
    "name_zh": "约里克",
@@ -603,7 +665,8 @@
     "掘墓",
     "牧魂人"
    ],
-   "unlock_condition_zh": null
+   "unlock_condition_zh": null,
+   "chess_id": "919083"
   },
   "DA_Leona19": {
    "name_zh": "蕾欧娜",
@@ -614,7 +677,8 @@
     "日女",
     "曙光女神"
    ],
-   "unlock_condition_zh": null
+   "unlock_condition_zh": null,
+   "chess_id": "919089"
   },
   "DA_Vayne19": {
    "name_zh": "薇恩",
@@ -624,7 +688,8 @@
     "Vayne",
     "暗夜猎手"
    ],
-   "unlock_condition_zh": "达到7级后，5独特星级总数的【摇滚恶魔】或【花式射手】。"
+   "unlock_condition_zh": "达到7级后，5独特星级总数的【摇滚恶魔】或【花式射手】。",
+   "chess_id": "919067"
   },
   "DA_Jinx19": {
    "name_zh": "金克丝",
@@ -634,7 +699,8 @@
     "暴走萝莉",
     "爆爆"
    ],
-   "unlock_condition_zh": "达到7级后，3件装备配备在1个【离子火花】或【音乐制作人】弈子身上。"
+   "unlock_condition_zh": "达到7级后，3件装备配备在1个【离子火花】或【音乐制作人】弈子身上。",
+   "chess_id": "919222"
   },
   "DA_Thresh19": {
    "name_zh": "锤石",
@@ -643,7 +709,8 @@
     "Thresh",
     "魂锁典狱长"
    ],
-   "unlock_condition_zh": "敌人因【古典乐】而【沉醉】275秒。"
+   "unlock_condition_zh": "敌人因【古典乐】而【沉醉】275秒。",
+   "chess_id": "919412"
   },
   "DA_Alistar19": {
    "name_zh": "阿利斯塔",
@@ -654,7 +721,8 @@
     "牛头酋长",
     "牛牛"
    ],
-   "unlock_condition_zh": "达到7级后，1件【锁子甲】配备给1个术师或射手弈子。"
+   "unlock_condition_zh": "达到7级后，1件【锁子甲】配备给1个术师或射手弈子。",
+   "chess_id": "919012"
   },
   "DA_Ahri19": {
    "name_zh": "阿狸",
@@ -664,7 +732,8 @@
     "九尾妖狐",
     "狐狸"
    ],
-   "unlock_condition_zh": null
+   "unlock_condition_zh": null,
+   "chess_id": "919103"
   },
   "DA_Aurora19": {
    "name_zh": "阿萝拉",
@@ -675,7 +744,8 @@
     "双界灵兔",
     "阿罗拉"
    ],
-   "unlock_condition_zh": null
+   "unlock_condition_zh": null,
+   "chess_id": "919893"
   },
   "DA_Xayah19": {
    "name_zh": "霞",
@@ -684,7 +754,8 @@
     "Xayah",
     "逆羽"
    ],
-   "unlock_condition_zh": null
+   "unlock_condition_zh": null,
+   "chess_id": "919498"
   },
   "DA_Nunu19": {
    "name_zh": "努努和威朗普",
@@ -694,7 +765,8 @@
     "努努",
     "雪原双子"
    ],
-   "unlock_condition_zh": null
+   "unlock_condition_zh": null,
+   "chess_id": "919020"
   },
   "DA_Aphelios19": {
    "name_zh": "厄斐琉斯",
@@ -704,7 +776,8 @@
     "月男",
     "残月之肃"
    ],
-   "unlock_condition_zh": "达到8级后，上阵2星【拉露恩】或【永恩】。"
+   "unlock_condition_zh": "达到8级后，上阵2星【拉露恩】或【永恩】。",
+   "chess_id": "919523"
   },
   "DA_MissFortune19": {
    "name_zh": "厄运小姐",
@@ -714,7 +787,8 @@
     "女枪",
     "赏金猎人"
    ],
-   "unlock_condition_zh": null
+   "unlock_condition_zh": null,
+   "chess_id": "919021"
   },
   "DA_Taliyah19": {
    "name_zh": "塔莉垭",
@@ -724,7 +798,8 @@
     "塔莉娅",
     "岩雀"
    ],
-   "unlock_condition_zh": "每个费用的1个弈子在开战时位于【海之歌】格子内。"
+   "unlock_condition_zh": "每个费用的1个弈子在开战时位于【海之歌】格子内。",
+   "chess_id": "919163"
   },
   "DA_Nidalee19": {
    "name_zh": "奈德丽",
@@ -734,7 +809,8 @@
     "狂野女猎手",
     "豹女"
    ],
-   "unlock_condition_zh": null
+   "unlock_condition_zh": null,
+   "chess_id": "919076"
   },
   "DA_TwistedFate19": {
    "name_zh": "崔斯特",
@@ -744,7 +820,8 @@
     "卡牌",
     "卡牌大师"
    ],
-   "unlock_condition_zh": null
+   "unlock_condition_zh": null,
+   "chess_id": "919004"
   },
   "DA_Vladimir19": {
    "name_zh": "弗拉基米尔",
@@ -754,7 +831,8 @@
     "吸血鬼",
     "猩红收割者"
    ],
-   "unlock_condition_zh": "达到8级后，仅1个弈子处在战场的前两排。"
+   "unlock_condition_zh": "达到8级后，仅1个弈子处在战场的前两排。",
+   "chess_id": "919008"
   },
   "DA_Teemo19": {
    "name_zh": "提莫",
@@ -763,7 +841,8 @@
     "Teemo",
     "迅捷斥候"
    ],
-   "unlock_condition_zh": "收集900 来自【高能流行】的【热度】。"
+   "unlock_condition_zh": "收集900 来自【高能流行】的【热度】。",
+   "chess_id": "919017"
   },
   "DA_LeeSin19": {
    "name_zh": "李青",
@@ -773,7 +852,8 @@
     "盲僧",
     "瞎子"
    ],
-   "unlock_condition_zh": "在登场了【霞】的状态下造成40玩家伤害。"
+   "unlock_condition_zh": "在登场了【霞】的状态下造成40玩家伤害。",
+   "chess_id": "919064"
   },
   "DA_Gwen19": {
    "name_zh": "格温",
@@ -782,7 +862,8 @@
     "Gwen",
     "灵罗娃娃"
    ],
-   "unlock_condition_zh": "【离子火花粉丝】热情应援250次。"
+   "unlock_condition_zh": "【离子火花粉丝】热情应援250次。",
+   "chess_id": "919887"
   },
   "DA_Zeri19": {
    "name_zh": "泽丽",
@@ -791,7 +872,8 @@
     "Zeri",
     "祖安花火"
    ],
-   "unlock_condition_zh": null
+   "unlock_condition_zh": null,
+   "chess_id": "919221"
   },
   "DA_Pyke19": {
    "name_zh": "派克",
@@ -800,7 +882,8 @@
     "Pyke",
     "血港鬼影"
    ],
-   "unlock_condition_zh": "达到7级后，战斗结束时拥有85或更多金币。"
+   "unlock_condition_zh": "达到7级后，战斗结束时拥有85或更多金币。",
+   "chess_id": "919555"
   },
   "DA_Rell19": {
    "name_zh": "芮尔",
@@ -809,7 +892,8 @@
     "Rell",
     "镕铁少女"
    ],
-   "unlock_condition_zh": null
+   "unlock_condition_zh": null,
+   "chess_id": "919526"
   },
   "DA_Mordekaiser19": {
    "name_zh": "莫德凯撒",
@@ -819,7 +903,8 @@
     "铁男",
     "铁铠冥魂"
    ],
-   "unlock_condition_zh": "9独特星级总数的【五杀乐队】。"
+   "unlock_condition_zh": "9独特星级总数的【五杀乐队】。",
+   "chess_id": "919082"
   },
   "DA_DrMundo19": {
    "name_zh": "蒙多医生",
@@ -829,7 +914,8 @@
     "祖安狂人",
     "蒙多"
    ],
-   "unlock_condition_zh": null
+   "unlock_condition_zh": null,
+   "chess_id": "919036"
   },
   "DA_Vi19": {
    "name_zh": "蔚",
@@ -838,7 +924,8 @@
     "Vi",
     "皮城执法官"
    ],
-   "unlock_condition_zh": null
+   "unlock_condition_zh": null,
+   "chess_id": "919254"
   },
   "DA_Janna19": {
    "name_zh": "迦娜",
@@ -848,7 +935,8 @@
     "风女",
     "风暴之怒"
    ],
-   "unlock_condition_zh": "在登场了【霞】的状态下赚取25利息。"
+   "unlock_condition_zh": "在登场了【霞】的状态下赚取25利息。",
+   "chess_id": "919040"
   },
   "DA_AkaliKDA19": {
    "name_zh": "阿卡丽",
@@ -858,7 +946,8 @@
     "Akali",
     "离群之刺"
    ],
-   "unlock_condition_zh": "尚未解锁阿卡丽（真实伤害）时，不同的【K/DA】弈子的总星级达到12星。"
+   "unlock_condition_zh": "尚未解锁阿卡丽（真实伤害）时，不同的【K/DA】弈子的总星级达到12星。",
+   "chess_id": "919952"
   },
   "DA_Akali_TrueDamage19": {
    "name_zh": "阿卡丽",
@@ -868,13 +957,15 @@
     "Akali",
     "离群之刺"
    ],
-   "unlock_condition_zh": "赚取320 来自【真实伤害】的【珠光贵气】，且未解锁【阿卡丽(K/DA)】。"
+   "unlock_condition_zh": "赚取320 来自【真实伤害】的【珠光贵气】，且未解锁【阿卡丽(K/DA)】。",
+   "chess_id": "919953"
   },
   "DA_Smeech19": {
    "name_zh": "史密奇",
    "cost": 7,
    "aliases": [],
-   "unlock_condition_zh": "达到9级后，激活9个及以上的非单人羁绊。"
+   "unlock_condition_zh": "达到9级后，激活9个及以上的非单人羁绊。",
+   "chess_id": "919958"
   },
   "DA_Rakan19": {
    "name_zh": "洛",
@@ -883,7 +974,8 @@
     "Rakan",
     "幻翎"
    ],
-   "unlock_condition_zh": "达到8级后，连续获胜4场，并连续落败3场。"
+   "unlock_condition_zh": "达到8级后，连续获胜4场，并连续落败3场。",
+   "chess_id": "919497"
   },
   "DA_BaronNashor19": {
    "name_zh": "纳什男爵",
@@ -892,7 +984,8 @@
     "BaronNashor",
     "大龙"
    ],
-   "unlock_condition_zh": "集齐男爵乐团的5名成员，并使用你最强大的那个【玛尔扎哈】造成60000伤害。"
+   "unlock_condition_zh": "集齐男爵乐团的5名成员，并使用你最强大的那个【玛尔扎哈】造成60000伤害。",
+   "chess_id": "919981"
   },
   "DA_Sona19": {
    "name_zh": "娑娜",
@@ -902,7 +995,790 @@
     "琴女",
     "琴瑟仙女"
    ],
-   "unlock_condition_zh": "达到10级后，【合奏】弈子在玩家对战期间【灵光一闪】20次。"
+   "unlock_condition_zh": "达到10级后，【合奏】弈子在玩家对战期间【灵光一闪】20次。",
+   "chess_id": "919037"
+  }
+ },
+ "equip_ids": {
+  "501": {
+   "key": "DA_Component_BFSword",
+   "name_zh": "暴风大剑",
+   "name_jcc": "暴风之剑"
+  },
+  "502": {
+   "key": "DA_Component_RecurveBow",
+   "name_zh": "反曲之弓",
+   "name_jcc": null
+  },
+  "503": {
+   "key": "DA_Component_NeedlesslyLargeRod",
+   "name_zh": "无用大棒",
+   "name_jcc": null
+  },
+  "504": {
+   "key": "DA_Component_TearOfTheGoddess",
+   "name_zh": "女神之泪",
+   "name_jcc": null
+  },
+  "505": {
+   "key": "DA_Component_ChainVest",
+   "name_zh": "锁子甲",
+   "name_jcc": null
+  },
+  "506": {
+   "key": "DA_Component_NegatronCloak",
+   "name_zh": "负极斗篷",
+   "name_jcc": null
+  },
+  "507": {
+   "key": "DA_Component_GiantsBelt",
+   "name_zh": "巨人腰带",
+   "name_jcc": null
+  },
+  "509": {
+   "key": "DA_Component_SparringGloves",
+   "name_zh": "拳套",
+   "name_jcc": null
+  },
+  "508": {
+   "key": "DA_Component_Spatula",
+   "name_zh": "金铲铲",
+   "name_jcc": null
+  },
+  "31000": {
+   "key": "DA_Component_FryingPan",
+   "name_zh": "金锅锅",
+   "name_jcc": null
+  },
+  "519": {
+   "key": "DA_Deathblade",
+   "name_zh": "死亡之刃",
+   "name_jcc": "锐利之刃"
+  },
+  "521": {
+   "key": "DA_GiantSlayer",
+   "name_zh": "巨人杀手",
+   "name_jcc": "巨人捕手"
+  },
+  "610": {
+   "key": "DA_HextechGunblade",
+   "name_zh": "海克斯科技枪刃",
+   "name_jcc": null
+  },
+  "525": {
+   "key": "DA_SpearOfShojin",
+   "name_zh": "朔极之矛",
+   "name_jcc": null
+  },
+  "615": {
+   "key": "DA_EdgeOfNight",
+   "name_zh": "夜之锋刃",
+   "name_jcc": null
+  },
+  "529": {
+   "key": "DA_Bloodthirster",
+   "name_zh": "饮血剑",
+   "name_jcc": "汲取剑"
+  },
+  "618": {
+   "key": "DA_SteraksGage",
+   "name_zh": "斯特拉克的挑战护手",
+   "name_jcc": null
+  },
+  "535": {
+   "key": "DA_InfinityEdge",
+   "name_zh": "无尽之刃",
+   "name_jcc": null
+  },
+  "624": {
+   "key": "DA_RedBuff",
+   "name_zh": "红霸符",
+   "name_jcc": null
+  },
+  "539": {
+   "key": "DA_GuinsoosRageblade",
+   "name_zh": "鬼索的狂暴之刃",
+   "name_jcc": null
+  },
+  "31008": {
+   "key": "DA_VoidStaff",
+   "name_zh": "虚空之杖",
+   "name_jcc": null
+  },
+  "613": {
+   "key": "DA_TitansResolve",
+   "name_zh": "泰坦的坚决",
+   "name_jcc": null
+  },
+  "31010": {
+   "key": "DA_KrakensFury",
+   "name_zh": "海妖之怒",
+   "name_jcc": null
+  },
+  "619": {
+   "key": "DA_NashorsTooth",
+   "name_zh": "纳什之牙",
+   "name_jcc": null
+  },
+  "551": {
+   "key": "DA_LastWhisper",
+   "name_zh": "最后的轻语",
+   "name_jcc": null
+  },
+  "553": {
+   "key": "DA_RabadonsDeathcap",
+   "name_zh": "灭世者的死亡之帽",
+   "name_jcc": "班克斯的魔法帽"
+  },
+  "555": {
+   "key": "DA_ArchangelsStaff",
+   "name_zh": "大天使之杖",
+   "name_jcc": null
+  },
+  "620": {
+   "key": "DA_Crownguard",
+   "name_zh": "冕卫",
+   "name_jcc": null
+  },
+  "611": {
+   "key": "DA_IonicSpark",
+   "name_zh": "离子火花",
+   "name_jcc": null
+  },
+  "561": {
+   "key": "DA_Morellonomicon",
+   "name_zh": "莫雷洛秘典",
+   "name_jcc": null
+  },
+  "565": {
+   "key": "DA_JeweledGauntlet",
+   "name_zh": "珠光护手",
+   "name_jcc": null
+  },
+  "567": {
+   "key": "DA_BlueBuff",
+   "name_zh": "蓝霸符",
+   "name_jcc": null
+  },
+  "616": {
+   "key": "DA_ProtectorsVow",
+   "name_zh": "圣盾使的誓约",
+   "name_jcc": null
+  },
+  "621": {
+   "key": "DA_AdaptiveHelm",
+   "name_zh": "适应性头盔",
+   "name_jcc": null
+  },
+  "31012": {
+   "key": "DA_SpiritVisage",
+   "name_zh": "振奋盔甲",
+   "name_jcc": null
+  },
+  "577": {
+   "key": "DA_HandOfJustice",
+   "name_zh": "正义之手",
+   "name_jcc": null
+  },
+  "579": {
+   "key": "DA_BrambleVest",
+   "name_zh": "棘刺背心",
+   "name_jcc": null
+  },
+  "581": {
+   "key": "DA_GargoyleStoneplate",
+   "name_zh": "石像鬼石板甲",
+   "name_jcc": null
+  },
+  "583": {
+   "key": "DA_SunfireCape",
+   "name_zh": "日炎斗篷",
+   "name_jcc": null
+  },
+  "625": {
+   "key": "DA_SteadfastHeart",
+   "name_zh": "坚定之心",
+   "name_jcc": null
+  },
+  "609": {
+   "key": "DA_DragonsClaw",
+   "name_zh": "巨龙之爪",
+   "name_jcc": null
+  },
+  "623": {
+   "key": "DA_Evenshroud",
+   "name_zh": "薄暮法袍",
+   "name_jcc": null
+  },
+  "595": {
+   "key": "DA_Quicksilver",
+   "name_zh": "水银",
+   "name_jcc": null
+  },
+  "597": {
+   "key": "DA_WarmogsArmor",
+   "name_zh": "狂徒铠甲",
+   "name_jcc": null
+  },
+  "617": {
+   "key": "DA_StrikersFlail",
+   "name_zh": "强袭者的链枷",
+   "name_jcc": null
+  },
+  "607": {
+   "key": "DA_ThiefsGloves",
+   "name_zh": "窃贼手套",
+   "name_jcc": "秘法手套"
+  },
+  "608": {
+   "key": "DA_TacticiansCrown",
+   "name_zh": "金铲铲冠冕",
+   "name_jcc": null
+  },
+  "31002": {
+   "key": "DA_TacticiansShield",
+   "name_zh": "金锅锅冠冕",
+   "name_jcc": null
+  },
+  "31003": {
+   "key": "DA_TacticiansCape",
+   "name_zh": "金锅铲冠冕",
+   "name_jcc": null
+  },
+  "32345": {
+   "key": "DA_Artifact_VoidGauntlet",
+   "name_zh": "虚空护手",
+   "name_jcc": null
+  },
+  "32346": {
+   "key": "DA_Artifact_AegisOfDawn",
+   "name_zh": "黎明圣盾",
+   "name_jcc": null
+  },
+  "32347": {
+   "key": "DA_Artifact_HellfireHatchet",
+   "name_zh": "恶火小斧",
+   "name_jcc": null
+  },
+  "32349": {
+   "key": "DA_Artifact_AegisOfDusk",
+   "name_zh": "黄昏圣盾",
+   "name_jcc": null
+  },
+  "32351": {
+   "key": "DA_Artifact_EternalPact",
+   "name_zh": "永恒契约",
+   "name_jcc": null
+  },
+  "20044": {
+   "key": "DA_Artifact_Dawncore",
+   "name_zh": "黎明核心",
+   "name_jcc": null
+  },
+  "31004": {
+   "key": "DA_Artifact_NavoriFlickerblade",
+   "name_zh": "纳沃利烁刃",
+   "name_jcc": "烁刃"
+  },
+  "31005": {
+   "key": "DA_Artifact_StatikkShiv",
+   "name_zh": "斯塔缇克电刃",
+   "name_jcc": null
+  },
+  "31006": {
+   "key": "DA_Artifact_TitanicHydra",
+   "name_zh": "巨型九头蛇",
+   "name_jcc": null
+  },
+  "31007": {
+   "key": "DA_Artifact_TheIndomitable",
+   "name_zh": "顽强不屈",
+   "name_jcc": null
+  },
+  "20002": {
+   "key": "DA_Artifact_DeathsDefiance",
+   "name_zh": "死亡蔑视",
+   "name_jcc": "死亡之蔑"
+  },
+  "20004": {
+   "key": "DA_Artifact_InfinityForce",
+   "name_zh": "三相之力",
+   "name_jcc": null
+  },
+  "20009": {
+   "key": "DA_Artifact_GoldCollector",
+   "name_zh": "金币收集者",
+   "name_jcc": null
+  },
+  "20010": {
+   "key": "DA_Artifact_ZhonyasParadox",
+   "name_zh": "中娅悖论",
+   "name_jcc": null
+  },
+  "20011": {
+   "key": "DA_Artifact_Hullcrusher",
+   "name_zh": "碎舰者",
+   "name_jcc": null
+  },
+  "20017": {
+   "key": "DA_Artifact_MogulsMail",
+   "name_zh": "大亨之铠",
+   "name_jcc": null
+  },
+  "20101": {
+   "key": "DA_Artifact_GamblersBlade",
+   "name_zh": "投机者之刃",
+   "name_jcc": null
+  },
+  "30002": {
+   "key": "DA_Item_Artifact_TalismanOfAscension",
+   "name_zh": "飞升护符",
+   "name_jcc": null
+  },
+  "30004": {
+   "key": "DA_Artifact_Fishbones",
+   "name_zh": "鱼骨头",
+   "name_jcc": null
+  },
+  "30007": {
+   "key": "DA_Artifact_Mittens",
+   "name_zh": "连指手套",
+   "name_jcc": null
+  },
+  "30009": {
+   "key": "DA_Artifact_RapidFireCannon",
+   "name_zh": "疾射火炮",
+   "name_jcc": null
+  },
+  "30012": {
+   "key": "DA_Artifact_SilvermereDawn",
+   "name_zh": "密银黎明",
+   "name_jcc": null
+  },
+  "30013": {
+   "key": "TFT_Item_Artifact_ProwlersClaw",
+   "name_zh": "暗行者之爪",
+   "name_jcc": null
+  },
+  "30016": {
+   "key": "DA_Artifact_BlightingJewel",
+   "name_zh": "枯萎珠宝",
+   "name_jcc": null
+  },
+  "30017": {
+   "key": "DA_Artifact_WitsEnd",
+   "name_zh": "智慧末刃",
+   "name_jcc": null
+  },
+  "30019": {
+   "key": "DA_Artifact_LichBane",
+   "name_zh": "巫妖之祸",
+   "name_jcc": null
+  },
+  "30020": {
+   "key": "DA_Artifact_LightshieldCrest",
+   "name_zh": "光盾徽章",
+   "name_jcc": null
+  },
+  "30021": {
+   "key": "DA_Artifact_SeekersArmguard",
+   "name_zh": "探索者的护臂",
+   "name_jcc": null
+  },
+  "30011": {
+   "key": "DA_Artifact_LudensTempest",
+   "name_zh": "卢登的激荡",
+   "name_jcc": null
+  },
+  "20003": {
+   "key": "DA_Artifact_Manazane",
+   "name_zh": "魔蕴",
+   "name_jcc": null
+  },
+  "30018": {
+   "key": "DA_Artifact_ForbiddenIdol",
+   "name_zh": "禁忌雕像",
+   "name_jcc": null
+  },
+  "30006": {
+   "key": "DA_Artifact_HorizonFocus",
+   "name_zh": "视界专注",
+   "name_jcc": null
+  },
+  "1519": {
+   "key": "DA_DeathbladeRadiant",
+   "name_zh": "光明版死亡之刃",
+   "name_jcc": "光明版锐利之刃"
+  },
+  "1521": {
+   "key": "DA_GiantSlayer_Radiant",
+   "name_zh": "光明版巨人杀手",
+   "name_jcc": "光明版巨人捕手"
+  },
+  "1523": {
+   "key": "DA_HextechGunbladeRadiant",
+   "name_zh": "光明版海克斯科技枪刃",
+   "name_jcc": null
+  },
+  "1525": {
+   "key": "DA_SpearOfShojinRadiant",
+   "name_zh": "光明版朔极之矛",
+   "name_jcc": null
+  },
+  "1527": {
+   "key": "DA_EdgeOfNightRadiant",
+   "name_zh": "光明版夜之锋刃",
+   "name_jcc": null
+  },
+  "1529": {
+   "key": "DA_BloodthirsterRadiant",
+   "name_zh": "光明版饮血剑",
+   "name_jcc": "光明版汲取剑"
+  },
+  "1618": {
+   "key": "DA_SteraksGageRadiant",
+   "name_zh": "光明版斯特拉克的挑战护手",
+   "name_jcc": null
+  },
+  "1535": {
+   "key": "DA_InfinityEdgeRadiant",
+   "name_zh": "光明版无尽之刃",
+   "name_jcc": null
+  },
+  "1624": {
+   "key": "DA_RedBuffRadiant",
+   "name_zh": "光明版红霸符",
+   "name_jcc": null
+  },
+  "1539": {
+   "key": "DA_GuinsoosRagebladeRadiant",
+   "name_zh": "光明版鬼索的狂暴之刃",
+   "name_jcc": null
+  },
+  "31009": {
+   "key": "DA_VoidStaffRadiant",
+   "name_zh": "光明版虚空之杖",
+   "name_jcc": null
+  },
+  "1543": {
+   "key": "DA_TitansResolve_Radiant",
+   "name_zh": "光明版泰坦的坚决",
+   "name_jcc": null
+  },
+  "31011": {
+   "key": "DA_KrakensFury_Radiant",
+   "name_zh": "光明版海妖之怒",
+   "name_jcc": null
+  },
+  "1619": {
+   "key": "DA_NashorsToothRadiant",
+   "name_zh": "光明版纳什之牙",
+   "name_jcc": null
+  },
+  "1551": {
+   "key": "DA_LastWhisperRadiant",
+   "name_zh": "光明版最后的轻语",
+   "name_jcc": null
+  },
+  "1553": {
+   "key": "DA_RabadonsDeathcap_Radiant",
+   "name_zh": "光明版灭世者的死亡之帽",
+   "name_jcc": "光明版班克斯的魔法帽"
+  },
+  "1555": {
+   "key": "DA_ArchangelsStaffRadiant",
+   "name_zh": "光明版大天使之杖",
+   "name_jcc": null
+  },
+  "1620": {
+   "key": "DA_CrownguardRadiant",
+   "name_zh": "棱彩版冕卫",
+   "name_jcc": null
+  },
+  "1559": {
+   "key": "DA_IonicSparkRadiant",
+   "name_zh": "光明版离子火花",
+   "name_jcc": null
+  },
+  "1561": {
+   "key": "DA_MorellonomiconRadiant",
+   "name_zh": "光明版莫雷洛秘典",
+   "name_jcc": null
+  },
+  "1565": {
+   "key": "DA_JeweledGauntletRadiant",
+   "name_zh": "光明版珠光护手",
+   "name_jcc": null
+  },
+  "1567": {
+   "key": "DA_BlueBuffRadiant",
+   "name_zh": "光明版蓝霸符",
+   "name_jcc": null
+  },
+  "1616": {
+   "key": "DA_ProtectorsVowRadiant",
+   "name_zh": "光明版圣盾使的誓约",
+   "name_jcc": null
+  },
+  "1621": {
+   "key": "DA_AdaptiveHelm_Radiant",
+   "name_zh": "光明版适应性头盔",
+   "name_jcc": null
+  },
+  "31013": {
+   "key": "DA_SpiritVisage_Radiant",
+   "name_zh": "光明版振奋盔甲",
+   "name_jcc": null
+  },
+  "1577": {
+   "key": "DA_HandOfJusticeRadiant",
+   "name_zh": "光明版正义之手",
+   "name_jcc": null
+  },
+  "1579": {
+   "key": "DA_BrambleVestRadiant",
+   "name_zh": "光明版棘刺背心",
+   "name_jcc": null
+  },
+  "1581": {
+   "key": "DA_GargoyleStoneplate_Radiant",
+   "name_zh": "光明版石像鬼石板甲",
+   "name_jcc": null
+  },
+  "1583": {
+   "key": "DA_SunfireCape_Radiant",
+   "name_zh": "光明版日炎斗篷",
+   "name_jcc": null
+  },
+  "1625": {
+   "key": "DA_SteadfastHeartRadiant",
+   "name_zh": "光明版坚定之心",
+   "name_jcc": null
+  },
+  "30044": {
+   "key": "DA_DragonsClawRadiant",
+   "name_zh": "光明版巨龙之爪",
+   "name_jcc": null
+  },
+  "1623": {
+   "key": "DA_EvenshroudRadiant",
+   "name_zh": "光明版薄暮法袍",
+   "name_jcc": null
+  },
+  "1595": {
+   "key": "DA_QuicksilverRadiant",
+   "name_zh": "光明版水银",
+   "name_jcc": null
+  },
+  "1597": {
+   "key": "DA_WarmogsArmorRadiant",
+   "name_zh": "光明版狂徒铠甲",
+   "name_jcc": null
+  },
+  "1617": {
+   "key": "DA_StrikersFlailRadiant",
+   "name_zh": "光明版强袭者的链枷",
+   "name_jcc": null
+  },
+  "1607": {
+   "key": "DA_ThiefsGlovesRadiant",
+   "name_zh": "光明版窃贼手套",
+   "name_jcc": "光明版秘法手套"
+  },
+  "32311": {
+   "key": "DA_LuckyItemChest",
+   "name_zh": "幸运装备宝箱",
+   "name_jcc": null
+  },
+  "32312": {
+   "key": "TFT_Consumable_RecommendedArmoryRadiant",
+   "name_zh": "光明版幸运装备宝箱",
+   "name_jcc": null
+  },
+  "32314": {
+   "key": "DA_SalvagerUpgrade18",
+   "name_zh": "打捞术",
+   "name_jcc": null
+  },
+  "33056": {
+   "key": "DA_KDA19_Emblem",
+   "name_zh": "K/DA纹章",
+   "name_jcc": null
+  },
+  "33057": {
+   "key": "DA_Heartsteel19_Emblem",
+   "name_zh": "心之钢纹章",
+   "name_jcc": null
+  },
+  "33058": {
+   "key": "DA_Arcanist19_Emblem",
+   "name_zh": "法师纹章",
+   "name_jcc": null
+  },
+  "33059": {
+   "key": "DA_Bodyguard19_Emblem",
+   "name_zh": "护卫纹章",
+   "name_jcc": null
+  },
+  "33060": {
+   "key": "DA_IllBeats19_Emblem",
+   "name_zh": "大触打击乐纹章",
+   "name_jcc": null
+  },
+  "33061": {
+   "key": "DA_IonicSpark19_Emblem",
+   "name_zh": "离子火花纹章",
+   "name_jcc": null
+  },
+  "33062": {
+   "key": "DA_DemonVision19_Emblem",
+   "name_zh": "摇滚恶魔纹章",
+   "name_jcc": null
+  },
+  "33063": {
+   "key": "DA_Oceansong19_Emblem",
+   "name_zh": "海之歌纹章",
+   "name_jcc": null
+  },
+  "33064": {
+   "key": "DA_Pentakill19_Emblem",
+   "name_zh": "五杀乐队纹章",
+   "name_jcc": null
+  },
+  "33065": {
+   "key": "DA_Jazz19_Emblem",
+   "name_zh": "爵士乐纹章",
+   "name_jcc": null
+  },
+  "33066": {
+   "key": "DA_TrueDamage19_Emblem",
+   "name_zh": "真实伤害纹章",
+   "name_jcc": null
+  },
+  "33067": {
+   "key": "DA_Swiftstriker19_Emblem",
+   "name_zh": "迅击鼓手纹章",
+   "name_jcc": null
+  },
+  "33068": {
+   "key": "DA_Renegade19_Emblem",
+   "name_zh": "非主流纹章",
+   "name_jcc": null
+  },
+  "33069": {
+   "key": "DA_Virtuosos19_Emblem",
+   "name_zh": "古典乐纹章",
+   "name_jcc": null
+  },
+  "33070": {
+   "key": "DA_Choreographer19_Emblem",
+   "name_zh": "编舞师纹章",
+   "name_jcc": null
+  },
+  "33071": {
+   "key": "DA_Juggernaut19_Emblem",
+   "name_zh": "主宰纹章",
+   "name_jcc": null
+  },
+  "33072": {
+   "key": "DA_Manager19_Emblem",
+   "name_zh": "经纪人纹章",
+   "name_jcc": null
+  },
+  "33073": {
+   "key": "DA_Mosher19_Emblem",
+   "name_zh": "舞者纹章",
+   "name_jcc": null
+  },
+  "33074": {
+   "key": "DA_Hitmaker19_Emblem",
+   "name_zh": "音乐制作人纹章",
+   "name_jcc": null
+  },
+  "33075": {
+   "key": "DA_Frontman19_Emblem",
+   "name_zh": "主唱纹章",
+   "name_jcc": null
+  },
+  "33076": {
+   "key": "DA_GlitterBomb19_Emblem",
+   "name_zh": "高能流行纹章",
+   "name_jcc": null
+  },
+  "33077": {
+   "key": "TFT_Emblem_CHANGEME",
+   "name_zh": "天才纹章",
+   "name_jcc": null
+  },
+  "32350": {
+   "key": "DA_Artifact_CappaJuice",
+   "name_zh": "帽子饮品",
+   "name_jcc": null
+  },
+  "33078": {
+   "key": "DA_Bard19_UniqueItem",
+   "name_zh": "巴德的旅者号角",
+   "name_jcc": null
+  },
+  "33080": {
+   "key": "DA_RanduinsOmen",
+   "name_zh": "兰顿之兆",
+   "name_jcc": null
+  },
+  "33081": {
+   "key": "DA_ZZRotPortal",
+   "name_zh": "兹若特传送门",
+   "name_jcc": null
+  },
+  "33082": {
+   "key": "DA_ZekesHerald",
+   "name_zh": "基克的先驱",
+   "name_jcc": null
+  },
+  "33083": {
+   "key": "DA_ChaliceOfPower",
+   "name_zh": "能量圣杯",
+   "name_jcc": null
+  },
+  "33084": {
+   "key": "DA_Heavenscale19_HeavenlyPrayer",
+   "name_zh": "天祈绘卷",
+   "name_jcc": null
+  },
+  "33079": {
+   "key": "DA_Heavenscale19_DangerousItem",
+   "name_zh": "异兽绘卷",
+   "name_jcc": null
+  },
+  "33086": {
+   "key": "TFT19_Heartsteel19_Selector1",
+   "name_zh": "本命选择器#1",
+   "name_jcc": null
+  },
+  "33087": {
+   "key": "TFT19_Heartsteel19_Selector2",
+   "name_zh": "本命选择器#2",
+   "name_jcc": null
+  },
+  "33088": {
+   "key": "DA_IonicSpark19_SmallADConsumable",
+   "name_zh": "无畏护符",
+   "name_jcc": null
+  },
+  "33089": {
+   "key": "DA_IonicSpark19_SmallAPConsumable",
+   "name_zh": "热情护符",
+   "name_jcc": null
+  },
+  "33090": {
+   "key": "DA_IonicSpark19_SmallASConsumable",
+   "name_zh": "元气护符",
+   "name_jcc": null
+  },
+  "33091": {
+   "key": "DA_IonicSpark19_SmallHPConsumable",
+   "name_zh": "喜悦护符",
+   "name_jcc": null
   }
  },
  "rules": {
