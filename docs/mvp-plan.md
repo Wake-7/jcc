@@ -32,3 +32,4 @@
 
 - 棋子、羁绊、装备、海克斯：OP.GG 游戏指南（`tools/fetch_opgg.py`）。Community Dragon 截至 2026-12-04 尚未收录 S19。
 - 规则表：OP.GG 游戏指南的商店概率、金币经验、扣血公式页面（见 `data/s19/rules.json` 的 sources）。
+- datatft.com（`tools/fetch_datatft.py`）：棋子俗称、规则表交叉核对、开局事件、海克斯回合。它区分英雄联盟版云顶（tft）和金铲铲（jcc）两个平台，截至 2026-12-04 金铲铲平台还没有 S19 数据。第 2 步的阵容和装备统计也计划从这里取。

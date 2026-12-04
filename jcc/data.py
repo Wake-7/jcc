@@ -23,11 +23,11 @@ class Champion:
 
     @property
     def display(self) -> str:
-        return self.aliases[0] if self.aliases and _is_zh(self.aliases[0]) else self.name_zh
-
-
-def _is_zh(s: str) -> bool:
-    return any("一" <= ch <= "鿿" for ch in s)
+        """显示名：重名棋子用"名字(羁绊)"形式的别名，其余用中文名。"""
+        for a in self.aliases:
+            if a.startswith(self.name_zh + "("):
+                return a
+        return self.name_zh
 
 
 @dataclass
@@ -49,21 +49,35 @@ class SetData:
         """返回该等级 1/2/3/4/5 费的概率（0–1）。"""
         return [p / 100 for p in self.rules["shop_odds"][str(level)]]
 
+    def shop_tier(self, cost: int) -> int:
+        """棋子在商店里归入哪一档。7 费解锁后暂按 5 费档计算（rules.json 的 shop_tier）。"""
+        return int(self.rules.get("shop_tier", {}).get(str(cost), cost))
+
     def cost_odds(self, level: int, cost: int) -> float:
-        if not 1 <= cost <= 5:
+        tier = self.shop_tier(cost)
+        if not 1 <= tier <= 5:
             return 0.0
-        return self.shop_odds(level)[cost - 1]
+        return self.shop_odds(level)[tier - 1]
 
     def star_copies(self, star: int) -> int:
         return self.rules["star_copies"][str(star)]
 
     def shop_champions(self, unlocked: set[str] | frozenset[str] = frozenset()) -> list[Champion]:
-        """会出现在某个玩家商店里的棋子：1–5 费，且不需要解锁或已经解锁。"""
+        """会出现在某个玩家商店里的棋子：不需要解锁或已经解锁的棋子（7 费解锁后归入 5 费档）。"""
         return [
             c
             for c in self.champions.values()
-            if 1 <= c.cost <= 5 and (not c.unlockable or c.key in unlocked)
+            if 1 <= self.shop_tier(c.cost) <= 5 and (not c.unlockable or c.key in unlocked)
         ]
+
+    def item_key(self, name_or_key: str) -> str | None:
+        if name_or_key in self.items:
+            return name_or_key
+        n = _norm(name_or_key)
+        for k, it in self.items.items():
+            if n in (_norm(it.get("name_zh") or ""), _norm(it.get("name_en") or "")):
+                return k
+        return None
 
     # ---------- 查找 ----------
     def champion(self, name_or_key: str) -> Champion:
@@ -90,6 +104,15 @@ def load_set(set_number: int = 19, root: Path | None = None) -> SetData:
         return json.loads((d / f"{name}.json").read_text(encoding="utf-8"))
 
     meta, rules = read("meta"), read("rules")
+    # datatft 的俗称和搜索名（如"蜘蛛""风男"）作为额外别名
+    extra_aliases: dict[str, list[str]] = {}
+    if (d / "datatft.json").exists():
+        for key, info in read("datatft")["champions"].items():
+            extra_aliases[key] = info["aliases"]
+    key_aliases = {"DA_Ahri19": "DA_19_Ahri", "DA_SeraphineIndie19": "DA_Seraphine19_Indie"}
+    for src, dst in key_aliases.items():
+        if src in extra_aliases:
+            extra_aliases[dst] = extra_aliases.pop(src)
     champions = {}
     index: dict[str, list[str]] = {}
     for c in read("champions"):
@@ -101,7 +124,7 @@ def load_set(set_number: int = 19, root: Path | None = None) -> SetData:
             traits=tuple(c["traits"]),
             unlockable=c["unlockable"],
             unlock_condition=tuple(c["unlock_condition"]),
-            aliases=tuple(c["aliases"]),
+            aliases=tuple(c["aliases"]) + tuple(a for a in extra_aliases.get(c["key"], []) if a not in c["aliases"]),
         )
         champions[ch.key] = ch
         for name in {ch.name_zh, ch.name_en, *ch.aliases}:

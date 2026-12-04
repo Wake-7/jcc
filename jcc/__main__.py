@@ -41,17 +41,31 @@ def cmd_odds(args) -> None:
         n_units = sum(1 for c in sd.shop_champions() if c.cost == cost)
         size = sd.pool_size(cost)
         print(f"{cost} 费  {odds[cost - 1] * 100:5.1f}%  {n_units:>8}      {size:>8}      {n_units * size:>8}")
+    sevens = [c for c in sd.champions.values() if c.cost == 7]
+    if sevens:
+        names = "、".join(c.display for c in sevens)
+        print(f"7 费（{names}）需要解锁，解锁后计入 5 费档，每个 {sd.pool_size(7)} 张（暂定规则）")
 
 
 def cmd_info(args) -> None:
     sd = load_set(args.set)
     st = GameState.load(args.state, sd)
     shop = ShopModel.build(sd, st.level, st.remaining_pool(sd), st.unlocked)
-    nxt = xp_to_next(sd, st.level)
-    print(f"阶段 {st.stage}  等级 {st.level}（经验 {st.xp}/{nxt}）  金币 {st.gold}  血量 {st.hp}")
+    lv_args = dict(can_reach_11=st.can_reach_11(sd), opening_event=st.opening_event)
+    nxt = xp_to_next(sd, st.level, **lv_args)
+    print(f"阶段 {st.stage}  等级 {st.level}（经验 {st.xp}/{nxt if nxt is not None else '满级'}）  "
+          f"金币 {st.gold}  血量 {st.hp}")
+    if st.opening_event:
+        print(f"开局事件：{st.opening_event}")
+    if lv_args["can_reach_11"]:
+        print("携带【异兽绘卷】：10 级后可升到 11 级（需要 999 经验）；连续输掉 2 场玩家对战会被吞噬")
     print(f"利息 +{interest(sd, st.gold)}", end="")
-    if nxt:
-        print(f"   直接升到 {st.level + 1} 级需要 {gold_to_level(sd, st.level, st.xp, st.level + 1)} 金币")
+    if nxt and st.level >= sd.rules["max_level"]:
+        # 10 → 11 级靠赢玩家对战拿经验（每赢一场 +250），能否用金币买经验待确认
+        wins = -(-(nxt - st.xp) // 250)
+        print(f"   升到 11 级还差 {nxt - st.xp} 经验，约需再赢 {wins} 场玩家对战")
+    elif nxt:
+        print(f"   直接升到 {st.level + 1} 级需要 {gold_to_level(sd, st.level, st.xp, st.level + 1, **lv_args)} 金币")
     else:
         print()
     print("\n我的棋子（卡池剩余 / 单次刷新出现概率 / 每次刷新期望张数）：")

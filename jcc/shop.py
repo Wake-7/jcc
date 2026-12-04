@@ -26,18 +26,21 @@ class ShopModel:
         eligible = frozenset(c.key for c in sd.shop_champions(unlocked))
         return cls(sd, level, dict(pool), eligible)
 
-    def cost_total(self, cost: int) -> int:
+    def tier_total(self, tier: int) -> int:
+        """某个商店档位（1–5）里本人可见卡池的总张数。7 费解锁后计入 5 费档。"""
         return sum(
-            n for k, n in self.pool.items() if k in self.eligible and self.sd.champions[k].cost == cost
+            n
+            for k, n in self.pool.items()
+            if k in self.eligible and self.sd.shop_tier(self.sd.champions[k].cost) == tier
         )
 
     def slot_prob(self, key: str, removed: int = 0, removed_same_cost: int = 0) -> float:
-        """一个商店格子出现该棋子的概率。removed* 表示 D 牌过程中自己又买走的张数。"""
+        """一个商店格子出现该棋子的概率。removed* 表示 D 牌过程中自己又买走的张数（同档位合计）。"""
         if key not in self.eligible:
             return 0.0
         c = self.sd.champions[key].cost
         mine = self.pool.get(key, 0) - removed
-        total = self.cost_total(c) - removed_same_cost
+        total = self.tier_total(self.sd.shop_tier(c)) - removed_same_cost
         if mine <= 0 or total <= 0:
             return 0.0
         return self.sd.cost_odds(self.level, c) * mine / total
@@ -58,7 +61,7 @@ class ShopModel:
         for k in self.eligible:
             n = pool.get(k, 0)
             if n > 0:
-                by_cost.setdefault(self.sd.champions[k].cost, []).append((k, n))
+                by_cost.setdefault(self.sd.shop_tier(self.sd.champions[k].cost), []).append((k, n))
         shop = []
         for _ in range(self.sd.rules["shop_slots"]):
             cost = rng.choices(range(1, 6), weights=odds)[0]

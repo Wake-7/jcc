@@ -42,7 +42,53 @@ def test_unlockable_not_in_shop_until_unlocked():
     assert lulu.unlockable
     assert lulu not in SD.shop_champions()
     assert lulu in SD.shop_champions({lulu.key})
-    assert all(c.cost <= 5 for c in SD.shop_champions({k for k in SD.champions}))
+
+
+def test_nickname_from_datatft():
+    assert SD.champion("蜘蛛").name_zh == "伊莉丝"
+    assert SD.champion("风男").name_zh == "亚索"
+    assert SD.champion("安妮").display == "安妮"
+    assert SD.champions["DA_AkaliKDA19"].display == "阿卡丽(K/DA)"
+
+
+def test_rules_match_datatft():
+    import json
+    from pathlib import Path
+
+    dt = json.loads(Path("data/s19/datatft.json").read_text(encoding="utf-8"))["rules"]
+    r = SD.rules
+    for lv, odds in dt["shop_odds"].items():
+        assert r["shop_odds"][lv] == odds, lv
+    for cost, n in dt["pool_size_per_champion"].items():
+        assert r["pool_size_per_champion"][cost] == n
+    for lv, xp in dt["xp_to_next_level"].items():
+        assert r["xp_to_next_level"][lv] == xp, lv
+    for n, g in dt["streak_bonus"].items():
+        assert streak_bonus(SD, int(n)) == g, n
+    for stage, dmg in dt["stage_damage"].items():
+        assert r["damage"]["stage_base"][stage] == dmg, stage
+
+
+# ---------- 7 费 ----------
+def test_seven_cost_counts_as_tier_5_when_unlocked():
+    sona = SD.champion("娑娜")
+    assert sona.cost == 7 and sona.unlockable
+    assert sona not in SD.shop_champions()
+    shop = ShopModel.build(SD, 9, full_pool(), {sona.key})
+    n5 = sum(1 for c in SD.shop_champions() if c.cost == 5)  # 不需要解锁的 5 费
+    assert math.isclose(shop.slot_prob(sona.key), 0.15 * 9 / (9 * (n5 + 1)))
+    # 解锁 7 费也会稀释 5 费档
+    five_cost = next(c for c in SD.shop_champions() if c.cost == 5)
+    base = ShopModel.build(SD, 9, full_pool())
+    assert shop.slot_prob(five_cost.key) < base.slot_prob(five_cost.key)
+
+
+def test_seven_cost_price_is_7():
+    sona = SD.champion("娑娜").key
+    shop = ShopModel.build(SD, 9, full_pool(), {sona})
+    p = shop.slot_prob(sona)
+    assert math.isclose(rolldown(shop, 9, [Target(sona, 1)]).p_all, 1 - (1 - p) ** 5)
+    assert rolldown(shop, 8, [Target(sona, 1)]).p_all == 0.0  # 刷新后剩 6，买不起
 
 
 # ---------- 经济 ----------
@@ -54,6 +100,22 @@ def test_econ():
     assert gold_to_level(SD, 6, 4, 7) == 32  # 还差 32 经验 = 8 次 × 4 金币
     assert gold_to_level(SD, 7, 0, 8) == 60
     assert player_damage(SD, 4, 3) == 10
+    assert player_damage(SD, 8, 0) == 150
+
+
+def test_level_11_and_opening_event():
+    from jcc.econ import xp_to_next
+
+    assert xp_to_next(SD, 10) is None
+    assert xp_to_next(SD, 10, can_reach_11=True) == 999
+    assert xp_to_next(SD, 11, can_reach_11=True) is None
+    assert xp_to_next(SD, 6, opening_event="更便宜的等级") == 34
+    assert xp_to_next(SD, 1, opening_event="更便宜的等级") == 0
+    st = GameState.from_dict(
+        {"stage": "5-1", "level": 10, "gold": 30, "board": [{"unit": "安妮", "items": ["异兽绘卷"]}]}, SD
+    )
+    assert st.can_reach_11(SD)
+    assert not GameState.load(EXAMPLE, SD).can_reach_11(SD)
 
 
 # ---------- 局面 ----------
@@ -107,12 +169,14 @@ def test_current_shop_is_bought_first():
         (7, 40, [("布隆", 9, 3)], 10),
         (8, 60, [("阿狸", 3, 1), ("盖伦", 3, 0)], 0),
         (5, 30, [("卡特琳娜", 9, 6)], 0),
+        (10, 80, [("娑娜", 3, 0)], 0),
     ],
 )
 def test_dp_matches_monte_carlo(level, gold, specs, stop):
     st = GameState.load(EXAMPLE, SD)
-    shop = ShopModel.build(SD, level, st.remaining_pool(SD))
     targets = [Target(SD.champion(n).key, w, h) for n, w, h in specs]
+    unlocked = {t.key for t in targets if SD.champions[t.key].unlockable}
+    shop = ShopModel.build(SD, level, st.remaining_pool(SD), unlocked)
     dp = rolldown(shop, gold, targets, stop_gold=stop)
     n = 20000
     mc = rolldown_monte_carlo(shop, gold, targets, stop_gold=stop, n=n, seed=1)

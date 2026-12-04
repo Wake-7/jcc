@@ -89,7 +89,8 @@ def rolldown(
     if len(set(keys)) != len(keys):
         raise ValueError("目标棋子重复")
     needs = tuple(t.need for t in targets)
-    costs = [sd.champions[k].cost for k in keys]
+    costs = [sd.champions[k].cost for k in keys]  # 购买价格（7 费就是 7 金币）
+    tiers = [sd.shop_tier(c) for c in costs]  # 商店档位（7 费解锁后归入 5 费档）
 
     # 当前商店里已有的目标先买
     bought0 = tuple(0 for _ in targets)
@@ -103,7 +104,7 @@ def rolldown(
         if bought not in prob_cache:
             probs = []
             for i, k in enumerate(keys):
-                same_cost = sum(b for j, b in enumerate(bought) if costs[j] == costs[i])
+                same_cost = sum(b for j, b in enumerate(bought) if tiers[j] == tiers[i])
                 probs.append(shop.slot_prob(k, removed=bought[i], removed_same_cost=same_cost))
             prob_cache[bought] = _multinomial_outcomes(probs, slots)
         return prob_cache[bought]

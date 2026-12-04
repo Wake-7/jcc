@@ -34,19 +34,32 @@ def round_income(sd: SetData, gold: int, stage_round: str, streak: int, won: boo
     )
 
 
-def xp_to_next(sd: SetData, level: int) -> int | None:
+def xp_to_next(sd: SetData, level: int, can_reach_11: bool = False, opening_event: str | None = None) -> int | None:
+    """从 level 升到下一级所需经验；已到上限返回 None。
+
+    can_reach_11：携带【异兽绘卷】（国风羁绊的特殊规则）时，10 级可以继续升到 11 级，需要 999 经验。
+    opening_event：本局开局事件，例如"更便宜的等级"会让每一级所需经验减少 2。
+    """
     if level >= sd.rules["max_level"]:
+        special = sd.rules.get("special_levels", {}).get(str(level + 1))
+        if can_reach_11 and special:
+            return special[f"xp_required_at_{level}"]
         return None
-    return sd.rules["xp_to_next_level"][str(level)]
+    base = sd.rules["xp_to_next_level"][str(level)]
+    effect = sd.rules.get("opening_event_effects", {}).get(opening_event or "", {})
+    delta = effect.get("xp_to_next_level_delta", 0)
+    return max(0, base + delta) if base > 0 else base
 
 
-def gold_to_level(sd: SetData, level: int, xp: int, target_level: int) -> int:
+def gold_to_level(
+    sd: SetData, level: int, xp: int, target_level: int, can_reach_11: bool = False, opening_event: str | None = None
+) -> int:
     """从 (level, xp) 直接买经验升到 target_level 要花多少金币（不计每回合自然获得的经验）。"""
     buy = sd.rules["buy_xp"]
     need = 0
     lv, cur = level, xp
     while lv < target_level:
-        step = xp_to_next(sd, lv)
+        step = xp_to_next(sd, lv, can_reach_11, opening_event)
         if step is None:
             raise ValueError(f"无法升到 {target_level} 级")
         need += step - cur

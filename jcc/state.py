@@ -41,6 +41,7 @@ class GameState:
     unlocked: set[str] = field(default_factory=set)  # 本人已解锁的棋子键
     opponents: list[Opponent] = field(default_factory=list)
     streak: int = 0  # 正数连胜，负数连败
+    opening_event: str | None = None  # 本局开局事件，例如"更便宜的等级"
     set_number: int = 19
 
     # ---------- 派生信息 ----------
@@ -50,6 +51,14 @@ class GameState:
 
     def my_units(self) -> list[Unit]:
         return self.board + self.bench
+
+    def can_reach_11(self, sd: SetData) -> bool:
+        """是否携带了能开启 11 级的装备（S19：国风的【异兽绘卷】）。"""
+        special = sd.rules.get("special_levels", {}).get("11")
+        if not special:
+            return False
+        need = special["requires_item"]
+        return any(sd.item_key(i) == need for u in self.my_units() for i in u.items)
 
     def owned_copies(self, sd: SetData, key: str) -> int:
         return sum(sd.star_copies(u.star) for u in self.my_units() if u.key == key)
@@ -102,6 +111,7 @@ class GameState:
                 for o in d.get("opponents", [])
             ],
             streak=d.get("streak", 0),
+            opening_event=d.get("opening_event"),
             set_number=sd.set_number,
         )
 
