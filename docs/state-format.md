@@ -52,4 +52,4 @@
 - 对手棋子只填和自己目标阵容相关的就够（会影响卡池和"被抢卡"判断），不用全填。
 - 局面里有棋子带"异兽绘卷"时自动启用 11 级规则。
 - 名字认不出来时会直接报错，能猜到的会列出候选（例如写"阿萝"会提示"阿萝拉"），改成提示里的写法即可。
-- 例子：`examples/state_2-1.json`、`state_3-2.json`、`state_4-1.json`、`state_4-2_lowhp.json`、`state_5-1.json`、`state_6-2_lv10.json`。
+- 例子：`examples/state_2-1.json`、`state_3-2.json`、`state_4-1.json`、`state_4-2_lowhp.json`、`state_5-1.json`、`state_6-2_lv10.json`、`state_6-1_offmeta.json`。

@@ -270,6 +270,15 @@ def _star_of(sd: SetData, copies: int) -> int:
     return 1
 
 
+def _off_meta(state: GameState, opt: CompOption) -> bool:
+    """5 阶段起，现有场上棋子和目标阵容重合不到一半：说明现有阵容不在统计阵容里，后期不建议硬转。"""
+    if stage_index(state.stage) < stage_index("5-1") or not state.board:
+        return False
+    comp = {u.key for u in opt.card.units}
+    board = {u.key for u in state.board}
+    return len(comp & board) / max(1, min(len(comp), len(board))) < 0.5
+
+
 def _decide_shop(sd: SetData, state: GameState, opt: CompOption, plan: TurnPlan) -> None:
     """当前商店买哪些、备战席卖哪些。"""
     comp_units = {u.key for u in opt.card.units}
@@ -282,6 +291,7 @@ def _decide_shop(sd: SetData, state: GameState, opt: CompOption, plan: TurnPlan)
     early = now < stage_index("3-1")
     transition = now < stage_index("4-1")  # 4 阶段前还要靠过渡阵容保血
     on_board = {u.key for u in state.board}
+    off_meta = _off_meta(state, opt)
     gold = state.gold
     for key in state.shop:
         if not key:
@@ -302,10 +312,12 @@ def _decide_shop(sd: SetData, state: GameState, opt: CompOption, plan: TurnPlan)
             reason = "凑对子过渡"
         elif transition and key in on_board and have % 3 == 2:
             reason = "场上棋子再买一张就升星，过渡保血"
+        elif off_meta and key in on_board and have % 3 == 2:
+            reason = "场上棋子再买一张就升星（保持现有阵容）"
         if reason and gold >= c.cost:
             gold -= c.cost
             plan.add("buy", f"买 {c.display}", f"{reason}（已有 {have} 张）")
-    keep = comp_units | late
+    keep = comp_units | late | (on_board if off_meta else set())
     bench_full = len(state.bench) >= BENCH_SLOTS
     for u in state.bench:
         if u.key in keep:
@@ -440,7 +452,11 @@ def plan_turn(kn: Knowledge, state: GameState, opt: CompOption, augment_choices:
     _decide_roll(sd, state, opt, level, state.gold - spent - sum(sd.champions[k].cost for k in bought), steps, plan,
                  goal_cost)
     _decide_items(sd, kn, state, opt, plan)
-    nxt = _next_step(sd, state, opt, steps)
+    off_meta = _off_meta(state, opt)
+    if off_meta:
+        plan.add("note", "现有阵容和统计里的阵容都对不上：后期转阵容代价大，以现有阵容升星、补强为主",
+                 f"上面的买卖和 D 牌按参考阵容【{opt.name}】给出，和现有阵容冲突时以现有阵容为准")
+    nxt = None if off_meta else _next_step(sd, state, opt, steps)
     if nxt:
         step, at = nxt
         # 剧本写了回合的，describe() 里已经带着回合

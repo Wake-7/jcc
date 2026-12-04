@@ -111,3 +111,11 @@ def test_late_complete_board_does_not_pivot():
     assert "霞" in plan.option.name
     assert plan.option.goals[0].p == 1.0
     assert not any("速 9 要扛到后期" in label for label, _ in plan.option.adjustments)
+
+
+def test_off_meta_late_board_keeps_units():
+    # 6-1 现有阵容不在统计阵容里：提示保持现有阵容，场上棋子能升星就买，不卖备战席上的同名棋子
+    _, plan = advise(GameState.load("examples/state_6-1_offmeta.json", SD))
+    assert any(a.kind == "note" and "现有阵容" in a.text for a in plan.actions)
+    assert any(a.kind == "buy" and "蔚" in a.text for a in plan.actions)
+    assert not any(a.kind == "sell" and "蔚" in a.text for a in plan.actions)
