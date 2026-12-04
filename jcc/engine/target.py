@@ -28,6 +28,10 @@ SWITCH_COST = 0.8
 # OP.GG 成型率的缩放。Riot KR 排位回测（docs/backtest.md）里实测成型率平均比 OP.GG 低约 0.26（样本段位较低），
 # 先保持 1.0（按 OP.GG），由验证题库扫描决定是否下调。
 REACH_SCALE = 1.0
+# 阵容强度混入 Riot 排位实测（独立样本）：修正量 = RIOT_BLEND × (Riot − OP.GG) × n / (n + RIOT_PRIOR_N)。
+# 回测显示两边的阵容平均名次相关性只有 0.3 左右，单靠一个来源排阵容不稳；取一半作为折中，可由验证题库扫描调整。
+RIOT_BLEND = 0.5
+RIOT_PRIOR_N = 300
 SWITCH_WEIGHT = {2: 0.0, 3: 0.5, 4: 1.0, 5: 1.5}
 SWITCH_WEIGHT_LATE = 2.0  # 6 阶段起
 
@@ -253,6 +257,13 @@ def evaluate(kn: Knowledge, pbs: Playbooks | None, state: GameState, min_games: 
         reached = perf.get("reached_avg_placement") or card.avg_placement - 0.4
         stalled = perf.get("stalled_avg_placement") or card.avg_placement + 0.8
         opt.base = opt.p_reach * reached + (1 - opt.p_reach) * stalled
+
+        rc = kn.riot_comps.get(card.id)
+        if rc and RIOT_BLEND:
+            shift = RIOT_BLEND * (rc["riot_avg"] - rc["opgg_avg"]) * rc["n"] / (rc["n"] + RIOT_PRIOR_N)
+            if abs(shift) >= 0.02:
+                opt.adjustments.append((f"Riot 排位实测平均名次 {rc['riot_avg']:.2f}（{rc['n']} 人次，OP.GG {rc['opgg_avg']:.2f}）",
+                                        round(shift, 3)))
 
         # 需要解锁的目标棋子
         for g in opt.goals:

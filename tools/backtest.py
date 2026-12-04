@@ -121,7 +121,7 @@ def backtest(matches, kn, min_overlap=0.6, min_n=20) -> dict:
 
     avg_x = [r["opgg_avg"] for r in rows]
     avg_y = [r["riot_avg"] for r in rows]
-    rr = [r for r in rows if r["opgg_reach"] is not None]
+    rr = [r for r in rows if r["opgg_reach"]]  # OP.GG 个别阵容成型率为 0（数据缺失），不参与比较
     gap = [r for r in rows if r["riot_reached_avg"] is not None and r["riot_stalled_avg"] is not None]
     summary = {
         "players": total,
@@ -151,17 +151,73 @@ def backtest(matches, kn, min_overlap=0.6, min_n=20) -> dict:
     return {"matches": len(matches), "min_overlap": min_overlap, "min_n": min_n, "summary": summary, "comps": rows}
 
 
+def write_doc(out: dict, path: Path) -> None:
+    s = out["summary"]
+    a, r, g, e = s["avg_placement"], s["reach_rate"], s["reached_vs_stalled_gap"], s["player_mae"]
+    lines = [
+        "# 统计回测：Riot 排位对局 vs OP.GG 阵容统计",
+        "",
+        "由 `python tools/backtest.py --doc docs/backtest.md` 生成，数字随数据更新。",
+        "",
+        f"样本：Riot KR 排位 {out['matches']} 场（{s['players']} 人次），终局阵容对应到 OP.GG 阵容卡的 {s['matched']} 人次"
+        f"（主 C 在场且卡片棋子在场 ≥ {out['min_overlap']:.0%}）；比较样本 ≥ {out['min_n']} 的 {s['comps_compared']} 套阵容。",
+        "Riot 样本以 KR 钻石以下为主（S19 12-02 刚重置天梯），OP.GG 是全服全段位，都不是金铲铲。",
+        "",
+        "## 结果",
+        "",
+        "| 检验 | 结果 | 引擎里对应的部分 |",
+        "|---|---|---|",
+        f"| 阵容平均名次 OP.GG vs Riot | 相关系数 {a['pearson_spearman'][0]}（秩相关 {a['pearson_spearman'][1]}），"
+        f"平均差 {a['mean_bias']:+}，平均绝对差 {a['mae']} | 选阵容的基准名次 |",
+        f"| 成型率 OP.GG vs Riot | 相关系数 {r['pearson_spearman'][0]}，Riot 平均低 {-r['mean_bias'] * 100:.0f} 个百分点 | 成型概率的基准（`REACH_SCALE`） |",
+        f"| 没成型比成型差几名 | Riot {g['riot']}，OP.GG {g['opgg']}（{g['comps']} 套） | 预期名次 = P×成型 + (1−P)×没成型 |",
+        f"| 单个玩家名次预测误差 | 常数 4.5：{e['constant_4.5']}；只知道阵容：{e['comp_avg']}；"
+        f"知道阵容和是否成型：{e['engine_reached_stalled']}（{e['n']} 人次） | 同上 |",
+        "",
+        "## 怎么理解",
+        "",
+        "- **成型 / 没成型的分解站得住**：两边的\"没成型比成型差几名\"接近，而且知道是否成型能明显降低名次预测误差，"
+        "只知道玩哪套阵容几乎没有帮助。所以引擎把重点放在\"能不能 D 出来\"（成型概率）是对的。",
+        "- **阵容之间的强弱排序在两个样本之间不太一致**：相关系数低，部分阵容差 0.4–0.6 名。原因可能是段位不同、"
+        "我们按棋子重合对应阵容的口径和 OP.GG 的聚类不同、赛季初数据还在变。引擎因此按样本量混入 Riot 实测"
+        "（`RIOT_BLEND`，默认取一半），不单靠一个来源排阵容。",
+        "- **Riot 实测成型率明显低于 OP.GG**：可能是段位低、也可能是成型口径不同（我们只看终局）。"
+        "引擎保留 OP.GG 口径（`REACH_SCALE = 1.0`），由验证题库决定要不要下调。",
+        "- 这些都是观测数据，有选择偏差（打得好的人才会走到成型），只能检验统计是否一致，不能直接证明建议的好坏；"
+        "建议好坏要靠验证题库和跟打实测。",
+        "",
+        "## 各阵容（样本最多的 20 套）",
+        "",
+        "| 阵容 | Riot 人次 | 平均名次 Riot | 平均名次 OP.GG | 成型率 Riot | 成型率 OP.GG | 成型/没成型名次 Riot | 成型/没成型名次 OP.GG |",
+        "|---|---|---|---|---|---|---|---|",
+    ]
+
+    def f(x, pct=False):
+        if x is None:
+            return "—"
+        return f"{x:.0%}" if pct else f"{x:.2f}"
+
+    for c in out["comps"][:20]:
+        lines.append(f"| {c['name']} | {c['n']} | {f(c['riot_avg'])} | {f(c['opgg_avg'])} | {f(c['riot_reach'], True)} | "
+                     f"{f(c['opgg_reach'], True)} | {f(c['riot_reached_avg'])} / {f(c['riot_stalled_avg'])} | "
+                     f"{f(c['opgg_reached_avg'])} / {f(c['opgg_stalled_avg'])} |")
+    path.write_text("\n".join(lines) + "\n", encoding="utf-8")
+
+
 def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("--set", type=int, default=19)
     ap.add_argument("--overlap", type=float, default=0.6)
     ap.add_argument("--min", type=int, default=20)
     ap.add_argument("--matches", type=Path, help="对局文件，默认 data/s<赛季>/riot/matches.jsonl.gz")
+    ap.add_argument("--doc", type=Path, help="同时生成 Markdown 报告，例如 docs/backtest.md")
     args = ap.parse_args()
     base = Path("data") / f"s{args.set}"
     matches = load_matches(args.matches or base / "riot" / "matches.jsonl.gz")
     out = backtest(matches, load_knowledge(args.set), args.overlap, args.min)
     (base / "stats" / "backtest.json").write_text(json.dumps(out, ensure_ascii=False, indent=1), encoding="utf-8")
+    if args.doc:
+        write_doc(out, args.doc)
     s = out["summary"]
     print(f"{out['matches']} 场，{s['players']} 个玩家，对应到 OP.GG 阵容 {s['matched']} 个，比较 {s['comps_compared']} 套阵容")
     print(f"平均名次 OP.GG vs Riot：相关（皮尔逊, 斯皮尔曼）{s['avg_placement']['pearson_spearman']}，"

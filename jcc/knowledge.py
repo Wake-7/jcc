@@ -164,6 +164,8 @@ class Knowledge:
     augments: dict[str, AugmentInfo]
     # Riot 排位对局统计（tools/riot_stats.py 生成，没有时为空）：units / items / unit_items / levels / traits
     riot: dict = field(default_factory=dict)
+    # Riot 排位回测里每套阵容的实测（tools/backtest.py 生成）：阵容 id → {n, riot_avg, opgg_avg, ...}
+    riot_comps: dict = field(default_factory=dict)
 
     def unit_item_stats(self, unit_key: str, min_n: int = 30) -> list[tuple[str, dict, float]]:
         """某棋子带各件装备的 Riot 统计，按收缩后的名次差排序（越小越好）。
@@ -237,4 +239,5 @@ def load_knowledge(set_number: int = 19, root: Path | None = None) -> Knowledge:
     grades = {g["key"]: g["grade"] for g in read("augment_grades")}
     augments = {a["key"]: _tag_augment(sd, a, grades.get(a["key"])) for a in sd.augments.values()}
     riot = read("riot") if (d / "riot.json").exists() else {}
-    return Knowledge(sd=sd, meta=read("meta"), comps=comps, augments=augments, riot=riot)
+    riot_comps = {r["id"]: r for r in read("backtest")["comps"]} if (d / "backtest.json").exists() else {}
+    return Knowledge(sd=sd, meta=read("meta"), comps=comps, augments=augments, riot=riot, riot_comps=riot_comps)

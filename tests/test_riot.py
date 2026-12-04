@@ -50,3 +50,14 @@ def test_item_fallback_uses_riot_stats():
     items = [a for a in plan.actions if a.kind == "item"]
     assert items and "Riot" in items[0].detail
     assert kn2.unit_item_stats(carry)[0][2] < -0.7  # 200 / 250 收缩
+
+
+def test_riot_comp_blend_adjustment():
+    kn = load_knowledge(19)
+    st = GameState.load("examples/state_3-2.json", kn.sd)
+    card = kn.comp("护卫 烈娜塔·戈拉斯克")
+    fake = dataclasses.replace(kn, riot_comps={card.id: {"n": 300, "riot_avg": card.avg_placement + 1.0,
+                                                          "opgg_avg": card.avg_placement}})
+    opt = next(o for o in evaluate(fake, load_playbooks(19), st) if o.card is card)
+    adj = dict((k.split("（")[0], v) for k, v in opt.adjustments)
+    assert abs(adj["Riot 排位实测平均名次 " + f"{card.avg_placement + 1.0:.2f}"] - 0.25) < 1e-9  # 0.5 × 1.0 × 300/600

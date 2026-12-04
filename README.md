@@ -75,7 +75,7 @@ python -m jcc playbook 雷克顿专属强化 --quotes
 python tools/fetch_datatft_guides.py --set 19 --out data/s19/guides
 ```
 
-## 进行中：第 3 步（决策引擎）
+## 已完成第一版：第 3 步（决策引擎）
 
 | 模块 | 文件 | 内容 |
 |---|---|---|
@@ -94,18 +94,34 @@ python -m jcc advise examples/state_2-1.json
 python -m jcc unit 阿萝拉
 ```
 
-验证题库（真实局面 + 专家答案，检查引擎并校准经验参数）见 [docs/validation.md](docs/validation.md)：
-
-```bash
-python -m jcc validate
-```
-
 ```bash
 python -m jcc advise examples/state_4-1.json --quotes
 ```
 
 局面文件格式见 [docs/state-format.md](docs/state-format.md)。局面文件里写 `augment_choices`（或命令行 `--augments A B C`）会给出海克斯选择；`--comp` 指定目标阵容。
 每个候选阵容都列出了加减分的原因，方便核对。数据来源和缺口见 [docs/step3-data.md](docs/step3-data.md)。
+例子覆盖 2-1、3-2、4-1、4-2（低血量）、5-1（速 9）、6-1（冷门阵容）、6-2（10 级国风）。
+
+## 进行中：第 4 步（验证）
+
+| 模块 | 文件 | 内容 |
+|---|---|---|
+| 验证题库 | `jcc/validate.py`、`validation/cases/` | 真实局面 + 专家答案，逐项检查引擎；对照组（直接问大模型等）用同一套检查打分；扫描经验参数 |
+| 统计回测 | `tools/backtest.py` → `data/s19/stats/backtest.json` | 用 Riot 排位对局（独立样本）检验引擎依赖的 OP.GG 阵容统计：平均名次、成型率、成型/没成型的名次 |
+
+```bash
+python -m jcc validate
+```
+
+```bash
+python -m jcc validate --prompt example_4-1
+```
+
+```bash
+python tools/backtest.py --set 19
+```
+
+题库格式和收集方法见 [docs/validation.md](docs/validation.md)，回测结果见 [docs/backtest.md](docs/backtest.md)。
 
 ## 用法
 
