@@ -1,0 +1,383 @@
+"""给定目标阵容，决定这一回合怎么做：升级、D 牌、存钱、买卖哪些牌、合什么装备、选哪个海克斯。
+
+优先按运营剧本（攻略抽取）的步骤走；没有剧本或剧本没写到的地方，按 OP.GG 统计的节奏时间线走。
+D 牌的命中率用 jcc/rolldown.py 精确计算。
+"""
+
+from __future__ import annotations
+
+from dataclasses import dataclass, field
+
+from ..data import SetData
+from ..econ import gold_to_level, interest, xp_to_next
+from ..knowledge import Knowledge
+from ..playbook import Step
+from ..rolldown import Target, rolldown
+from ..shop import ShopModel
+from ..state import GameState
+from .common import hp_danger, stage_index
+from .target import CompOption
+
+GRADE_VALUE = {"OP": 4.0, "S": 3.0, "A": 2.0, "B": 1.0, "C": 0.0, "D": -1.0}
+BENCH_SLOTS = 9
+
+
+@dataclass
+class Action:
+    kind: str  # level / roll / save / buy / sell / item / augment / note
+    text: str
+    detail: str = ""
+    quote: str = ""  # 依据的攻略原文
+
+
+@dataclass
+class TurnPlan:
+    option: CompOption
+    actions: list[Action] = field(default_factory=list)
+
+    def add(self, kind: str, text: str, detail: str = "", quote: str = "") -> None:
+        self.actions.append(Action(kind, text, detail, quote))
+
+
+# ---------- 剧本步骤的判断 ----------
+def _goal_met(sd: SetData, state: GameState, key: str, star: int) -> bool:
+    return state.owned_copies(sd, key) >= sd.star_copies(star)
+
+
+def _after_ok(sd: SetData, state: GameState, step: Step) -> bool:
+    if not step.after:
+        return True
+    hits = [_goal_met(sd, state, g.unit, g.star) for g in step.after]
+    return any(hits) if step.any else all(hits)
+
+
+def _until_met(sd: SetData, state: GameState, step: Step) -> bool:
+    if step.until:
+        hits = [_goal_met(sd, state, g.unit, g.star) for g in step.until]
+        return any(hits) if step.any else all(hits)
+    if step.board_star:
+        return bool(state.board) and all(u.star >= step.board_star for u in state.board)
+    return False
+
+
+def _effective_at(step: Step, opt: CompOption) -> int | None:
+    """步骤什么时候做：剧本写了回合就用它；没写但有等级的，用 OP.GG 时间线里这套阵容到达该等级的回合。"""
+    if step.at:
+        return stage_index(step.at)
+    if step.level:
+        for t in opt.card.timeline:
+            if t.get("stage") and t["level"] >= step.level:
+                return stage_index(t["stage"])
+    return None
+
+
+def _complete(sd: SetData, state: GameState, step: Step) -> bool:
+    if step.do == "level":
+        return bool(step.level) and state.level >= step.level
+    if step.do in ("roll", "slow_roll"):
+        if step.until or step.board_star:
+            return _until_met(sd, state, step)
+        return bool(step.level) and state.level > step.level
+    # save / no_roll：到了更高等级就算过去了
+    return bool(step.level) and state.level > step.level
+
+
+def _active_steps(sd: SetData, state: GameState, opt: CompOption, plan: "TurnPlan | None" = None) -> list[Step]:
+    """按剧本顺序找到当前该做的步骤。
+
+    剧本步骤是有先后的：跳过已完成的；带文字条件的步骤（"血量不健康时……"）作为提示，不挡后面的步骤；
+    遇到第一个没完成、也没带条件的步骤就停下——它到时间了就是当前步骤，没到时间就先运营存钱。
+    同一回合的连续步骤（如 3-1 升 6 和 3-1 D 牌）一起返回。
+    """
+    pb = opt.playbook
+    if pb is None:
+        return []
+    now = stage_index(state.stage)
+    out: list[Step] = []
+    for s in pb.steps:
+        if s.phase == "early" and now >= stage_index("3-1"):
+            continue
+        if _complete(sd, state, s):
+            continue
+        if s.condition:
+            at = _effective_at(s, opt)
+            if (at is None or at <= now) and _after_ok(sd, state, s):
+                out.append(s)
+            continue
+        at = _effective_at(s, opt)
+        due = (at is None or at <= now) and _after_ok(sd, state, s)
+        if not due:
+            break
+        if out and any(not x.condition for x in out):
+            prev = next(x for x in out if not x.condition)
+            if _effective_at(prev, opt) != at:
+                break
+        out.append(s)
+    return out
+
+
+def _timeline_level(opt: CompOption, now: int) -> int | None:
+    """OP.GG 时间线：这套阵容的玩家在当前回合通常是几级。"""
+    best = None
+    for t in opt.card.timeline:
+        if t.get("stage") and stage_index(t["stage"]) <= now:
+            best = max(best or 0, t["level"])
+    return best
+
+
+# ---------- 各项决策 ----------
+def _decide_level(sd: SetData, state: GameState, opt: CompOption, steps: list[Step], plan: TurnPlan) -> int:
+    """返回升级后的等级，并写入建议。"""
+    now = stage_index(state.stage)
+    target, why, quote = None, "", ""
+    for s in steps:
+        # D 牌步骤要求的等级比现在高：先升级（速 8 的"4-1 大 D"没写等级时按 8 级）
+        if s.do in ("roll", "slow_roll") and not s.condition:
+            need = s.level or (opt.roll_level if opt.style != "reroll" else None)
+            if need and need > state.level:
+                target, why, quote = need, f"剧本：{need} 级 D 牌，先升级", s.quote
+                break
+        if s.do == "level":
+            lv = s.level or min(state.level + 1, opt.card.final_level)
+            if s.condition:
+                plan.add("note", f"剧本：{s.describe(sd)}", quote=s.quote)
+                continue
+            target, why, quote = lv, "剧本", s.quote
+            break
+    tl = _timeline_level(opt, now)
+    if target is None and tl and tl > state.level:
+        target, why = tl, "统计时间线"
+    if not target or target <= state.level:
+        return state.level
+    try:
+        cost = gold_to_level(sd, state.level, state.xp, target, state.can_reach_11(sd), state.opening_event)
+    except ValueError:
+        return state.level
+    if cost <= state.gold:
+        plan.add("level", f"升到 {target} 级", f"买经验 {cost} 金币（依据：{why}）", quote)
+        return target
+    # 钱不够一次升到位，至少升一级
+    nxt = xp_to_next(sd, state.level, state.can_reach_11(sd), state.opening_event)
+    plan.add("note", f"{why}建议现在 {target} 级，金币不够（需要 {cost}），先存钱", "", quote)
+    return state.level
+
+
+def _roll_targets(sd: SetData, state: GameState, opt: CompOption, step: Step | None) -> list[Target]:
+    goals = []
+    if step is not None and step.until:
+        goals = [(g.unit, g.star) for g in step.until]
+        if step.any:
+            goals = [max(goals, key=lambda x: state.owned_copies(sd, x[0]))]
+    elif step is not None and step.board_star:
+        comp_units = {u.key for u in opt.card.units}
+        goals = [(u.key, step.board_star) for u in state.board if u.star < step.board_star and u.key in comp_units]
+    else:
+        goals = [(g.key, g.star) for g in opt.goals]
+    out, seen = [], set()
+    for key, star in goals:
+        if key in seen:
+            continue
+        seen.add(key)
+        t = Target(key, sd.star_copies(star), state.owned_copies(sd, key))
+        if t.need > 0:
+            out.append(t)
+    return out[:3]
+
+
+def _decide_roll(sd: SetData, state: GameState, opt: CompOption, level: int, gold: int, steps: list[Step], plan: TurnPlan,
+                 goal_buy_cost: int = 0) -> int:
+    """返回 D 牌后的预期金币。gold 不含买商店里目标棋子的钱（D 牌计算会自己买），goal_buy_cost 是这部分花费。"""
+    now = stage_index(state.stage)
+    danger = hp_danger(state.stage, state.hp)
+    step = next((s for s in steps if s.do in ("roll", "slow_roll", "no_roll", "save")), None)
+    if step is not None and step.do in ("roll", "slow_roll"):
+        need = step.level or (opt.roll_level if opt.style != "reroll" else None)
+        if need and level < need:
+            step = None
+
+    stop, why, quote = None, "", ""
+    if step is not None and step.do in ("no_roll", "save"):
+        plan.add("save", "不 D 牌，存钱", f"剧本：{step.describe(sd)}", step.quote)
+        return gold
+    if step is not None and step.do == "roll":
+        if step.condition and not danger:
+            plan.add("note", f"剧本：{step.describe(sd)}", quote=step.quote)
+            step = None
+        else:
+            stop, why, quote = 0, "剧本：大 D", step.quote
+    if stop is None and step is not None and step.do == "slow_roll":
+        stop, why, quote = step.keep_gold if step.keep_gold is not None else 50, "剧本：慢 D", step.quote
+    if stop is None and opt.style == "reroll" and level >= opt.roll_level and now >= stage_index("3-1"):
+        stop, why = 50, f"{opt.roll_level} 级追三星阵容慢 D"
+    if danger:
+        stop, why = (0 if stop is None else min(stop, 10)), f"血量 {state.hp} 偏低，D 牌稳血"
+    if stop is None or gold - sd.rules["reroll_cost"] < stop:
+        gold -= goal_buy_cost
+        nxt = (gold // 10 + 1) * 10
+        if gold < 50:
+            plan.add("save", "存钱", f"下一个利息档 {nxt} 金币，现在利息 {interest(sd, gold)}")
+        else:
+            plan.add("save", "存钱", "已满 50 利息")
+        return gold
+
+    targets = _roll_targets(sd, state, opt, step)
+    if not targets:
+        plan.add("roll", f"D 牌到 {stop} 金币为止", why + "：补场上质量", quote)
+        return stop
+    shop = ShopModel.build(sd, level, state.remaining_pool(sd), state.unlocked_keys() | {t.key for t in targets})
+    res = rolldown(shop, gold, targets, stop_gold=stop, current_shop=state.shop)
+    if res.p_all < 0.15 and not danger and stop == 0:
+        # 钱太少，现在 D 基本追不到：先存钱，下回合收入到手再 D（商店里的目标照买）
+        names = "、".join(sd.champions[t.key].display for t in targets)
+        plan.add("save", "先不 D，下回合再大 D",
+                 f"现在只有 {gold - goal_buy_cost} 金币可用，追到 {names} 的概率只有 {res.p_all * 100:.0f}%", quote)
+        return gold - goal_buy_cost
+    names = "、".join(f"{sd.champions[t.key].display}{_star_of(sd, t.want)}星" for t in targets)
+    detail = (f"{why}；追到 {names} 的概率 {res.p_all * 100:.0f}%，预计刷新 {res.expected_rolls:.1f} 次，"
+              f"剩 {res.expected_gold_left:.0f} 金币")
+    if len(targets) > 1:
+        detail += "（分别 " + "、".join(f"{p * 100:.0f}%" for p in res.p_each) + "）"
+    plan.add("roll", f"{level} 级 D 牌，保留 {stop} 金币", detail, quote)
+    return int(round(res.expected_gold_left))
+
+
+def _star_of(sd: SetData, copies: int) -> int:
+    for s in (3, 2, 1):
+        if copies >= sd.star_copies(s):
+            return s
+    return 1
+
+
+def _decide_shop(sd: SetData, state: GameState, opt: CompOption, plan: TurnPlan) -> None:
+    """当前商店买哪些、备战席卖哪些。"""
+    comp_units = {u.key for u in opt.card.units}
+    goal_units = {g.key for g in opt.goals}
+    late = set(opt.playbook.late_adds) if opt.playbook else set()
+    now = stage_index(state.stage)
+    early = now < stage_index("3-1")
+    transition = now < stage_index("4-1")  # 4 阶段前还要靠过渡阵容保血
+    on_board = {u.key for u in state.board}
+    gold = state.gold
+    for key in state.shop:
+        if not key:
+            continue
+        c = sd.champions[key]
+        have = state.owned_copies(sd, key)
+        reason = None
+        if key in goal_units:
+            reason = "核心棋子"
+        elif key in comp_units:
+            reason = "阵容棋子"
+        elif key in late and state.level >= 8:
+            reason = "后期补充"
+        elif early and have >= 1:
+            reason = "凑对子过渡"
+        elif transition and key in on_board and have % 3 == 2:
+            reason = "场上棋子再买一张就升星，过渡保血"
+        if reason and gold >= c.cost:
+            gold -= c.cost
+            plan.add("buy", f"买 {c.display}", f"{reason}（已有 {have} 张）")
+    keep = comp_units | late
+    bench_full = len(state.bench) >= BENCH_SLOTS
+    for u in state.bench:
+        if u.key in keep:
+            continue
+        if (transition and u.key in on_board) and not bench_full:
+            continue  # 场上同名棋子的备用张，过渡期先留着
+        if not early or bench_full:
+            plan.add("sell", f"卖 {sd.champions[u.key].display}{u.star}星", "不在目标阵容里" + ("，备战席已满" if bench_full else ""))
+
+
+def _decide_items(sd: SetData, kn: Knowledge, state: GameState, opt: CompOption, plan: TurnPlan) -> None:
+    comps = [sd.item_key(c) or c for c in state.item_components]
+    if len(comps) < 2:
+        return
+    carries = [opt.goals[0].key] + [p["unit"] for p in opt.card.guide.get("item_priority") or [] if p["unit"] != opt.goals[0].key]
+    early = stage_index(state.stage) < stage_index("3-1")
+    pool = list(comps)
+    for unit in carries:
+        prio = opt.card.item_priority(unit)
+        if not prio:
+            continue
+        for tier in ("core", "important"):
+            for it in prio[tier]:
+                recipe = sd.items.get(it["key"], {}).get("recipe") or []
+                if len(recipe) == 2 and all(pool.count(x) >= recipe.count(x) for x in recipe):
+                    for x in recipe:
+                        pool.remove(x)
+                    name = sd.items[it["key"]].get("name_zh") or it["key"]
+                    delta = it.get("delta")
+                    plan.add("item", f"合 {name} 给 {sd.champions[unit].display}",
+                             f"{'核心' if tier == 'core' else '重要'}装备" + (f"，名次提升 {delta:.2f}" if delta else ""))
+    if pool and early and len(pool) >= 2:
+        plan.add("note", "剩余散件：" + "、".join(sd.items[c].get("name_zh") or c for c in pool if c in sd.items),
+                 "前期能合出强力过渡装备也可以先合，打连胜")
+
+
+def _decide_augment(sd: SetData, kn: Knowledge, state: GameState, opt: CompOption, choices: list[str], plan: TurnPlan) -> None:
+    unit_keys = {u.key for u in opt.card.units}
+    trait_keys = {t["key"] for t in opt.card.traits}
+    scored = []
+    for name in choices:
+        try:
+            a = kn.augment(name)
+        except KeyError as e:
+            plan.add("note", str(e).strip("'"))
+            continue
+        v = GRADE_VALUE.get(a.grade or "", 1.0)
+        why = [f"评级 {a.grade or '无'}"]
+        if any(r["key"] == a.key for r in opt.card.requirements) or (opt.playbook and a.key in opt.playbook.open["augments"]):
+            v += 3
+            why.append("目标阵容的专属/核心海克斯")
+        if set(a.champions) & unit_keys:
+            v += 1
+            why.append("关联阵容棋子")
+        if set(a.traits) & trait_keys:
+            v += 1
+            why.append("关联阵容羁绊")
+        if "经济" in a.categories and opt.style != "reroll":
+            v += 0.5
+            why.append("运营阵容需要经济")
+        if ("刷新" in a.categories or "棋子" in a.categories) and opt.style == "reroll":
+            v += 0.5
+            why.append("追三星阵容需要刷新/棋子")
+        scored.append((v, a, why))
+    if not scored:
+        return
+    scored.sort(key=lambda x: -x[0])
+    best = scored[0]
+    others = "；".join(f"{a.name_zh} {v:.1f}" for v, a, _ in scored[1:])
+    plan.add("augment", f"选海克斯【{best[1].name_zh}】", "、".join(best[2]) + (f"（其他：{others}）" if others else ""))
+
+
+def plan_turn(kn: Knowledge, state: GameState, opt: CompOption, augment_choices: list[str] | None = None,
+              augment_pick: tuple[str, str] | None = None) -> TurnPlan:
+    """augment_pick：advise() 已经按"拿了之后的最佳阵容"选好的海克斯 (名字, 理由)。"""
+    sd = kn.sd
+    plan = TurnPlan(opt)
+    if augment_pick:
+        plan.add("augment", f"选海克斯【{augment_pick[0]}】", augment_pick[1])
+    elif augment_choices:
+        _decide_augment(sd, kn, state, opt, augment_choices, plan)
+    steps = _active_steps(sd, state, opt)
+    level = _decide_level(sd, state, opt, steps, plan)
+    spent = 0
+    if level > state.level:
+        spent = gold_to_level(sd, state.level, state.xp, level, state.can_reach_11(sd), state.opening_event)
+    _decide_shop(sd, state, opt, plan)
+    # 目标棋子的购买交给 D 牌计算（它会先买当前商店里的目标），这里只扣其他棋子的钱
+    goal_keys = {g.key for g in opt.goals}
+    bought = [k for k in state.shop if k and k not in goal_keys
+              and any(a.kind == "buy" and a.text == f"买 {sd.champions[k].display}" for a in plan.actions)]
+    goal_cost = sum(sd.champions[k].cost for k in state.shop if k and k in goal_keys
+                    and any(a.kind == "buy" and a.text == f"买 {sd.champions[k].display}" for a in plan.actions))
+    _decide_roll(sd, state, opt, level, state.gold - spent - sum(sd.champions[k].cost for k in bought), steps, plan,
+                 goal_cost)
+    _decide_items(sd, kn, state, opt, plan)
+    if opt.playbook and stage_index(state.stage) < stage_index("3-1"):
+        e = opt.playbook.early
+        bits = [{"win": "尽量连胜", "lose": "可以连败存钱", "any": "连胜连败都行"}[e["streak"]]]
+        if e["carousel"]:
+            bits.append("选秀优先 " + "、".join(sd.items[c].get("name_zh") or c for c in e["carousel"]))
+        plan.add("note", "前期：" + "，".join(bits), quote=e["quote"])
+    return plan

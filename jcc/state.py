@@ -42,6 +42,7 @@ class GameState:
     opponents: list[Opponent] = field(default_factory=list)
     streak: int = 0  # 正数连胜，负数连败
     opening_event: str | None = None  # 本局开局事件，例如"更便宜的等级"
+    augment_choices: list[str] = field(default_factory=list)  # 本回合海克斯三选一的选项
     set_number: int = 19
 
     # ---------- 派生信息 ----------
@@ -51,6 +52,10 @@ class GameState:
 
     def my_units(self) -> list[Unit]:
         return self.board + self.bench
+
+    def unlocked_keys(self) -> set[str]:
+        """已解锁的棋子：填写的解锁列表 + 自己已经拥有的棋子（拥有就说明解锁了）。"""
+        return set(self.unlocked) | {u.key for u in self.my_units()}
 
     def can_reach_11(self, sd: SetData) -> bool:
         """是否携带了能开启 11 级的装备（S19：国风的【异兽绘卷】）。"""
@@ -112,6 +117,7 @@ class GameState:
             ],
             streak=d.get("streak", 0),
             opening_event=d.get("opening_event"),
+            augment_choices=list(d.get("augment_choices", [])),
             set_number=sd.set_number,
         )
 

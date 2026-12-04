@@ -9,6 +9,8 @@
     python -m jcc augment 法师之环
     python -m jcc playbooks
     python -m jcc playbook 雷克顿专属强化
+    python -m jcc advise examples/state_3-2.json
+    python -m jcc advise examples/state_2-1.json --augments 法师之环 救生员值班中 志存高远
 目标写法：名字:星级（3 星 = 9 张），或 名字=张数。
 """
 
@@ -274,6 +276,38 @@ def cmd_playbook(args) -> None:
             print(f"  · {n}")
 
 
+KIND_LABEL = {"augment": "海克斯", "level": "升级", "buy": "买牌", "sell": "卖牌", "roll": "D 牌", "save": "存钱",
+              "item": "装备", "note": "提示"}
+
+
+def cmd_advise(args) -> None:
+    from .engine import advise
+
+    sd = load_set(args.set)
+    state = GameState.load(args.state, sd)
+    choices = args.augments or None
+    options, plan = advise(state, choices, comp=args.comp)
+    print(f"局面：{state.stage}，{state.level} 级，{state.gold} 金币，{state.hp} 血")
+    print("\n候选阵容（预期名次越小越好）：")
+    shown = [o for o in options if o.excluded is None][: args.top]
+    for i, o in enumerate(shown, start=1):
+        goals = "、".join(f"{sd.champions[g.key].display}{g.star}星{g.p * 100:.0f}%" for g in o.goals)
+        mark = "→" if o is plan.option else " "
+        print(f"{mark}{i}. {o.score:.2f}  {o.name}（{o.style_text}）  成型：{goals}")
+        for label, v in o.adjustments:
+            print(f"       {'+' if v >= 0 else '−'}{abs(v):.2f} {label}")
+    excluded = [o for o in options if o.excluded]
+    if excluded:
+        print("  排除：" + "；".join(f"{o.name}（{o.excluded}）" for o in excluded))
+    o = plan.option
+    print(f"\n目标：{o.name}" + (f"，运营剧本《{o.playbook.name}》" if o.playbook else "（无剧本，按统计节奏）"))
+    print("本回合：")
+    for i, a in enumerate(plan.actions, start=1):
+        print(f"  {i}. [{KIND_LABEL.get(a.kind, a.kind)}] {a.text}" + (f" —— {a.detail}" if a.detail else ""))
+        if a.quote and args.quotes:
+            print(f"       攻略原文：{a.quote}")
+
+
 def main(argv: list[str] | None = None) -> None:
     ap = argparse.ArgumentParser(prog="python -m jcc", description="金铲铲 AI 工具（S19）")
     ap.add_argument("--set", type=int, default=19)
@@ -319,6 +353,14 @@ def main(argv: list[str] | None = None) -> None:
     p.add_argument("name", help="剧本名、datatft id 或主 C 名字")
     p.add_argument("--quotes", action="store_true", help="每一步附攻略原文")
     p.set_defaults(func=cmd_playbook)
+
+    p = sub.add_parser("advise", help="给出本回合的操作建议")
+    p.add_argument("state")
+    p.add_argument("--augments", nargs="+", help="本回合海克斯三选一的选项")
+    p.add_argument("--comp", help="指定目标阵容（名字或 id 前缀），不自动选择")
+    p.add_argument("--top", type=int, default=5)
+    p.add_argument("--quotes", action="store_true", help="附攻略原文")
+    p.set_defaults(func=cmd_advise)
 
     args = ap.parse_args(argv)
     try:

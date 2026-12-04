@@ -1,0 +1,25 @@
+{
+ "set": 19,
+ "stage": "2-1",
+ "level": 4,
+ "xp": 2,
+ "gold": 14,
+ "hp": 100,
+ "streak": 2,
+ "board": [
+  {"unit": "雷克顿", "star": 2},
+  {"unit": "艾希", "star": 1},
+  {"unit": "塔里克", "star": 1},
+  {"unit": "加里奥", "star": 1}
+ ],
+ "bench": [
+  {"unit": "艾希", "star": 1},
+  {"unit": "瑟提", "star": 1}
+ ],
+ "shop": ["艾希", "雷克顿", "瑟提", "璐璐", "卡特琳娜"],
+ "augments": [],
+ "augment_choices": ["救生员值班中", "法师之环", "志存高远"],
+ "item_components": ["暴风大剑", "反曲之弓"],
+ "unlocked": [],
+ "opponents": []
+}

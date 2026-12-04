@@ -75,6 +75,26 @@ python -m jcc playbook 雷克顿专属强化 --quotes
 python tools/fetch_datatft_guides.py --set 19 --out data/s19/guides
 ```
 
+## 进行中：第 3 步（决策引擎）
+
+| 模块 | 文件 | 内容 |
+|---|---|---|
+| 选阵容 | `jcc/engine/target.py` | 每套阵容估预期名次：OP.GG 成型率为基准，按你的持有张数、卡池、同阵容玩家此时的典型进度（OP.GG 时间线）调整成型概率，再按转阵容代价、散件、海克斯、被抢卡、血量、解锁条件加减 |
+| 本回合操作 | `jcc/engine/turn.py` | 按运营剧本的步骤（没写回合的步骤用统计时间线定时机）决定升级、大 D / 慢 D / 存钱；D 牌命中率用精确计算；买卖牌、合装备 |
+| 海克斯 | `jcc/engine/__init__.py` | 三选一时对每个选项假设"拿了它"重新评估所有阵容，选拿了之后最好的 |
+| 奖励表 | `tools/fetch_maomi.py` → `data/s19/maomi_tables.json` | maomitft 的棱彩任务、真实伤害、卡牌大师、作弊码等奖励表和窃贼手套概率 |
+
+```bash
+python -m jcc advise examples/state_2-1.json
+```
+
+```bash
+python -m jcc advise examples/state_4-1.json --quotes
+```
+
+局面文件里写 `augment_choices`（或命令行 `--augments A B C`）会给出海克斯选择；`--comp` 指定目标阵容。
+每个候选阵容都列出了加减分的原因，方便核对。数据来源和缺口见 [docs/step3-data.md](docs/step3-data.md)。
+
 ## 用法
 
 ```bash

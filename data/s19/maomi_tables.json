@@ -1,0 +1,4398 @@
+{
+ "meta": {
+  "source": "https://maomitft.com/s19_preview_assets/s19_probability_tables.json",
+  "upstream_sources": [
+   "S19 PBE client extraction (retoc)"
+  ],
+  "upstream_status": "pbe-partial",
+  "upstream_fetched_at": "2026-11-18",
+  "fetched_at": "2026-12-04T17:11:06+00:00",
+  "note": "奇遇概率是 PBE 解包后均分填写，开局事件以 datatft.json 为准"
+ },
+ "thiefs_gloves": {
+  "fetchedAt": "2026-11-19",
+  "source": "datatft.com 概率表·窃贼手套（S18/S19 数据一致，跨赛季通用）",
+  "stageOdds": {
+   "tiers": [
+    2,
+    3,
+    4,
+    5
+   ],
+   "rows": [
+    {
+     "stage": 1,
+     "p": [
+      100,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "stage": 2,
+     "p": [
+      100,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "stage": 3,
+     "p": [
+      60,
+      30,
+      10,
+      0
+     ]
+    },
+    {
+     "stage": 4,
+     "p": [
+      0,
+      30,
+      60,
+      10
+     ]
+    },
+    {
+     "stage": 5,
+     "p": [
+      0,
+      0,
+      60,
+      40
+     ]
+    },
+    {
+     "stage": 6,
+     "p": [
+      0,
+      0,
+      40,
+      60
+     ]
+    }
+   ]
+  },
+  "tierCombos": [
+   {
+    "tier": 2,
+    "kind": "component+item",
+    "pairs": [
+     [
+      "component_giantsbelt",
+      "lastwhisper"
+     ],
+     [
+      "component_negatroncloak",
+      "deathblade"
+     ],
+     [
+      "component_negatroncloak",
+      "handofjustice"
+     ],
+     [
+      "component_needlesslylargerod",
+      "nashorstooth"
+     ],
+     [
+      "component_giantsbelt",
+      "rabadonsdeathcap"
+     ],
+     [
+      "component_tearofthegoddess",
+      "strikersflail"
+     ],
+     [
+      "component_bfsword",
+      "morellonomicon"
+     ],
+     [
+      "component_negatroncloak",
+      "jeweledgauntlet"
+     ],
+     [
+      "component_giantsbelt",
+      "giantslayer"
+     ],
+     [
+      "component_needlesslylargerod",
+      "bloodthirster"
+     ],
+     [
+      "component_giantsbelt",
+      "quicksilver"
+     ],
+     [
+      "component_negatroncloak",
+      "infinityedge"
+     ],
+     [
+      "component_bfsword",
+      "crownguard"
+     ],
+     [
+      "component_recurvebow",
+      "adaptivehelm"
+     ],
+     [
+      "component_bfsword",
+      "protectorsvow"
+     ],
+     [
+      "component_negatroncloak",
+      "redbuff"
+     ],
+     [
+      "component_chainvest",
+      "hextechgunblade"
+     ],
+     [
+      "component_giantsbelt",
+      "guinsoosrageblade"
+     ],
+     [
+      "component_chainvest",
+      "nashorstooth"
+     ],
+     [
+      "component_negatroncloak",
+      "voidstaff"
+     ],
+     [
+      "component_sparringgloves",
+      "archangelsstaff"
+     ],
+     [
+      "component_giantsbelt",
+      "bluebuff"
+     ],
+     [
+      "component_needlesslylargerod",
+      "edgeofnight"
+     ],
+     [
+      "component_needlesslylargerod",
+      "titansresolve"
+     ],
+     [
+      "component_bfsword",
+      "evenshroud"
+     ],
+     [
+      "component_needlesslylargerod",
+      "bramblevest"
+     ],
+     [
+      "component_giantsbelt",
+      "krakensfury"
+     ],
+     [
+      "component_recurvebow",
+      "ionicspark"
+     ],
+     [
+      "component_giantsbelt",
+      "gargoylestoneplate"
+     ],
+     [
+      "component_negatroncloak",
+      "dragonsclaw"
+     ],
+     [
+      "component_tearofthegoddess",
+      "steraksgage"
+     ],
+     [
+      "component_negatroncloak",
+      "spiritvisage"
+     ],
+     [
+      "component_chainvest",
+      "sunfirecape"
+     ],
+     [
+      "component_sparringgloves",
+      "steadfastheart"
+     ],
+     [
+      "component_needlesslylargerod",
+      "warmogsarmor"
+     ]
+    ]
+   },
+   {
+    "tier": 3,
+    "kind": "component+item",
+    "pairs": [
+     [
+      "component_recurvebow",
+      "deathblade"
+     ],
+     [
+      "component_recurvebow",
+      "titansresolve"
+     ],
+     [
+      "component_recurvebow",
+      "guinsoosrageblade"
+     ],
+     [
+      "component_recurvebow",
+      "krakensfury"
+     ],
+     [
+      "component_recurvebow",
+      "giantslayer"
+     ],
+     [
+      "component_recurvebow",
+      "voidstaff"
+     ],
+     [
+      "component_recurvebow",
+      "steadfastheart"
+     ],
+     [
+      "component_recurvebow",
+      "handofjustice"
+     ],
+     [
+      "component_recurvebow",
+      "nashorstooth"
+     ],
+     [
+      "component_giantsbelt",
+      "evenshroud"
+     ],
+     [
+      "component_giantsbelt",
+      "warmogsarmor"
+     ],
+     [
+      "component_giantsbelt",
+      "spiritvisage"
+     ],
+     [
+      "component_giantsbelt",
+      "sunfirecape"
+     ],
+     [
+      "component_giantsbelt",
+      "dragonsclaw"
+     ],
+     [
+      "component_giantsbelt",
+      "gargoylestoneplate"
+     ],
+     [
+      "component_bfsword",
+      "lastwhisper"
+     ],
+     [
+      "component_bfsword",
+      "redbuff"
+     ],
+     [
+      "component_bfsword",
+      "bloodthirster"
+     ],
+     [
+      "component_bfsword",
+      "steraksgage"
+     ],
+     [
+      "component_tearofthegoddess",
+      "edgeofnight"
+     ],
+     [
+      "component_tearofthegoddess",
+      "hextechgunblade"
+     ],
+     [
+      "component_tearofthegoddess",
+      "nashorstooth"
+     ],
+     [
+      "component_tearofthegoddess",
+      "bluebuff"
+     ],
+     [
+      "component_tearofthegoddess",
+      "morellonomicon"
+     ],
+     [
+      "component_tearofthegoddess",
+      "protectorsvow"
+     ],
+     [
+      "component_needlesslylargerod",
+      "rabadonsdeathcap"
+     ],
+     [
+      "component_needlesslylargerod",
+      "archangelsstaff"
+     ],
+     [
+      "component_needlesslylargerod",
+      "jeweledgauntlet"
+     ],
+     [
+      "component_chainvest",
+      "crownguard"
+     ],
+     [
+      "component_chainvest",
+      "bramblevest"
+     ],
+     [
+      "component_chainvest",
+      "ionicspark"
+     ],
+     [
+      "component_sparringgloves",
+      "adaptivehelm"
+     ],
+     [
+      "component_sparringgloves",
+      "infinityedge"
+     ],
+     [
+      "component_sparringgloves",
+      "quicksilver"
+     ],
+     [
+      "component_giantsbelt",
+      "strikersflail"
+     ]
+    ]
+   },
+   {
+    "tier": 4,
+    "kind": "item+item",
+    "pairs": [
+     [
+      "adaptivehelm",
+      "krakensfury"
+     ],
+     [
+      "adaptivehelm",
+      "strikersflail"
+     ],
+     [
+      "bloodthirster",
+      "dragonsclaw"
+     ],
+     [
+      "bloodthirster",
+      "hextechgunblade"
+     ],
+     [
+      "crownguard",
+      "guinsoosrageblade"
+     ],
+     [
+      "bluebuff",
+      "edgeofnight"
+     ],
+     [
+      "evenshroud",
+      "edgeofnight"
+     ],
+     [
+      "evenshroud",
+      "handofjustice"
+     ],
+     [
+      "ionicspark",
+      "morellonomicon"
+     ],
+     [
+      "jeweledgauntlet",
+      "krakensfury"
+     ],
+     [
+      "jeweledgauntlet",
+      "steadfastheart"
+     ],
+     [
+      "nashorstooth",
+      "deathblade"
+     ],
+     [
+      "nashorstooth",
+      "handofjustice"
+     ],
+     [
+      "quicksilver",
+      "rabadonsdeathcap"
+     ],
+     [
+      "quicksilver",
+      "steadfastheart"
+     ],
+     [
+      "redbuff",
+      "archangelsstaff"
+     ],
+     [
+      "steraksgage",
+      "guinsoosrageblade"
+     ],
+     [
+      "steraksgage",
+      "rabadonsdeathcap"
+     ],
+     [
+      "steraksgage",
+      "redbuff"
+     ],
+     [
+      "bluebuff",
+      "strikersflail"
+     ],
+     [
+      "protectorsvow",
+      "strikersflail"
+     ],
+     [
+      "sunfirecape",
+      "gargoylestoneplate"
+     ],
+     [
+      "titansresolve",
+      "archangelsstaff"
+     ],
+     [
+      "titansresolve",
+      "giantslayer"
+     ],
+     [
+      "titansresolve",
+      "spiritvisage"
+     ],
+     [
+      "voidstaff",
+      "lastwhisper"
+     ],
+     [
+      "warmogsarmor",
+      "morellonomicon"
+     ],
+     [
+      "sunfirecape",
+      "infinityedge"
+     ],
+     [
+      "ionicspark",
+      "voidstaff"
+     ],
+     [
+      "morellonomicon",
+      "infinityedge"
+     ],
+     [
+      "krakensfury",
+      "archangelsstaff"
+     ],
+     [
+      "spiritvisage",
+      "lastwhisper"
+     ],
+     [
+      "nashorstooth",
+      "titansresolve"
+     ],
+     [
+      "hextechgunblade",
+      "rabadonsdeathcap"
+     ],
+     [
+      "bluebuff",
+      "krakensfury"
+     ]
+    ]
+   },
+   {
+    "tier": 5,
+    "kind": "item+item",
+    "pairs": [
+     [
+      "dragonsclaw",
+      "deathblade"
+     ],
+     [
+      "edgeofnight",
+      "deathblade"
+     ],
+     [
+      "lastwhisper",
+      "strikersflail"
+     ],
+     [
+      "bloodthirster",
+      "handofjustice"
+     ],
+     [
+      "hextechgunblade",
+      "handofjustice"
+     ],
+     [
+      "redbuff",
+      "bloodthirster"
+     ],
+     [
+      "warmogsarmor",
+      "bramblevest"
+     ],
+     [
+      "titansresolve",
+      "bramblevest"
+     ],
+     [
+      "nashorstooth",
+      "voidstaff"
+     ],
+     [
+      "bluebuff",
+      "guinsoosrageblade"
+     ],
+     [
+      "rabadonsdeathcap",
+      "steadfastheart"
+     ],
+     [
+      "protectorsvow",
+      "strikersflail"
+     ],
+     [
+      "nashorstooth",
+      "morellonomicon"
+     ],
+     [
+      "archangelsstaff",
+      "morellonomicon"
+     ],
+     [
+      "quicksilver",
+      "krakensfury"
+     ],
+     [
+      "giantslayer",
+      "krakensfury"
+     ],
+     [
+      "redbuff",
+      "guinsoosrageblade"
+     ],
+     [
+      "spiritvisage",
+      "protectorsvow"
+     ],
+     [
+      "warmogsarmor",
+      "dragonsclaw"
+     ],
+     [
+      "infinityedge",
+      "bloodthirster"
+     ],
+     [
+      "edgeofnight",
+      "morellonomicon"
+     ],
+     [
+      "giantslayer",
+      "guinsoosrageblade"
+     ],
+     [
+      "infinityedge",
+      "redbuff"
+     ],
+     [
+      "hextechgunblade",
+      "bluebuff"
+     ],
+     [
+      "hextechgunblade",
+      "rabadonsdeathcap"
+     ],
+     [
+      "hextechgunblade",
+      "archangelsstaff"
+     ],
+     [
+      "voidstaff",
+      "guinsoosrageblade"
+     ],
+     [
+      "jeweledgauntlet",
+      "rabadonsdeathcap"
+     ],
+     [
+      "archangelsstaff",
+      "steadfastheart"
+     ],
+     [
+      "jeweledgauntlet",
+      "archangelsstaff"
+     ],
+     [
+      "adaptivehelm",
+      "strikersflail"
+     ],
+     [
+      "edgeofnight",
+      "titansresolve"
+     ],
+     [
+      "crownguard",
+      "rabadonsdeathcap"
+     ],
+     [
+      "steraksgage",
+      "quicksilver"
+     ],
+     [
+      "steraksgage",
+      "bloodthirster"
+     ],
+     [
+      "warmogsarmor",
+      "ionicspark"
+     ],
+     [
+      "bluebuff",
+      "krakensfury"
+     ],
+     [
+      "gargoylestoneplate",
+      "steadfastheart"
+     ],
+     [
+      "quicksilver",
+      "dragonsclaw"
+     ],
+     [
+      "evenshroud",
+      "steadfastheart"
+     ],
+     [
+      "warmogsarmor",
+      "nashorstooth"
+     ],
+     [
+      "edgeofnight",
+      "spiritvisage"
+     ],
+     [
+      "sunfirecape",
+      "gargoylestoneplate"
+     ],
+     [
+      "giantslayer",
+      "sunfirecape"
+     ],
+     [
+      "infinityedge",
+      "giantslayer"
+     ],
+     [
+      "steraksgage",
+      "spiritvisage"
+     ],
+     [
+      "steraksgage",
+      "dragonsclaw"
+     ],
+     [
+      "steraksgage",
+      "krakensfury"
+     ],
+     [
+      "evenshroud",
+      "crownguard"
+     ],
+     [
+      "evenshroud",
+      "spiritvisage"
+     ],
+     [
+      "evenshroud",
+      "ionicspark"
+     ],
+     [
+      "adaptivehelm",
+      "crownguard"
+     ],
+     [
+      "adaptivehelm",
+      "warmogsarmor"
+     ],
+     [
+      "adaptivehelm",
+      "jeweledgauntlet"
+     ],
+     [
+      "bramblevest",
+      "steadfastheart"
+     ],
+     [
+      "steraksgage",
+      "steadfastheart"
+     ],
+     [
+      "crownguard",
+      "edgeofnight"
+     ],
+     [
+      "ionicspark",
+      "deathblade"
+     ],
+     [
+      "krakensfury",
+      "titansresolve"
+     ],
+     [
+      "voidstaff",
+      "deathblade"
+     ],
+     [
+      "redbuff",
+      "spearofshojin"
+     ],
+     [
+      "infinityedge",
+      "jeweledgauntlet"
+     ],
+     [
+      "nashorstooth",
+      "strikersflail"
+     ],
+     [
+      "nashorstooth",
+      "sunfirecape"
+     ],
+     [
+      "protectorsvow",
+      "edgeofnight"
+     ],
+     [
+      "crownguard",
+      "gargoylestoneplate"
+     ],
+     [
+      "nashorstooth",
+      "bramblevest"
+     ]
+    ]
+   }
+  ],
+  "itemNames": {
+   "adaptivehelm": {
+    "zh": "适应性头盔",
+    "en": "Adaptive Helm"
+   },
+   "archangelsstaff": {
+    "zh": "大天使之杖",
+    "en": "Archangel's Staff"
+   },
+   "bloodthirster": {
+    "zh": "饮血剑",
+    "en": "Bloodthirster"
+   },
+   "bluebuff": {
+    "zh": "蓝霸符",
+    "en": "Blue Buff"
+   },
+   "bramblevest": {
+    "zh": "棘刺背心",
+    "en": "Bramble Vest"
+   },
+   "component_bfsword": {
+    "zh": "暴风大剑",
+    "en": "B.F. Sword"
+   },
+   "component_chainvest": {
+    "zh": "锁子甲",
+    "en": "Chain Vest"
+   },
+   "component_giantsbelt": {
+    "zh": "巨人腰带",
+    "en": "Giant's Belt"
+   },
+   "component_needlesslylargerod": {
+    "zh": "无用大棒",
+    "en": "Needlessly Large Rod"
+   },
+   "component_negatroncloak": {
+    "zh": "负极斗篷",
+    "en": "Negatron Cloak"
+   },
+   "component_recurvebow": {
+    "zh": "反曲之弓",
+    "en": "Recurve Bow"
+   },
+   "component_sparringgloves": {
+    "zh": "拳套",
+    "en": "Sparring Gloves"
+   },
+   "component_tearofthegoddess": {
+    "zh": "女神之泪",
+    "en": "Tear Of The Goddess"
+   },
+   "crownguard": {
+    "zh": "冕卫",
+    "en": "Crownguard"
+   },
+   "deathblade": {
+    "zh": "死亡之刃",
+    "en": "Deathblade"
+   },
+   "dragonsclaw": {
+    "zh": "巨龙之爪",
+    "en": "Dragon's Claw"
+   },
+   "edgeofnight": {
+    "zh": "夜之锋刃",
+    "en": "Edge of Night"
+   },
+   "evenshroud": {
+    "zh": "薄暮法袍",
+    "en": "Evenshroud"
+   },
+   "gargoylestoneplate": {
+    "zh": "石像鬼石板甲",
+    "en": "Gargoyle Stoneplate"
+   },
+   "giantslayer": {
+    "zh": "巨人杀手",
+    "en": "Giant Slayer"
+   },
+   "guinsoosrageblade": {
+    "zh": "鬼索的狂暴之刃",
+    "en": "Guinsoo's Rageblade"
+   },
+   "handofjustice": {
+    "zh": "正义之手",
+    "en": "Hand Of Justice"
+   },
+   "hextechgunblade": {
+    "zh": "海克斯科技枪刃",
+    "en": "Hextech Gunblade"
+   },
+   "infinityedge": {
+    "zh": "无尽之刃",
+    "en": "Infinity Edge"
+   },
+   "ionicspark": {
+    "zh": "离子火花",
+    "en": "Ionic Spark"
+   },
+   "jeweledgauntlet": {
+    "zh": "珠光护手",
+    "en": "Jeweled Gauntlet"
+   },
+   "krakensfury": {
+    "zh": "海妖之怒",
+    "en": "Kraken's Fury"
+   },
+   "lastwhisper": {
+    "zh": "最后的轻语",
+    "en": "Last Whisper"
+   },
+   "morellonomicon": {
+    "zh": "莫雷洛秘典",
+    "en": "Morellonomicon"
+   },
+   "nashorstooth": {
+    "zh": "纳什之牙",
+    "en": "Nashor's Tooth"
+   },
+   "protectorsvow": {
+    "zh": "圣盾使的誓约",
+    "en": "Protector's Vow"
+   },
+   "quicksilver": {
+    "zh": "水银",
+    "en": "Quicksilver"
+   },
+   "rabadonsdeathcap": {
+    "zh": "灭世者的死亡之帽",
+    "en": "Rabadon's Deathcap"
+   },
+   "redbuff": {
+    "zh": "红霸符",
+    "en": "Red Buff"
+   },
+   "spearofshojin": {
+    "zh": "朔极之矛",
+    "en": "Spear of Shojin"
+   },
+   "spiritvisage": {
+    "zh": "振奋盔甲",
+    "en": "Spirit Visage"
+   },
+   "steadfastheart": {
+    "zh": "坚定之心",
+    "en": "Steadfast Heart"
+   },
+   "steraksgage": {
+    "zh": "斯特拉克的挑战护手",
+    "en": "Sterak's Gage"
+   },
+   "strikersflail": {
+    "zh": "强袭者的链枷",
+    "en": "Striker's Flail"
+   },
+   "sunfirecape": {
+    "zh": "日炎斗篷",
+    "en": "Sunfire Cape"
+   },
+   "titansresolve": {
+    "zh": "泰坦的坚决",
+    "en": "Titan's Resolve"
+   },
+   "voidstaff": {
+    "zh": "虚空之杖",
+    "en": "Void Staff"
+   },
+   "warmogsarmor": {
+    "zh": "狂徒铠甲",
+    "en": "Warmogs Armor"
+   }
+  }
+ },
+ "reward_tables": [
+  {
+   "key": "prismaticTour",
+   "label": "棱彩羁绊任务",
+   "groups": [
+    {
+     "label": "心之钢棱彩巡演",
+     "columns": [
+      "概率",
+      "奖励"
+     ],
+     "rows": [
+      {
+       "cells": [
+        "100%",
+        "凯隐 瑟提 伊泽瑞尔 幸运装备宝箱 金币 心之钢棱彩任务"
+       ],
+       "rewards": [
+        "凯隐",
+        "瑟提",
+        "伊泽瑞尔",
+        "幸运装备宝箱",
+        "金币",
+        "心之钢棱彩任务"
+       ]
+      }
+     ]
+    },
+    {
+     "label": "心之钢棱彩巡演+",
+     "columns": [
+      "概率",
+      "奖励"
+     ],
+     "rows": [
+      {
+       "cells": [
+        "100%",
+        "伊泽瑞尔 瑟提 奎桑提 无用大棒 反曲之弓 锁子甲 金币 心之钢棱彩任务"
+       ],
+       "rewards": [
+        "伊泽瑞尔",
+        "瑟提",
+        "奎桑提",
+        "无用大棒",
+        "反曲之弓",
+        "锁子甲",
+        "金币",
+        "心之钢棱彩任务"
+       ]
+      }
+     ]
+    },
+    {
+     "label": "离子火花棱彩巡演",
+     "columns": [
+      "概率",
+      "奖励"
+     ],
+     "rows": [
+      {
+       "cells": [
+        "100%",
+        "芸阿娜 伊莉丝 安妮 幸运装备宝箱 金币 离子火花棱彩任务"
+       ],
+       "rewards": [
+        "芸阿娜",
+        "伊莉丝",
+        "安妮",
+        "幸运装备宝箱",
+        "金币",
+        "离子火花棱彩任务"
+       ]
+      }
+     ]
+    },
+    {
+     "label": "离子火花棱彩巡演+",
+     "columns": [
+      "概率",
+      "奖励"
+     ],
+     "rows": [
+      {
+       "cells": [
+        "100%",
+        "安妮 拉克丝 贝蕾亚 无用大棒 负极斗篷 金币 离子火花棱彩任务"
+       ],
+       "rewards": [
+        "安妮",
+        "拉克丝",
+        "贝蕾亚",
+        "无用大棒",
+        "负极斗篷",
+        "金币",
+        "离子火花棱彩任务"
+       ]
+      }
+     ]
+    },
+    {
+     "label": "K|DA棱彩巡演",
+     "columns": [
+      "概率",
+      "奖励"
+     ],
+     "rows": [
+      {
+       "cells": [
+        "100%",
+        "莉莉娅 妮蔻 古拉加斯 微型英雄复制器 次级英雄复制器 金币 K|DA棱彩任务"
+       ],
+       "rewards": [
+        "莉莉娅",
+        "妮蔻",
+        "古拉加斯",
+        "微型英雄复制器",
+        "次级英雄复制器",
+        "金币",
+        "K|DA棱彩任务"
+       ]
+      }
+     ]
+    },
+    {
+     "label": "K|DA棱彩巡演+",
+     "columns": [
+      "概率",
+      "奖励"
+     ],
+     "rows": [
+      {
+       "cells": [
+        "100%",
+        "莉莉娅 妮蔻 古拉加斯 K|DA棱彩任务"
+       ],
+       "rewards": [
+        "莉莉娅",
+        "妮蔻",
+        "古拉加斯",
+        "K|DA棱彩任务"
+       ]
+      }
+     ]
+    },
+    {
+     "label": "五杀乐队棱彩巡演",
+     "columns": [
+      "概率",
+      "奖励"
+     ],
+     "rows": [
+      {
+       "cells": [
+        "100%",
+        "金币 奥拉夫 纳尔 卡尔萨斯 幸运装备宝箱 五杀乐队棱彩任务"
+       ],
+       "rewards": [
+        "金币",
+        "奥拉夫",
+        "纳尔",
+        "卡尔萨斯",
+        "幸运装备宝箱",
+        "五杀乐队棱彩任务"
+       ]
+      }
+     ]
+    },
+    {
+     "label": "五杀乐队棱彩巡演+",
+     "columns": [
+      "概率",
+      "奖励"
+     ],
+     "rows": [
+      {
+       "cells": [
+        "100%",
+        "金币 奥拉夫 纳尔 佛耶戈 暴风大剑 锁子甲 五杀乐队棱彩任务"
+       ],
+       "rewards": [
+        "金币",
+        "奥拉夫",
+        "纳尔",
+        "佛耶戈",
+        "暴风大剑",
+        "锁子甲",
+        "五杀乐队棱彩任务"
+       ]
+      }
+     ]
+    },
+    {
+     "label": "真实伤害棱彩巡演",
+     "columns": [
+      "概率",
+      "奖励"
+     ],
+     "rows": [
+      {
+       "cells": [
+        "100%",
+        "凯南 奇亚娜 艾克 暴风大剑 锁子甲 拳套 金币 真实伤害棱彩任务"
+       ],
+       "rewards": [
+        "凯南",
+        "奇亚娜",
+        "艾克",
+        "暴风大剑",
+        "锁子甲",
+        "拳套",
+        "金币",
+        "真实伤害棱彩任务"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "magicThrow",
+   "label": "魔法投掷",
+   "groups": [
+    {
+     "rows": [
+      {
+       "rewards": [
+        "弈子们获得250生命值"
+       ],
+       "cells": [
+        "25%",
+        "4/5/6/7/8",
+        "弈子们获得250生命值"
+       ]
+      },
+      {
+       "rewards": [
+        "2星3费",
+        "2星2费",
+        "2星1费"
+       ],
+       "cells": [
+        "36%",
+        "9/10/11",
+        "2星3费 2星2费 2星1费"
+       ]
+      },
+      {
+       "rewards": [
+        "相同散件×4",
+        "装备重铸器"
+       ],
+       "cells": [
+        "32%",
+        "12/13/14/15",
+        "相同散件×4 装备重铸器"
+       ]
+      },
+      {
+       "rewards": [
+        "金锅锅",
+        "散件",
+        "散件"
+       ],
+       "cells": [
+        "4%",
+        "16/17",
+        "金锅锅 散件 散件"
+       ]
+      },
+      {
+       "rewards": [
+        "6金币",
+        "次级英雄复制器",
+        "次级英雄复制器",
+        "次级英雄复制器"
+       ],
+       "cells": [
+        "1.4%",
+        "111,222,333",
+        "6金币 次级英雄复制器 次级英雄复制器 次级英雄复制器"
+       ]
+      },
+      {
+       "rewards": [
+        "金锅铲冠冕"
+       ],
+       "cells": [
+        "1.4%",
+        "444,555,666",
+        "金锅铲冠冕"
+       ]
+      },
+      {
+       "rewards": [
+        "小金蛋"
+       ],
+       "cells": [
+        "0.5%",
+        "626",
+        "小金蛋"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "expectedUnexpected",
+   "label": "意料之中的意外",
+   "groups": [
+    {
+     "label": "阶段 2",
+     "columns": [
+      "概率",
+      "奖励"
+     ],
+     "rows": [
+      {
+       "rewards": [
+        "4费卡",
+        "4费卡"
+       ],
+       "cells": [
+        "36.1%",
+        "4费卡 4费卡"
+       ]
+      },
+      {
+       "rewards": [
+        "基础装备锻造器",
+        "基础装备锻造器",
+        "装备重铸器×3"
+       ],
+       "cells": [
+        "31.9%",
+        "基础装备锻造器 基础装备锻造器 装备重铸器×3"
+       ]
+      },
+      {
+       "rewards": [
+        "9金币"
+       ],
+       "cells": [
+        "25%",
+        "9金币"
+       ]
+      },
+      {
+       "rewards": [
+        "神器锻造器"
+       ],
+       "cells": [
+        "4.2%",
+        "神器锻造器"
+       ]
+      },
+      {
+       "rewards": [
+        "金铲铲冠冕"
+       ],
+       "cells": [
+        "2.8%",
+        "金铲铲冠冕"
+       ]
+      }
+     ]
+    },
+    {
+     "label": "阶段 3",
+     "columns": [
+      "概率",
+      "奖励"
+     ],
+     "rows": [
+      {
+       "rewards": [
+        "5金币",
+        "次级英雄复制器",
+        "次级英雄复制器"
+       ],
+       "cells": [
+        "36.1%",
+        "5金币 次级英雄复制器 次级英雄复制器"
+       ]
+      },
+      {
+       "rewards": [
+        "3金币",
+        "成装锻造器"
+       ],
+       "cells": [
+        "31.9%",
+        "3金币 成装锻造器"
+       ]
+      },
+      {
+       "rewards": [
+        "15金币"
+       ],
+       "cells": [
+        "25%",
+        "15金币"
+       ]
+      },
+      {
+       "rewards": [
+        "散件",
+        "散件",
+        "散件"
+       ],
+       "cells": [
+        "4.2%",
+        "散件 散件 散件"
+       ]
+      },
+      {
+       "rewards": [
+        "随机纹章",
+        "随机纹章"
+       ],
+       "cells": [
+        "2.8%",
+        "随机纹章 随机纹章"
+       ]
+      }
+     ]
+    },
+    {
+     "label": "阶段 4",
+     "columns": [
+      "概率",
+      "奖励"
+     ],
+     "rows": [
+      {
+       "rewards": [
+        "5费卡",
+        "5费卡",
+        "3金币"
+       ],
+       "cells": [
+        "36.1%",
+        "5费卡 5费卡 3金币"
+       ]
+      },
+      {
+       "rewards": [
+        "5金币",
+        "幸运装备宝箱"
+       ],
+       "cells": [
+        "31.9%",
+        "5金币 幸运装备宝箱"
+       ]
+      },
+      {
+       "rewards": [
+        "18金币"
+       ],
+       "cells": [
+        "25%",
+        "18金币"
+       ]
+      },
+      {
+       "rewards": [
+        "成装",
+        "散件",
+        "散件"
+       ],
+       "cells": [
+        "4.2%",
+        "成装 散件 散件"
+       ]
+      },
+      {
+       "rewards": [
+        "5费卡",
+        "5费卡",
+        "5费卡",
+        "英雄复制器"
+       ],
+       "cells": [
+        "2.8%",
+        "5费卡 5费卡 5费卡 英雄复制器"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "expansionPack",
+   "label": "扩展包",
+   "groups": [
+    {
+     "label": "-",
+     "columns": [
+      "概率",
+      "奖励"
+     ],
+     "rows": [
+      {
+       "rewards": [
+        "1费卡",
+        "2费卡",
+        "3费卡"
+       ],
+       "cells": [
+        "13.5%",
+        "1费卡 2费卡 3费卡"
+       ]
+      },
+      {
+       "rewards": [
+        "1费卡",
+        "2费卡",
+        "3费卡",
+        "2星1费"
+       ],
+       "cells": [
+        "13.5%",
+        "1费卡 2费卡 3费卡 2星1费"
+       ]
+      },
+      {
+       "rewards": [
+        "1费卡",
+        "2费卡",
+        "3费卡",
+        "3费卡"
+       ],
+       "cells": [
+        "13.5%",
+        "1费卡 2费卡 3费卡 3费卡"
+       ]
+      },
+      {
+       "rewards": [
+        "1费卡",
+        "3费卡",
+        "2星1费"
+       ],
+       "cells": [
+        "13.5%",
+        "1费卡 3费卡 2星1费"
+       ]
+      },
+      {
+       "rewards": [
+        "1费卡",
+        "2费卡",
+        "3费卡"
+       ],
+       "cells": [
+        "13.5%",
+        "1费卡 2费卡 3费卡"
+       ]
+      },
+      {
+       "rewards": [
+        "1费卡",
+        "2费卡",
+        "3费卡",
+        "2星1费"
+       ],
+       "cells": [
+        "13.5%",
+        "1费卡 2费卡 3费卡 2星1费"
+       ]
+      },
+      {
+       "rewards": [
+        "1费卡",
+        "2费卡",
+        "3费卡",
+        "2星2费"
+       ],
+       "cells": [
+        "8%",
+        "1费卡 2费卡 3费卡 2星2费"
+       ]
+      },
+      {
+       "rewards": [
+        "1费卡",
+        "2费卡",
+        "3费卡",
+        "2星2费"
+       ],
+       "cells": [
+        "8%",
+        "1费卡 2费卡 3费卡 2星2费"
+       ]
+      },
+      {
+       "rewards": [
+        "1费卡",
+        "2费卡",
+        "2星3费"
+       ],
+       "cells": [
+        "1.5%",
+        "1费卡 2费卡 2星3费"
+       ]
+      },
+      {
+       "rewards": [
+        "1费卡",
+        "2费卡",
+        "3费卡",
+        "4费卡"
+       ],
+       "cells": [
+        "1.5%",
+        "1费卡 2费卡 3费卡 4费卡"
+       ]
+      }
+     ]
+    },
+    {
+     "label": "+",
+     "columns": [
+      "概率",
+      "奖励"
+     ],
+     "rows": [
+      {
+       "rewards": [
+        "2费卡",
+        "4费卡",
+        "2星2费"
+       ],
+       "cells": [
+        "11%",
+        "2费卡 4费卡 2星2费"
+       ]
+      },
+      {
+       "rewards": [
+        "2费卡",
+        "3费卡",
+        "4费卡",
+        "2星2费"
+       ],
+       "cells": [
+        "11%",
+        "2费卡 3费卡 4费卡 2星2费"
+       ]
+      },
+      {
+       "rewards": [
+        "2费卡",
+        "4费卡",
+        "2星1费"
+       ],
+       "cells": [
+        "11%",
+        "2费卡 4费卡 2星1费"
+       ]
+      },
+      {
+       "rewards": [
+        "1费卡",
+        "3费卡",
+        "4费卡"
+       ],
+       "cells": [
+        "11%",
+        "1费卡 3费卡 4费卡"
+       ]
+      },
+      {
+       "rewards": [
+        "2费卡",
+        "4费卡",
+        "2星1费"
+       ],
+       "cells": [
+        "11%",
+        "2费卡 4费卡 2星1费"
+       ]
+      },
+      {
+       "rewards": [
+        "2费卡",
+        "3费卡",
+        "4费卡",
+        "2星2费"
+       ],
+       "cells": [
+        "11%",
+        "2费卡 3费卡 4费卡 2星2费"
+       ]
+      },
+      {
+       "rewards": [
+        "2费卡",
+        "3费卡",
+        "4费卡",
+        "3星1费"
+       ],
+       "cells": [
+        "10%",
+        "2费卡 3费卡 4费卡 3星1费"
+       ]
+      },
+      {
+       "rewards": [
+        "2费卡",
+        "3费卡",
+        "4费卡",
+        "2星3费"
+       ],
+       "cells": [
+        "8%",
+        "2费卡 3费卡 4费卡 2星3费"
+       ]
+      },
+      {
+       "rewards": [
+        "1费卡",
+        "2费卡",
+        "4费卡",
+        "2星3费"
+       ],
+       "cells": [
+        "8%",
+        "1费卡 2费卡 4费卡 2星3费"
+       ]
+      },
+      {
+       "rewards": [
+        "2费卡",
+        "4费卡"
+       ],
+       "cells": [
+        "5%",
+        "2费卡 4费卡"
+       ]
+      },
+      {
+       "rewards": [
+        "3费卡",
+        "4费卡",
+        "5费卡"
+       ],
+       "cells": [
+        "3%",
+        "3费卡 4费卡 5费卡"
+       ]
+      }
+     ]
+    },
+    {
+     "label": "++",
+     "columns": [
+      "概率",
+      "奖励"
+     ],
+     "rows": [
+      {
+       "rewards": [
+        "3费卡",
+        "5费卡",
+        "3星2费"
+       ],
+       "cells": [
+        "12%",
+        "3费卡 5费卡 3星2费"
+       ]
+      },
+      {
+       "rewards": [
+        "1费卡",
+        "2费卡",
+        "5费卡",
+        "2星3费"
+       ],
+       "cells": [
+        "12%",
+        "1费卡 2费卡 5费卡 2星3费"
+       ]
+      },
+      {
+       "rewards": [
+        "5费卡",
+        "2星1费",
+        "2星2费",
+        "2星3费"
+       ],
+       "cells": [
+        "12%",
+        "5费卡 2星1费 2星2费 2星3费"
+       ]
+      },
+      {
+       "rewards": [
+        "4费卡",
+        "5费卡",
+        "2星2费"
+       ],
+       "cells": [
+        "12%",
+        "4费卡 5费卡 2星2费"
+       ]
+      },
+      {
+       "rewards": [
+        "4费卡",
+        "5费卡"
+       ],
+       "cells": [
+        "12%",
+        "4费卡 5费卡"
+       ]
+      },
+      {
+       "rewards": [
+        "4费卡",
+        "5费卡",
+        "2星1费",
+        "2星2费"
+       ],
+       "cells": [
+        "12%",
+        "4费卡 5费卡 2星1费 2星2费"
+       ]
+      },
+      {
+       "rewards": [
+        "1费卡",
+        "3费卡",
+        "5费卡",
+        "3星1费"
+       ],
+       "cells": [
+        "12%",
+        "1费卡 3费卡 5费卡 3星1费"
+       ]
+      },
+      {
+       "rewards": [
+        "3费卡",
+        "5费卡"
+       ],
+       "cells": [
+        "4%",
+        "3费卡 5费卡"
+       ]
+      },
+      {
+       "rewards": [
+        "3费卡",
+        "5费卡",
+        "3星1费",
+        "2费卡"
+       ],
+       "cells": [
+        "4%",
+        "3费卡 5费卡 3星1费 2费卡"
+       ]
+      },
+      {
+       "rewards": [
+        "5费卡",
+        "2星3费",
+        "2星4费"
+       ],
+       "cells": [
+        "4%",
+        "5费卡 2星3费 2星4费"
+       ]
+      },
+      {
+       "rewards": [
+        "3费卡",
+        "5费卡",
+        "2星2费",
+        "2星4费"
+       ],
+       "cells": [
+        "3%",
+        "3费卡 5费卡 2星2费 2星4费"
+       ]
+      },
+      {
+       "rewards": [
+        "1费卡",
+        "3费卡",
+        "4费卡",
+        "2星5费"
+       ],
+       "cells": [
+        "1%",
+        "1费卡 3费卡 4费卡 2星5费"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "trueDamage",
+   "label": "真实伤害",
+   "intro": "闪耀值积累：A面 赢下玩家对战 10/18/20、敌方弈子阵亡 2/4/10；B面 输掉玩家对战 20/26/32…(每败+6)、赢下则失去50%且连败清零。每4回合可兑换当前档位奖励或继续打榜。",
+   "groups": [
+    {
+     "label": "闪耀值0–29 · 预计价值1金币",
+     "columns": [
+      "概率",
+      "奖励"
+     ],
+     "rows": [
+      {
+       "cells": [
+        "50%",
+        "装备拆卸器"
+       ],
+       "rewards": [
+        "装备拆卸器"
+       ]
+      },
+      {
+       "cells": [
+        "50%",
+        "装备重铸器"
+       ],
+       "rewards": [
+        "装备重铸器"
+       ]
+      }
+     ]
+    },
+    {
+     "label": "闪耀值30–59 · 预计价值2金币",
+     "columns": [
+      "概率",
+      "奖励"
+     ],
+     "rows": [
+      {
+       "cells": [
+        "33%",
+        "2金币"
+       ],
+       "rewards": [
+        "2金币"
+       ]
+      },
+      {
+       "cells": [
+        "33%",
+        "2费"
+       ],
+       "rewards": [
+        "2费"
+       ]
+      },
+      {
+       "cells": [
+        "33%",
+        "奇亚娜"
+       ],
+       "rewards": [
+        "奇亚娜"
+       ]
+      }
+     ]
+    },
+    {
+     "label": "闪耀值60–99 · 预计价值5金币",
+     "columns": [
+      "概率",
+      "奖励"
+     ],
+     "rows": [
+      {
+       "cells": [
+        "33%",
+        "2费 3费"
+       ],
+       "rewards": [
+        "2费",
+        "3费"
+       ]
+      },
+      {
+       "cells": [
+        "33%",
+        "5金币"
+       ],
+       "rewards": [
+        "5金币"
+       ]
+      },
+      {
+       "cells": [
+        "33%",
+        "次级英雄复制器"
+       ],
+       "rewards": [
+        "次级英雄复制器"
+       ]
+      }
+     ]
+    },
+    {
+     "label": "闪耀值100–149 · 预计价值8金币",
+     "columns": [
+      "概率",
+      "奖励"
+     ],
+     "rows": [
+      {
+       "cells": [
+        "25%",
+        "随机装备素材"
+       ],
+       "rewards": [
+        "随机装备素材"
+       ]
+      },
+      {
+       "cells": [
+        "25%",
+        "9金币"
+       ],
+       "rewards": [
+        "9金币"
+       ]
+      },
+      {
+       "cells": [
+        "25%",
+        "3费×3 × 3"
+       ],
+       "rewards": [
+        "3费×9"
+       ]
+      },
+      {
+       "cells": [
+        "25%",
+        "3金币 3费×2 (真实伤害)×2"
+       ],
+       "rewards": [
+        "3金币",
+        "3费（真实伤害）×2"
+       ]
+      }
+     ]
+    },
+    {
+     "label": "闪耀值150–224 · 预计价值12金币",
+     "columns": [
+      "概率",
+      "奖励"
+     ],
+     "rows": [
+      {
+       "cells": [
+        "25%",
+        "6金币 3费×2 × 2"
+       ],
+       "rewards": [
+        "6金币",
+        "3费×4"
+       ]
+      },
+      {
+       "cells": [
+        "25%",
+        "6金币"
+       ],
+       "rewards": [
+        "6金币"
+       ]
+      },
+      {
+       "cells": [
+        "25%",
+        "随机装备素材 4金币"
+       ],
+       "rewards": [
+        "随机装备素材",
+        "4金币"
+       ]
+      },
+      {
+       "cells": [
+        "25%",
+        "奇亚娜 艾克 随机装备素材"
+       ],
+       "rewards": [
+        "奇亚娜",
+        "艾克",
+        "随机装备素材"
+       ]
+      }
+     ]
+    },
+    {
+     "label": "闪耀值225–299 · 预计价值18金币",
+     "columns": [
+      "概率",
+      "奖励"
+     ],
+     "rows": [
+      {
+       "cells": [
+        "25%",
+        "2金币 随机纹章"
+       ],
+       "rewards": [
+        "纹章",
+        "2金币",
+        "随机纹章"
+       ]
+      },
+      {
+       "cells": [
+        "25%",
+        "随机装备素材 4费 4金币"
+       ],
+       "rewards": [
+        "随机装备素材",
+        "4费",
+        "4金币"
+       ]
+      },
+      {
+       "cells": [
+        "25%",
+        "随机装备素材×2"
+       ],
+       "rewards": [
+        "随机装备素材×2"
+       ]
+      },
+      {
+       "cells": [
+        "25%",
+        "随机装备素材 12金币"
+       ],
+       "rewards": [
+        "随机装备素材",
+        "12金币"
+       ]
+      }
+     ]
+    },
+    {
+     "label": "闪耀值300–399 · 预计价值26金币",
+     "columns": [
+      "概率",
+      "奖励"
+     ],
+     "rows": [
+      {
+       "cells": [
+        "25%",
+        "随机装备素材×2 10金币"
+       ],
+       "rewards": [
+        "随机装备素材×2",
+        "10金币"
+       ]
+      },
+      {
+       "cells": [
+        "25%",
+        "4费×2 1金币×2 随机装备素材"
+       ],
+       "rewards": [
+        "4费×2",
+        "1金币×2",
+        "随机装备素材"
+       ]
+      },
+      {
+       "cells": [
+        "25%",
+        "随机成品装备 10金币 装备重铸器"
+       ],
+       "rewards": [
+        "随机成品装备",
+        "10金币",
+        "装备重铸器"
+       ]
+      },
+      {
+       "cells": [
+        "25%",
+        "真实伤害纹章 2金币 随机装备素材"
+       ],
+       "rewards": [
+        "纹章",
+        "真实伤害纹章",
+        "2金币",
+        "随机装备素材"
+       ]
+      }
+     ]
+    },
+    {
+     "label": "闪耀值400–499 · 预计价值40金币",
+     "columns": [
+      "概率",
+      "奖励"
+     ],
+     "rows": [
+      {
+       "cells": [
+        "20%",
+        "随机装备素材×4 8金币"
+       ],
+       "rewards": [
+        "随机装备素材×4",
+        "8金币"
+       ]
+      },
+      {
+       "cells": [
+        "20%",
+        "4费×2 幸运装备宝箱×2 随机成品装备(含纹章)"
+       ],
+       "rewards": [
+        "4费×2",
+        "幸运装备宝箱×2",
+        "随机成品装备(含纹章)"
+       ]
+      },
+      {
+       "cells": [
+        "20%",
+        "金铲铲 金锅锅 15金币"
+       ],
+       "rewards": [
+        "金铲铲",
+        "金锅锅",
+        "15金币"
+       ]
+      },
+      {
+       "cells": [
+        "20%",
+        "真实伤害纹章 随机装备素材×2 5费×2 × 2"
+       ],
+       "rewards": [
+        "纹章",
+        "真实伤害纹章",
+        "随机装备素材×2",
+        "5费×4"
+       ]
+      },
+      {
+       "cells": [
+        "20%",
+        "神器装备锻造器 随机成品装备(含纹章) 4金币"
+       ],
+       "rewards": [
+        "神器装备锻造器",
+        "随机成品装备(含纹章)",
+        "4金币"
+       ]
+      }
+     ]
+    },
+    {
+     "label": "闪耀值500–599 · 预计价值65金币",
+     "columns": [
+      "概率",
+      "奖励"
+     ],
+     "rows": [
+      {
+       "cells": [
+        "25%",
+        "45金币 光明版幸运装备宝箱"
+       ],
+       "rewards": [
+        "45金币",
+        "光明版幸运装备宝箱"
+       ]
+      },
+      {
+       "cells": [
+        "25%",
+        "金铲铲冠冕 10金币 光明版幸运装备宝箱"
+       ],
+       "rewards": [
+        "金铲铲冠冕",
+        "10金币",
+        "光明版幸运装备宝箱"
+       ]
+      },
+      {
+       "cells": [
+        "25%",
+        "5费×2 光明版幸运装备宝箱×2 随机光辉装备 装备重铸器"
+       ],
+       "rewards": [
+        "5费×2",
+        "光明版幸运装备宝箱×2",
+        "随机光辉装备",
+        "装备重铸器"
+       ]
+      },
+      {
+       "cells": [
+        "25%",
+        "8金币 光明版幸运装备宝箱"
+       ],
+       "rewards": [
+        "8金币",
+        "光明版幸运装备宝箱"
+       ]
+      }
+     ]
+    },
+    {
+     "label": "闪耀值600–799 · 预计价值100金币",
+     "columns": [
+      "概率",
+      "奖励"
+     ],
+     "rows": [
+      {
+       "cells": [
+        "25%",
+        "金铲铲冠冕 25金币 幸运装备宝箱 光明版幸运装备宝箱 装备拆卸器"
+       ],
+       "rewards": [
+        "金铲铲冠冕",
+        "25金币",
+        "幸运装备宝箱",
+        "光明版幸运装备宝箱",
+        "装备拆卸器"
+       ]
+      },
+      {
+       "cells": [
+        "25%",
+        "2星5费 10金币 光明版幸运装备宝箱 随机成品装备×3装备拆卸器×3"
+       ],
+       "rewards": [
+        "2星5费",
+        "10金币",
+        "光明版幸运装备宝箱",
+        "随机成品装备×3",
+        "装备拆卸器×3"
+       ]
+      },
+      {
+       "cells": [
+        "25%",
+        "正义之手 光明版斯特拉克的挑战护手 20金币 亚索 永恩 水银 装备拆卸器×2"
+       ],
+       "rewards": [
+        "正义之手",
+        "光明版斯特拉克的挑战护手",
+        "20金币",
+        "亚索",
+        "永恩",
+        "水银",
+        "装备拆卸器×2"
+       ]
+      },
+      {
+       "cells": [
+        "25%",
+        "30金币 成装锻造器×2 阿卡丽（真实伤害） 光明版无尽之刃 装备拆卸器"
+       ],
+       "rewards": [
+        "30金币",
+        "成装锻造器×2",
+        "阿卡丽（真实伤害）",
+        "光明版无尽之刃",
+        "装备拆卸器"
+       ]
+      }
+     ]
+    },
+    {
+     "label": "闪耀值800–999 · 预计价值200金币",
+     "columns": [
+      "概率",
+      "奖励"
+     ],
+     "rows": [
+      {
+       "cells": [
+        "33%",
+        "努努和威朗普 连指手套 视界专注 金铲铲冠冕×2 光明版幸运装备宝箱×2 50金币"
+       ],
+       "rewards": [
+        "努努和威朗普",
+        "努努和威朗普",
+        "连指手套",
+        "视界专注",
+        "金铲铲冠冕×2",
+        "光明版幸运装备宝箱×2",
+        "50金币"
+       ]
+      },
+      {
+       "cells": [
+        "33%",
+        "随机光辉装备×5 金制装备拆卸器 装备拆卸器×5 30金币 2星5费"
+       ],
+       "rewards": [
+        "随机光辉装备×5",
+        "金制装备拆卸器",
+        "装备拆卸器×5",
+        "30金币",
+        "2星5费"
+       ]
+      },
+      {
+       "cells": [
+        "33%",
+        "蔚 光明版无尽之刃 光明版正义之手 光明版夜之锋刃 阿卡丽（真实伤害） 45金币 金铲铲冠冕"
+       ],
+       "rewards": [
+        "蔚",
+        "光明版无尽之刃",
+        "光明版正义之手",
+        "光明版夜之锋刃",
+        "阿卡丽（真实伤害）",
+        "45金币",
+        "金铲铲冠冕"
+       ]
+      }
+     ]
+    },
+    {
+     "label": "闪耀值1000以上 · 预计价值500金币",
+     "columns": [
+      "概率",
+      "奖励"
+     ],
+     "rows": [
+      {
+       "cells": [
+        "50%",
+        "100金币 英雄复制器×8 随机光辉装备×3 随机弈子大师装备"
+       ],
+       "rewards": [
+        "100金币",
+        "英雄复制器×8",
+        "随机光辉装备×3",
+        "随机弈子大师装备"
+       ]
+      },
+      {
+       "cells": [
+        "50%",
+        "3星5费 随机弈子大师装备 光明版蓝霸符"
+       ],
+       "rewards": [
+        "3星5费",
+        "随机弈子大师装备",
+        "光明版蓝霸符"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "twistedFate",
+   "label": "卡牌大师牌型",
+   "groups": [
+    {
+     "label": "各等级的牌型概率 · 商店5个格子的费用各自按等级的商店概率决定，因此牌型概率只取决于商店概率。特殊牌型均低于0.01%，未计入。",
+     "columns": [
+      "等级",
+      "五条！",
+      "四条！",
+      "三条！",
+      "2个以下"
+     ],
+     "rows": [
+      {
+       "cells": [
+        "3",
+        "23.8%",
+        "41.0%",
+        "35.2%",
+        "0%"
+       ]
+      },
+      {
+       "cells": [
+        "4",
+        "5.3%",
+        "23.6%",
+        "49.4%",
+        "21.7%"
+       ]
+      },
+      {
+       "cells": [
+        "5",
+        "2.3%",
+        "15.9%",
+        "48.8%",
+        "33.0%"
+       ]
+      },
+      {
+       "cells": [
+        "6",
+        "1.4%",
+        "12.0%",
+        "45.2%",
+        "41.5%"
+       ]
+      },
+      {
+       "cells": [
+        "7",
+        "1.7%",
+        "12.9%",
+        "42.8%",
+        "42.6%"
+       ]
+      },
+      {
+       "cells": [
+        "8",
+        "0.6%",
+        "7.3%",
+        "36.0%",
+        "56.2%"
+       ]
+      },
+      {
+       "cells": [
+        "9",
+        "0.5%",
+        "6.0%",
+        "31.6%",
+        "61.9%"
+       ]
+      },
+      {
+       "cells": [
+        "10",
+        "1.2%",
+        "9.8%",
+        "37.9%",
+        "51.1%"
+       ]
+      },
+      {
+       "cells": [
+        "11",
+        "3.7%",
+        "20.6%",
+        "50.7%",
+        "25.0%"
+       ]
+      }
+     ]
+    },
+    {
+     "label": "五条！ · 同费弈子5个",
+     "columns": [
+      "概率",
+      "奖励"
+     ],
+     "rows": [
+      {
+       "cells": [
+        "33%",
+        "成装锻造器 12金币"
+       ],
+       "rewards": [
+        "成装锻造器",
+        "12金币"
+       ]
+      },
+      {
+       "cells": [
+        "33%",
+        "基础装备锻造器 崔斯特×2 5金币"
+       ],
+       "rewards": [
+        "基础装备锻造器",
+        "崔斯特×2",
+        "5金币"
+       ]
+      },
+      {
+       "cells": [
+        "33%",
+        "幸运装备宝箱 10金币"
+       ],
+       "rewards": [
+        "幸运装备宝箱",
+        "10金币"
+       ]
+      }
+     ]
+    },
+    {
+     "label": "四条！ · 同费弈子4个",
+     "columns": [
+      "概率",
+      "奖励"
+     ],
+     "rows": [
+      {
+       "cells": [
+        "100%",
+        "随机装备素材"
+       ],
+       "rewards": [
+        "随机装备素材"
+       ]
+      }
+     ]
+    },
+    {
+     "label": "三条！ · 同费弈子3个",
+     "columns": [
+      "概率",
+      "奖励"
+     ],
+     "rows": [
+      {
+       "cells": [
+        "75%",
+        "3费"
+       ],
+       "rewards": [
+        "3费"
+       ]
+      },
+      {
+       "cells": [
+        "20%",
+        "4费"
+       ],
+       "rewards": [
+        "4费"
+       ]
+      },
+      {
+       "cells": [
+        "5%",
+        "5费"
+       ],
+       "rewards": [
+        "5费"
+       ]
+      }
+     ]
+    },
+    {
+     "label": "全员鬼牌 · 5个崔斯特。",
+     "columns": [
+      "奖励"
+     ],
+     "rows": [
+      {
+       "cells": [
+        "崔斯特×3"
+       ],
+       "rewards": [
+        "崔斯特×3"
+       ]
+      }
+     ]
+    },
+    {
+     "label": "完美五同 · 同费弈子5个。 · 凑齐的弈子9个",
+     "columns": [
+      "奖励"
+     ],
+     "rows": [
+      {
+       "cells": [
+        "随机成品装备"
+       ],
+       "rewards": [
+        "随机成品装备"
+       ]
+      }
+     ]
+    },
+    {
+     "label": "犯罪搭档 · 4个及以上格雷福斯。",
+     "columns": [
+      "奖励"
+     ],
+     "rows": [
+      {
+       "cells": [
+        "格雷福斯 海洋之歌纹章 装备重铸器 永恒契约"
+       ],
+       "rewards": [
+        "纹章",
+        "格雷福斯",
+        "海洋之歌纹章",
+        "装备重铸器",
+        "永恒契约"
+       ]
+      }
+     ]
+    },
+    {
+     "label": "四连！ · 正好4个烬。",
+     "columns": [
+      "奖励"
+     ],
+     "rows": [
+      {
+       "cells": [
+        "暴风大剑×4 4次商店刷新×4 4金币"
+       ],
+       "rewards": [
+        "暴风大剑×4",
+        "4次商店刷新×4",
+        "4金币"
+       ]
+      }
+     ]
+    },
+    {
+     "label": "幸运7费 · 连出3个7费弈子（纳什男爵/娑娜/史密奇/洛），重复计入。",
+     "columns": [
+      "奖励"
+     ],
+     "rows": [
+      {
+       "cells": [
+        "40金币"
+       ],
+       "rewards": [
+        "40金币"
+       ]
+      }
+     ]
+    },
+    {
+     "label": "皇家同花顺 · 5个不同皇族弈子：艾希/佛耶戈/奇亚娜/悟空/伊莉丝/纳什男爵/斯维因/梅尔。",
+     "columns": [
+      "奖励"
+     ],
+     "rows": [
+      {
+       "cells": [
+        "金铲铲冠冕"
+       ],
+       "rewards": [
+        "金铲铲冠冕"
+       ]
+      }
+     ]
+    },
+    {
+     "label": "烈焰开场 · K/DA全员：伊芙琳/阿狸/KDA阿卡丽/卡莎。",
+     "columns": [
+      "奖励"
+     ],
+     "rows": [
+      {
+       "cells": [
+        "恶火小斧 装备重铸器"
+       ],
+       "rewards": [
+        "恶火小斧",
+        "装备重铸器"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "expedition",
+   "label": "远征",
+   "groups": [
+    {
+     "rows": [
+      {
+       "rewards": [
+        "15金币",
+        "5费卡",
+        "5费卡",
+        "基础装备锻造器",
+        "杰作升级"
+       ],
+       "cells": [
+        "100%",
+        "15金币 5费卡 5费卡 基础装备锻造器 杰作升级"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "roadToWar",
+   "label": "征战之路",
+   "groups": [
+    {
+     "rows": [
+      {
+       "rewards": [
+        "5费卡",
+        "5费卡",
+        "5费卡",
+        "2星4费",
+        "成装锻造器",
+        "成装锻造器"
+       ],
+       "cells": [
+        "100%",
+        "5费卡 5费卡 5费卡 2星4费 成装锻造器 成装锻造器"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "lightMagicThrow",
+   "label": "轻量魔法投掷",
+   "groups": [
+    {
+     "rows": [
+      {
+       "rewards": [
+        "6次商店刷新"
+       ],
+       "cells": [
+        "1",
+        "6次商店刷新"
+       ]
+      },
+      {
+       "rewards": [
+        "10金币"
+       ],
+       "cells": [
+        "2",
+        "10金币"
+       ]
+      },
+      {
+       "rewards": [
+        "3金币",
+        "2星2费"
+       ],
+       "cells": [
+        "3",
+        "3金币 2星2费"
+       ]
+      },
+      {
+       "rewards": [
+        "成装",
+        "装备重铸器"
+       ],
+       "cells": [
+        "4",
+        "成装 装备重铸器"
+       ]
+      },
+      {
+       "rewards": [
+        "+160"
+       ],
+       "cells": [
+        "5",
+        "+160"
+       ]
+      },
+      {
+       "rewards": [
+        "随机纹章"
+       ],
+       "cells": [
+        "6",
+        "随机纹章"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "goldenEgg",
+   "label": "金蛋",
+   "groups": [
+    {
+     "rows": [
+      {
+       "rewards": [
+        "金铲铲冠冕",
+        "88金币"
+       ],
+       "cells": [
+        "15%",
+        "金铲铲冠冕 88金币"
+       ]
+      },
+      {
+       "rewards": [
+        "金铲铲冠冕",
+        "金铲铲冠冕",
+        "窃贼手套",
+        "30金币"
+       ],
+       "cells": [
+        "15%",
+        "金铲铲冠冕 金铲铲冠冕 窃贼手套 30金币"
+       ]
+      },
+      {
+       "rewards": [
+        "金铲铲冠冕",
+        "光明版窃贼手套",
+        "窃贼手套",
+        "25金币"
+       ],
+       "cells": [
+        "15%",
+        "金铲铲冠冕 光明版窃贼手套 窃贼手套 25金币"
+       ]
+      },
+      {
+       "rewards": [
+        "金铲铲冠冕",
+        "光明武器",
+        "光明武器",
+        "10金币"
+       ],
+       "cells": [
+        "15%",
+        "金铲铲冠冕 光明武器 光明武器 10金币"
+       ]
+      },
+      {
+       "rewards": [
+        "金铲铲冠冕",
+        "英雄复制器×2",
+        "5费卡",
+        "30金币"
+       ],
+       "cells": [
+        "10%",
+        "金铲铲冠冕 英雄复制器×2 5费卡 30金币"
+       ]
+      },
+      {
+       "rewards": [
+        "英雄复制器",
+        "三相之力",
+        "中娅悖论",
+        "顽强不屈",
+        "25金币",
+        "装备拆卸器×2"
+       ],
+       "cells": [
+        "10%",
+        "英雄复制器 三相之力 中娅悖论 顽强不屈 25金币 装备拆卸器×2"
+       ]
+      },
+      {
+       "rewards": [
+        "金铲铲冠冕",
+        "神器",
+        "成装",
+        "10金币",
+        "装备拆卸器"
+       ],
+       "cells": [
+        "10%",
+        "金铲铲冠冕 神器 成装 10金币 装备拆卸器"
+       ]
+      },
+      {
+       "rewards": [
+        "金铲铲冠冕",
+        "无尽之刃",
+        "珠光护手",
+        "强袭者的链枷",
+        "正义之手",
+        "水银",
+        "10金币",
+        "装备拆卸器"
+       ],
+       "cells": [
+        "10%",
+        "金铲铲冠冕 无尽之刃 珠光护手 强袭者的链枷 正义之手 水银 10金币 装备拆卸器"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "chaosSummon",
+   "label": "混沌召唤",
+   "groups": [
+    {
+     "rows": [
+      {
+       "rewards": [
+        "58金币"
+       ],
+       "cells": [
+        "11.1%",
+        "58金币"
+       ]
+      },
+      {
+       "rewards": [
+        "64经验值"
+       ],
+       "cells": [
+        "11.1%",
+        "64经验值"
+       ]
+      },
+      {
+       "rewards": [
+        "40次商店刷新"
+       ],
+       "cells": [
+        "11.1%",
+        "40次商店刷新"
+       ]
+      },
+      {
+       "rewards": [
+        "窃贼手套",
+        "窃贼手套",
+        "窃贼手套",
+        "装备拆卸器"
+       ],
+       "cells": [
+        "11.1%",
+        "窃贼手套 窃贼手套 窃贼手套 装备拆卸器"
+       ]
+      },
+      {
+       "rewards": [
+        "光明版幸运装备宝箱",
+        "8金币",
+        "装备拆卸器"
+       ],
+       "cells": [
+        "11.1%",
+        "光明版幸运装备宝箱 8金币 装备拆卸器"
+       ]
+      },
+      {
+       "rewards": [
+        "幸运装备宝箱",
+        "幸运装备宝箱",
+        "幸运装备宝箱",
+        "装备拆卸器"
+       ],
+       "cells": [
+        "11.1%",
+        "幸运装备宝箱 幸运装备宝箱 幸运装备宝箱 装备拆卸器"
+       ]
+      },
+      {
+       "rewards": [
+        "散件×6"
+       ],
+       "cells": [
+        "11.1%",
+        "散件×6"
+       ]
+      },
+      {
+       "rewards": [
+        "金铲铲",
+        "金锅锅",
+        "基础装备锻造器×2"
+       ],
+       "cells": [
+        "11.1%",
+        "金铲铲 金锅锅 基础装备锻造器×2"
+       ]
+      },
+      {
+       "rewards": [
+        "金蛋",
+        "成装锻造器"
+       ],
+       "cells": [
+        "11.1%",
+        "金蛋 成装锻造器"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "eightBit",
+   "label": "8位电玩乐",
+   "groups": [
+    {
+     "columns": [
+      "最高分",
+      "奖励"
+     ],
+     "rows": [
+      {
+       "cells": [
+        "50,000",
+        "4金币"
+       ],
+       "rewards": [
+        "4金币"
+       ]
+      },
+      {
+       "cells": [
+        "80,000",
+        "次级英雄复制器 4金币"
+       ],
+       "rewards": [
+        "次级英雄复制器",
+        "4金币"
+       ]
+      },
+      {
+       "cells": [
+        "125,000",
+        "5费 4费"
+       ],
+       "rewards": [
+        "5费",
+        "4费"
+       ]
+      },
+      {
+       "cells": [
+        "175,000",
+        "窃贼手套"
+       ],
+       "rewards": [
+        "窃贼手套"
+       ]
+      },
+      {
+       "cells": [
+        "275,000",
+        "随机成品装备 装备重铸器×2"
+       ],
+       "rewards": [
+        "随机成品装备",
+        "装备重铸器×2"
+       ]
+      },
+      {
+       "cells": [
+        "500,000",
+        "神器装备锻造器"
+       ],
+       "rewards": [
+        "神器装备锻造器"
+       ]
+      },
+      {
+       "cells": [
+        "700,000",
+        "光明版朔极之矛 光明版无尽之刃 光明版死亡之刃 金制装备拆卸器"
+       ],
+       "rewards": [
+        "光明版朔极之矛",
+        "光明版无尽之刃",
+        "光明版死亡之刃",
+        "金制装备拆卸器"
+       ]
+      },
+      {
+       "cells": [
+        "1,000,000",
+        "英雄复制器×9"
+       ],
+       "rewards": [
+        "英雄复制器×9"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "hyperpop",
+   "label": "超流行乐",
+   "groups": [
+    {
+     "columns": [
+      "累计热力值",
+      "奖励"
+     ],
+     "rows": [
+      {
+       "cells": [
+        "5",
+        "1金币"
+       ],
+       "rewards": [
+        "1金币"
+       ]
+      },
+      {
+       "cells": [
+        "15",
+        "微型英雄复制器"
+       ],
+       "rewards": [
+        "微型英雄复制器"
+       ]
+      },
+      {
+       "cells": [
+        "50",
+        "2金币"
+       ],
+       "rewards": [
+        "2金币"
+       ]
+      },
+      {
+       "cells": [
+        "100",
+        "3金币"
+       ],
+       "rewards": [
+        "3金币"
+       ]
+      },
+      {
+       "cells": [
+        "200",
+        "次级英雄复制器"
+       ],
+       "rewards": [
+        "次级英雄复制器"
+       ]
+      },
+      {
+       "cells": [
+        "350",
+        "8 8名英雄中的1名，2〜3张"
+       ],
+       "rewards": [
+        "伊莉丝",
+        "瑟提",
+        "佐伊",
+        "芸阿娜",
+        "8名英雄中的1名，2〜3张×8"
+       ]
+      },
+      {
+       "cells": [
+        "450",
+        "2金币 装备拆卸器×2"
+       ],
+       "rewards": [
+        "2金币",
+        "装备拆卸器×2"
+       ]
+      },
+      {
+       "cells": [
+        "600",
+        "次级英雄复制器"
+       ],
+       "rewards": [
+        "次级英雄复制器"
+       ]
+      },
+      {
+       "cells": [
+        "750",
+        "随机装备素材"
+       ],
+       "rewards": [
+        "随机装备素材"
+       ]
+      },
+      {
+       "cells": [
+        "900",
+        "基础装备锻造器"
+       ],
+       "rewards": [
+        "基础装备锻造器"
+       ]
+      },
+      {
+       "cells": [
+        "1,050",
+        "5 5名英雄中的1名"
+       ],
+       "rewards": [
+        "阿狸",
+        "盖伦",
+        "霞",
+        "洛克",
+        "5名英雄中的1名×5"
+       ]
+      },
+      {
+       "cells": [
+        "1,300",
+        "窃贼手套"
+       ],
+       "rewards": [
+        "窃贼手套"
+       ]
+      },
+      {
+       "cells": [
+        "1,600",
+        "5 5名英雄中的1名 8 8名英雄中的1名"
+       ],
+       "rewards": [
+        "阿狸",
+        "盖伦",
+        "霞",
+        "洛克",
+        "蒙多医生",
+        "厄运小姐",
+        "奈德丽",
+        "努努和威朗普",
+        "5名英雄中的1名×5",
+        "8名英雄中的1名×8"
+       ]
+      },
+      {
+       "cells": [
+        "2,050",
+        "成装锻造器"
+       ],
+       "rewards": [
+        "成装锻造器"
+       ]
+      },
+      {
+       "cells": [
+        "2,500",
+        "5 5个中的1个"
+       ],
+       "rewards": [
+        "纹章",
+        "纹章",
+        "纹章",
+        "纹章",
+        "5个中的1个×5"
+       ]
+      },
+      {
+       "cells": [
+        "2,900",
+        "8 8名英雄中的1名×2"
+       ],
+       "rewards": [
+        "蒙多医生",
+        "厄运小姐",
+        "奈德丽",
+        "努努和威朗普",
+        "8名英雄中的1名×16"
+       ]
+      },
+      {
+       "cells": [
+        "3,350",
+        "神器装备锻造器"
+       ],
+       "rewards": [
+        "神器装备锻造器"
+       ]
+      },
+      {
+       "cells": [
+        "4,100",
+        "50金币"
+       ],
+       "rewards": [
+        "50金币"
+       ]
+      },
+      {
+       "cells": [
+        "4,800",
+        "20金币 金铲铲冠冕"
+       ],
+       "rewards": [
+        "20金币",
+        "金铲铲冠冕"
+       ]
+      },
+      {
+       "cells": [
+        "5,500",
+        "神器装备锻造器 随机光辉装备 50金币 装备拆卸器"
+       ],
+       "rewards": [
+        "神器装备锻造器",
+        "随机光辉装备",
+        "50金币",
+        "装备拆卸器"
+       ]
+      },
+      {
+       "cells": [
+        "6,200",
+        "将所有装备升级为光辉 80金币 金铲铲冠冕×2"
+       ],
+       "rewards": [
+        "将所有装备升级为光辉",
+        "80金币",
+        "金铲铲冠冕×2"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "cheatCode",
+   "label": "作弊码",
+   "groups": [
+    {
+     "label": "第2阶段",
+     "columns": [
+      "难度",
+      "奖励"
+     ],
+     "rows": [
+      {
+       "cells": [
+        "白银",
+        "随机装备素材"
+       ],
+       "rewards": [
+        "随机装备素材"
+       ]
+      },
+      {
+       "cells": [
+        "黄金",
+        "随机装备素材 3金币"
+       ],
+       "rewards": [
+        "随机装备素材",
+        "3金币"
+       ]
+      },
+      {
+       "cells": [
+        "棱彩",
+        "随机装备素材 6金币"
+       ],
+       "rewards": [
+        "随机装备素材",
+        "6金币"
+       ]
+      }
+     ]
+    },
+    {
+     "label": "第3阶段",
+     "columns": [
+      "难度",
+      "奖励"
+     ],
+     "rows": [
+      {
+       "cells": [
+        "白银",
+        "4金币 3费×2"
+       ],
+       "rewards": [
+        "4金币",
+        "3费×2"
+       ]
+      },
+      {
+       "cells": [
+        "黄金",
+        "3金币 3费×3"
+       ],
+       "rewards": [
+        "3金币",
+        "3费×3"
+       ]
+      },
+      {
+       "cells": [
+        "棱彩",
+        "3费×3 6金币×3"
+       ],
+       "rewards": [
+        "3费×3",
+        "6金币×3"
+       ]
+      }
+     ]
+    },
+    {
+     "label": "第4阶段",
+     "columns": [
+      "难度",
+      "奖励"
+     ],
+     "rows": [
+      {
+       "cells": [
+        "白银",
+        "5金币 4费×2"
+       ],
+       "rewards": [
+        "5金币",
+        "4费×2"
+       ]
+      },
+      {
+       "cells": [
+        "黄金",
+        "4金币 4费×3"
+       ],
+       "rewards": [
+        "4金币",
+        "4费×3"
+       ]
+      },
+      {
+       "cells": [
+        "棱彩",
+        "4费×5"
+       ],
+       "rewards": [
+        "4费×5"
+       ]
+      }
+     ]
+    },
+    {
+     "label": "第5阶段",
+     "columns": [
+      "难度",
+      "奖励"
+     ],
+     "rows": [
+      {
+       "cells": [
+        "白银",
+        "12金币 5费×2"
+       ],
+       "rewards": [
+        "12金币",
+        "5费×2"
+       ]
+      },
+      {
+       "cells": [
+        "黄金",
+        "10金币 5费×3"
+       ],
+       "rewards": [
+        "10金币",
+        "5费×3"
+       ]
+      },
+      {
+       "cells": [
+        "棱彩",
+        "10金币 5费×4"
+       ],
+       "rewards": [
+        "10金币",
+        "5费×4"
+       ]
+      }
+     ]
+    },
+    {
+     "label": "第6阶段",
+     "columns": [
+      "难度",
+      "奖励"
+     ],
+     "rows": [
+      {
+       "cells": [
+        "白银",
+        "20金币"
+       ],
+       "rewards": [
+        "20金币"
+       ]
+      },
+      {
+       "cells": [
+        "黄金",
+        "23金币"
+       ],
+       "rewards": [
+        "23金币"
+       ]
+      },
+      {
+       "cells": [
+        "棱彩",
+        "28金币"
+       ],
+       "rewards": [
+        "28金币"
+       ]
+      }
+     ]
+    },
+    {
+     "label": "第7阶段",
+     "columns": [
+      "难度",
+      "奖励"
+     ],
+     "rows": [
+      {
+       "cells": [
+        "白银",
+        "20金币"
+       ],
+       "rewards": [
+        "20金币"
+       ]
+      },
+      {
+       "cells": [
+        "黄金",
+        "23金币"
+       ],
+       "rewards": [
+        "23金币"
+       ]
+      },
+      {
+       "cells": [
+        "棱彩",
+        "28金币"
+       ],
+       "rewards": [
+        "28金币"
+       ]
+      }
+     ]
+    },
+    {
+     "label": "第8阶段",
+     "columns": [
+      "难度",
+      "奖励"
+     ],
+     "rows": [
+      {
+       "cells": [
+        "白银",
+        "20金币"
+       ],
+       "rewards": [
+        "20金币"
+       ]
+      },
+      {
+       "cells": [
+        "黄金",
+        "23金币"
+       ],
+       "rewards": [
+        "23金币"
+       ]
+      },
+      {
+       "cells": [
+        "棱彩",
+        "28金币"
+       ],
+       "rewards": [
+        "28金币"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "unearthedTreasure",
+   "label": "挖掘宝藏",
+   "groups": [
+    {
+     "label": "阶段2 · 不会出现特别。",
+     "columns": [
+      "概率/条件",
+      "奖励"
+     ],
+     "rows": [
+      {
+       "cells": [
+        "75%",
+        "1金币"
+       ],
+       "rewards": [
+        "1金币"
+       ]
+      },
+      {
+       "cells": [
+        "10%",
+        "塔里克"
+       ],
+       "rewards": [
+        "塔里克"
+       ]
+      },
+      {
+       "cells": [
+        "10%",
+        "佐伊"
+       ],
+       "rewards": [
+        "佐伊",
+        "佐伊"
+       ]
+      },
+      {
+       "cells": [
+        "5%",
+        "微型英雄复制器"
+       ],
+       "rewards": [
+        "微型英雄复制器"
+       ]
+      }
+     ]
+    },
+    {
+     "label": "阶段3 · 掉落时有5%为特别(本阶段最多1次)。",
+     "columns": [
+      "概率/条件",
+      "奖励"
+     ],
+     "rows": [
+      {
+       "cells": [
+        "100%",
+        "随机装备素材"
+       ],
+       "rewards": [
+        "随机装备素材"
+       ]
+      }
+     ]
+    },
+    {
+     "label": "阶段4 · 掉落时有10%为特别(本阶段最多2次)。",
+     "columns": [
+      "概率/条件",
+      "奖励"
+     ],
+     "rows": [
+      {
+       "cells": [
+        "40%",
+        "随机装备素材"
+       ],
+       "rewards": [
+        "随机装备素材"
+       ]
+      },
+      {
+       "cells": [
+        "40%",
+        "格雷福斯"
+       ],
+       "rewards": [
+        "格雷福斯"
+       ]
+      },
+      {
+       "cells": [
+        "20%",
+        "4费(不含1名)"
+       ],
+       "rewards": [
+        "4费(不含1名)"
+       ]
+      }
+     ]
+    },
+    {
+     "label": "阶段5 · 掉落时有10%为特别(本阶段最多2次)。",
+     "columns": [
+      "概率/条件",
+      "奖励"
+     ],
+     "rows": [
+      {
+       "cells": [
+        "44%",
+        "随机装备素材"
+       ],
+       "rewards": [
+        "随机装备素材"
+       ]
+      },
+      {
+       "cells": [
+        "17%",
+        "基础装备锻造器"
+       ],
+       "rewards": [
+        "基础装备锻造器"
+       ]
+      },
+      {
+       "cells": [
+        "17%",
+        "5费"
+       ],
+       "rewards": [
+        "5费"
+       ]
+      },
+      {
+       "cells": [
+        "11%",
+        "英雄复制器"
+       ],
+       "rewards": [
+        "英雄复制器"
+       ]
+      },
+      {
+       "cells": [
+        "11%",
+        "1金币"
+       ],
+       "rewards": [
+        "1金币"
+       ]
+      }
+     ]
+    },
+    {
+     "label": "阶段6及以后 · 掉落时有20%为特别(本阶段最多2次)。",
+     "columns": [
+      "概率/条件",
+      "奖励"
+     ],
+     "rows": [
+      {
+       "cells": [
+        "40%",
+        "基础装备锻造器"
+       ],
+       "rewards": [
+        "基础装备锻造器"
+       ]
+      },
+      {
+       "cells": [
+        "20%",
+        "随机装备素材"
+       ],
+       "rewards": [
+        "随机装备素材"
+       ]
+      },
+      {
+       "cells": [
+        "20%",
+        "5费"
+       ],
+       "rewards": [
+        "5费"
+       ]
+      },
+      {
+       "cells": [
+        "20%",
+        "1金币"
+       ],
+       "rewards": [
+        "1金币"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "beatDrop",
+   "label": "布隆奇遇",
+   "groups": [
+    {
+     "label": "高品质法球（18%）",
+     "columns": [
+      "概率",
+      "奖励"
+     ],
+     "rows": [
+      {
+       "cells": [
+        "30%",
+        "40金币"
+       ],
+       "rewards": [
+        "40金币"
+       ]
+      },
+      {
+       "cells": [
+        "15%",
+        "窃贼手套×2"
+       ],
+       "rewards": [
+        "窃贼手套×2"
+       ]
+      },
+      {
+       "cells": [
+        "15%",
+        "成品装备×2 4金币"
+       ],
+       "rewards": [
+        "成品装备×2",
+        "4金币"
+       ]
+      },
+      {
+       "cells": [
+        "15%",
+        "装备散件×2 17金币"
+       ],
+       "rewards": [
+        "装备散件×2",
+        "17金币"
+       ]
+      },
+      {
+       "cells": [
+        "5%",
+        "光明装备 5金币"
+       ],
+       "rewards": [
+        "光明装备",
+        "5金币"
+       ]
+      },
+      {
+       "cells": [
+        "10%",
+        "20金币 英雄×2"
+       ],
+       "rewards": [
+        "20金币",
+        "英雄×2"
+       ]
+      },
+      {
+       "cells": [
+        "5%",
+        "金铲铲冠冕 5金币"
+       ],
+       "rewards": [
+        "金铲铲冠冕",
+        "5金币"
+       ]
+      },
+      {
+       "cells": [
+        "5%",
+        "光明版窃贼手套 3金币"
+       ],
+       "rewards": [
+        "光明版窃贼手套",
+        "3金币"
+       ]
+      }
+     ]
+    },
+    {
+     "label": "普通法球（82%）",
+     "columns": [
+      "概率",
+      "奖励"
+     ],
+     "rows": [
+      {
+       "cells": [
+        "20%",
+        "25金币"
+       ],
+       "rewards": [
+        "25金币"
+       ]
+      },
+      {
+       "cells": [
+        "15%",
+        "窃贼手套 5金币"
+       ],
+       "rewards": [
+        "窃贼手套",
+        "5金币"
+       ]
+      },
+      {
+       "cells": [
+        "15%",
+        "装备散件×2 3金币"
+       ],
+       "rewards": [
+        "装备散件×2",
+        "3金币"
+       ]
+      },
+      {
+       "cells": [
+        "10%",
+        "金铲铲 10金币"
+       ],
+       "rewards": [
+        "金铲铲",
+        "10金币"
+       ]
+      },
+      {
+       "cells": [
+        "10%",
+        "金锅锅 10金币"
+       ],
+       "rewards": [
+        "金锅锅",
+        "10金币"
+       ]
+      },
+      {
+       "cells": [
+        "10%",
+        "成品装备 装备散件"
+       ],
+       "rewards": [
+        "成品装备",
+        "装备散件"
+       ]
+      },
+      {
+       "cells": [
+        "10%",
+        "英雄×4 4金币"
+       ],
+       "rewards": [
+        "英雄×4",
+        "4金币"
+       ]
+      },
+      {
+       "cells": [
+        "10%",
+        "10金币 英雄×2"
+       ],
+       "rewards": [
+        "10金币",
+        "英雄×2"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "scuttleParty",
+   "label": "迅捷蟹奇遇",
+   "groups": [
+    {
+     "label": "迅捷蟹（1-2）",
+     "columns": [
+      "时机",
+      "掉落"
+     ],
+     "rows": [
+      {
+       "cells": [
+        "死亡时",
+        "装备拆卸器×5 2金币 装备散件"
+       ],
+       "rewards": [
+        "装备拆卸器×5",
+        "2金币",
+        "装备散件"
+       ]
+      }
+     ]
+    },
+    {
+     "label": "迅捷蟹（1-3）",
+     "columns": [
+      "时机",
+      "掉落"
+     ],
+     "rows": [
+      {
+       "cells": [
+        "死亡时",
+        "3金币"
+       ],
+       "rewards": [
+        "3金币"
+       ]
+      }
+     ]
+    },
+    {
+     "label": "迅捷蟹（1-4）",
+     "columns": [
+      "时机",
+      "掉落"
+     ],
+     "rows": [
+      {
+       "cells": [
+        "死亡时",
+        "4金币"
+       ],
+       "rewards": [
+        "4金币"
+       ]
+      }
+     ]
+    },
+    {
+     "label": "迅捷蟹（2-7）",
+     "columns": [
+      "时机",
+      "掉落"
+     ],
+     "rows": [
+      {
+       "cells": [
+        "死亡时",
+        "3金币 装备拆卸器"
+       ],
+       "rewards": [
+        "3金币",
+        "装备拆卸器"
+       ]
+      }
+     ]
+    },
+    {
+     "label": "迅捷蟹（3-7）",
+     "columns": [
+      "时机",
+      "掉落"
+     ],
+     "rows": [
+      {
+       "cells": [
+        "死亡时",
+        "装备拆卸器 5金币"
+       ],
+       "rewards": [
+        "装备拆卸器",
+        "5金币"
+       ]
+      }
+     ]
+    },
+    {
+     "label": "迅捷蟹（4-7）",
+     "columns": [
+      "时机",
+      "掉落"
+     ],
+     "rows": [
+      {
+       "cells": [
+        "死亡时",
+        "装备拆卸器 5金币"
+       ],
+       "rewards": [
+        "装备拆卸器",
+        "5金币"
+       ]
+      }
+     ]
+    },
+    {
+     "label": "迅捷蟹（5-7）",
+     "columns": [
+      "时机",
+      "掉落"
+     ],
+     "rows": [
+      {
+       "cells": [
+        "生命 66%",
+        "银色法球"
+       ],
+       "rewards": [
+        "银色法球"
+       ]
+      },
+      {
+       "cells": [
+        "生命 33%",
+        "蓝色法球"
+       ],
+       "rewards": [
+        "蓝色法球"
+       ]
+      },
+      {
+       "cells": [
+        "死亡时",
+        "装备拆卸器 成品装备×2"
+       ],
+       "rewards": [
+        "装备拆卸器",
+        "成品装备×2"
+       ]
+      }
+     ]
+    },
+    {
+     "label": "迅捷蟹（8-7 及以后）",
+     "columns": [
+      "时机",
+      "掉落"
+     ],
+     "rows": [
+      {
+       "cells": [
+        "生命 66%",
+        "银色法球"
+       ],
+       "rewards": [
+        "银色法球"
+       ]
+      },
+      {
+       "cells": [
+        "生命 33%",
+        "蓝色法球"
+       ],
+       "rewards": [
+        "蓝色法球"
+       ]
+      },
+      {
+       "cells": [
+        "死亡时",
+        "装备拆卸器 成品装备×2"
+       ],
+       "rewards": [
+        "装备拆卸器",
+        "成品装备×2"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "encounters_pbe": [
+  {
+   "name": "2费开局",
+   "prob": 4.2,
+   "desc": "开局获得1个随机2费弈子。",
+   "nameEn": "2 Cost Start"
+  },
+  {
+   "name": "3费开局",
+   "prob": 4.2,
+   "desc": "开局获得1个随机3费弈子。",
+   "nameEn": "3 Cost Start"
+  },
+  {
+   "name": "升星开局",
+   "prob": 4.2,
+   "desc": "可酷伯将你的初始弈子升至2星。",
+   "nameEn": "Upgraded Start"
+  },
+  {
+   "name": "星之吸引",
+   "prob": 4.2,
+   "desc": "获得1张5费弈子，自带推荐装备；要等到4-6阶段才能上场。",
+   "nameEn": "Star Attraction"
+  },
+  {
+   "name": "超级明星",
+   "prob": 4.2,
+   "desc": "每打完2场战斗，额外获得1份初始弈子的复制体。",
+   "nameEn": "Superstar"
+  },
+  {
+   "name": "黄金序曲",
+   "prob": 4.2,
+   "desc": "阿狸将本局第一个强化符文变为黄金阶。",
+   "nameEn": "Golden Prelude"
+  },
+  {
+   "name": "黄金终曲",
+   "prob": 4.2,
+   "desc": "芮尔将本局最后一个强化符文变为黄金阶。",
+   "nameEn": "Golden Finale"
+  },
+  {
+   "name": "棱彩开局",
+   "prob": 4.2,
+   "desc": "阿卡丽将本局第一个强化符文变为棱彩阶。",
+   "nameEn": "Prismatic Opener"
+  },
+  {
+   "name": "棱彩终曲",
+   "prob": 4.2,
+   "desc": "努努与威朗普让最后一轮强化符文变为棱彩阶。",
+   "nameEn": "Prismatic Finale"
+  },
+  {
+   "name": "渐入佳境",
+   "prob": 4.2,
+   "desc": "玛尔扎哈让本局强化符文依次变为白银、黄金、棱彩阶。",
+   "nameEn": "Augment Crescendo"
+  },
+  {
+   "name": "黄金盛典",
+   "prob": 4.2,
+   "desc": "梅尔让本局所有强化符文变为黄金阶。",
+   "nameEn": "Golden Gala"
+  },
+  {
+   "name": "棱彩派对",
+   "prob": 4.2,
+   "desc": "洛让本局所有强化符文变为棱彩阶。",
+   "nameEn": "Prismatic Party"
+  },
+  {
+   "name": "棱镜巡游",
+   "prob": 4.2,
+   "desc": "本局所有强化符文全部为棱彩阶，并直接获得3张1费弈子。",
+   "nameEn": "Prismatic Tour"
+  },
+  {
+   "name": "散件锻造器",
+   "prob": 4.2,
+   "desc": "金克丝开局给你2个基础装备锻造器。",
+   "nameEn": "Component Anvils"
+  },
+  {
+   "name": "成装锻造器",
+   "prob": 4.2,
+   "desc": "艾克开局给你1个成装锻造器。",
+   "nameEn": "Completed Item Anvil"
+  },
+  {
+   "name": "装备锻造",
+   "prob": 4.2,
+   "desc": "全体玩家获得2件随机成装和3个装备重铸器。",
+   "nameEn": "Item Forge"
+  },
+  {
+   "name": "纹章集结",
+   "prob": 4.2,
+   "desc": "史密奇开局送你3个随机纹章。",
+   "nameEn": "Emblem Ensemble"
+  },
+  {
+   "name": "金币订阅",
+   "prob": 4.2,
+   "desc": "俄洛伊在每阶段开始时发放金币，所有玩家获得相同金额。",
+   "nameEn": "Gold Subscription"
+  },
+  {
+   "name": "光辉巡演",
+   "prob": 4.2,
+   "desc": "在3-5阶段，全体玩家获得1个光明幸运装备宝箱。",
+   "nameEn": "Lucky Treasure"
+  },
+  {
+   "name": "迅捷蟹水潭",
+   "prob": 4.2,
+   "desc": "所有野怪回合替换为河蟹，击败河蟹掉落额外战利品。",
+   "nameEn": "Scuttle Party"
+  },
+  {
+   "name": "击败掉落",
+   "prob": 4.2,
+   "desc": "小小英雄生命值降到40点时，布隆掉落1个强力战利品法球。",
+   "nameEn": "Beat Drop"
+  },
+  {
+   "name": "升级打折",
+   "prob": 4.2,
+   "desc": "迦娜让每次升级少花2点经验值。",
+   "nameEn": "Cheaper Levels"
+  },
+  {
+   "name": "侦察小队",
+   "prob": 4.2,
+   "desc": "本局获得+1次强化符文刷新。",
+   "nameEn": "Scouting Party"
+  },
+  {
+   "name": "格温的礼物",
+   "prob": 4.2,
+   "desc": "前两次选秀结束后，格温送出1个装备散件和1把专属剪刀。",
+   "nameEn": "Gwen's Gifts"
+  }
+ ]
+}

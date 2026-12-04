@@ -1,0 +1,29 @@
+{
+ "set": 19,
+ "stage": "4-1",
+ "level": 7,
+ "xp": 10,
+ "gold": 64,
+ "hp": 52,
+ "streak": 0,
+ "board": [
+  {"unit": "阿萝拉", "star": 1, "items": ["珠光护手", "蓝霸符"]},
+  {"unit": "阿利斯塔", "star": 1},
+  {"unit": "梅尔", "star": 1},
+  {"unit": "派克", "star": 1},
+  {"unit": "蕾欧娜", "star": 1},
+  {"unit": "巴德", "star": 2},
+  {"unit": "佐伊", "star": 2}
+ ],
+ "bench": [
+  {"unit": "阿萝拉", "star": 1},
+  {"unit": "卡特琳娜", "star": 2}
+ ],
+ "shop": ["阿萝拉", "牛头", "盖伦", "安妮", "伊泽瑞尔"],
+ "augments": ["经济学家", "法师之环"],
+ "item_components": ["无用大棒", "女神之泪"],
+ "unlocked": ["阿利斯塔", "派克"],
+ "opponents": [
+  {"name": "对手1", "units": [{"unit": "阿萝拉", "star": 2}]}
+ ]
+}
