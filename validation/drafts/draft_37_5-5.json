@@ -1,0 +1,88 @@
+{
+ "id": "draft_37_5-5",
+ "source": "草稿（tools/make_case_drafts.py 按 OP.GG【古典乐 烬】5-5 的常见棋子随机生成）：请按实战修改局面，填写 expect 后移到 validation/cases/",
+ "state": {
+  "set": 19,
+  "stage": "5-5",
+  "level": 10,
+  "xp": 4,
+  "gold": 63,
+  "hp": 48,
+  "streak": -2,
+  "board": [
+   {
+    "unit": "梅尔",
+    "star": 2
+   },
+   {
+    "unit": "卢锡安",
+    "star": 2
+   },
+   {
+    "unit": "烬",
+    "star": 2,
+    "items": [
+     "无尽之刃",
+     "最后的轻语",
+     "死亡之刃"
+    ]
+   },
+   {
+    "unit": "弗拉基米尔",
+    "star": 2
+   },
+   {
+    "unit": "加里奥",
+    "star": 2
+   },
+   {
+    "unit": "奎桑提",
+    "star": 2
+   },
+   {
+    "unit": "内瑟斯",
+    "star": 2
+   },
+   {
+    "unit": "锤石",
+    "star": 2
+   },
+   {
+    "unit": "史密奇",
+    "star": 2
+   },
+   {
+    "unit": "芮尔",
+    "star": 2
+   }
+  ],
+  "bench": [
+   {
+    "unit": "烬",
+    "star": 1
+   },
+   {
+    "unit": "芮尔",
+    "star": 1
+   }
+  ],
+  "shop": [
+   "洛克",
+   "卡蜜尔",
+   "泽丽",
+   "崔斯特",
+   "崔斯特"
+  ],
+  "augments": [
+   "贪财+",
+   "冲进舞池",
+   "狂斧渐强音"
+  ],
+  "item_components": [
+   "负极斗篷",
+   "暴风大剑",
+   "反曲之弓"
+  ]
+ },
+ "expect": {}
+}

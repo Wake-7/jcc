@@ -1,0 +1,79 @@
+{
+ "id": "draft_31_4-2",
+ "source": "草稿（tools/make_case_drafts.py 按 OP.GG【五杀乐队 凯尔】4-2 的常见棋子随机生成）：请按实战修改局面，填写 expect 后移到 validation/cases/",
+ "state": {
+  "set": 19,
+  "stage": "4-2",
+  "level": 8,
+  "xp": 9,
+  "gold": 31,
+  "hp": 77,
+  "streak": 0,
+  "board": [
+   {
+    "unit": "凯尔",
+    "star": 2,
+    "items": [
+     "鬼索的狂暴之刃",
+     "珠光护手"
+    ]
+   },
+   {
+    "unit": "奥拉夫",
+    "star": 2
+   },
+   {
+    "unit": "卡尔萨斯",
+    "star": 2
+   },
+   {
+    "unit": "佛耶戈",
+    "star": 2
+   },
+   {
+    "unit": "约里克",
+    "star": 1
+   },
+   {
+    "unit": "莫德凯撒",
+    "star": 1
+   },
+   {
+    "unit": "纳尔",
+    "star": 2
+   },
+   {
+    "unit": "斯维因",
+    "star": 2
+   }
+  ],
+  "bench": [
+   {
+    "unit": "约里克",
+    "star": 1
+   }
+  ],
+  "shop": [
+   "贝蕾亚",
+   "泽丽",
+   "加里奥",
+   "蕾欧娜",
+   "希瓦娜"
+  ],
+  "augments": [
+   "一二二三",
+   "利落保镖"
+  ],
+  "item_components": [
+   "拳套",
+   "女神之泪",
+   "无用大棒"
+  ]
+ },
+ "expect": {},
+ "augment_choices": [
+  "蘑菇大礼包 II",
+  "拳击课程",
+  "银汤匙"
+ ]
+}

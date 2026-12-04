@@ -1,0 +1,78 @@
+{
+ "id": "draft_28_4-2",
+ "source": "草稿（tools/make_case_drafts.py 按 OP.GG【爵士乐 金克丝】4-2 的常见棋子随机生成）：请按实战修改局面，填写 expect 后移到 validation/cases/",
+ "state": {
+  "set": 19,
+  "stage": "4-2",
+  "level": 8,
+  "xp": 2,
+  "gold": 32,
+  "hp": 68,
+  "streak": 0,
+  "board": [
+   {
+    "unit": "金克丝",
+    "star": 2,
+    "items": [
+     "鬼索的狂暴之刃"
+    ]
+   },
+   {
+    "unit": "安妮",
+    "star": 2
+   },
+   {
+    "unit": "卢锡安",
+    "star": 2
+   },
+   {
+    "unit": "布隆",
+    "star": 2
+   },
+   {
+    "unit": "希瓦娜",
+    "star": 2
+   },
+   {
+    "unit": "悠米",
+    "star": 1
+   },
+   {
+    "unit": "梅尔",
+    "star": 1
+   },
+   {
+    "unit": "加里奥",
+    "star": 2
+   }
+  ],
+  "bench": [
+   {
+    "unit": "布隆",
+    "star": 1
+   },
+   {
+    "unit": "梅尔",
+    "star": 1
+   }
+  ],
+  "shop": [
+   "赛娜",
+   "洛克",
+   "烈娜塔·戈拉斯克",
+   "盖伦",
+   "俄洛伊"
+  ],
+  "augments": [
+   "扩展包+",
+   "高瞻远瞩"
+  ],
+  "item_components": []
+ },
+ "expect": {},
+ "augment_choices": [
+  "千刀万剐",
+  "投资策略 II",
+  "光明圣物"
+ ]
+}

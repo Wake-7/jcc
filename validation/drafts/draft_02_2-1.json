@@ -1,0 +1,51 @@
+{
+ "id": "draft_02_2-1",
+ "source": "草稿（tools/make_case_drafts.py 按 OP.GG【离子火花 安妮】2-1 的常见棋子随机生成）：请按实战修改局面，填写 expect 后移到 validation/cases/",
+ "state": {
+  "set": 19,
+  "stage": "2-1",
+  "level": 4,
+  "xp": 10,
+  "gold": 19,
+  "hp": 78,
+  "streak": 4,
+  "board": [
+   {
+    "unit": "安妮",
+    "star": 1
+   },
+   {
+    "unit": "提伯斯",
+    "star": 1
+   },
+   {
+    "unit": "伊莉丝",
+    "star": 1
+   },
+   {
+    "unit": "拉克丝",
+    "star": 1
+   }
+  ],
+  "bench": [],
+  "shop": [
+   "卡尔萨斯",
+   "瑟提",
+   "卡蜜尔",
+   "卡尔萨斯",
+   "卡特琳娜"
+  ],
+  "augments": [],
+  "item_components": [
+   "暴风大剑",
+   "无用大棒",
+   "拳套"
+  ]
+ },
+ "expect": {},
+ "augment_choices": [
+  "值得等待",
+  "意外之礼",
+  "杖之工匠 II"
+ ]
+}

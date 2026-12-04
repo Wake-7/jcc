@@ -1,0 +1,69 @@
+{
+ "id": "draft_19_4-1",
+ "source": "草稿（tools/make_case_drafts.py 按 OP.GG【法师 薇恩】4-1 的常见棋子随机生成）：请按实战修改局面，填写 expect 后移到 validation/cases/",
+ "state": {
+  "set": 19,
+  "stage": "4-1",
+  "level": 8,
+  "xp": 8,
+  "gold": 23,
+  "hp": 45,
+  "streak": 4,
+  "board": [
+   {
+    "unit": "薇恩",
+    "star": 1,
+    "items": [
+     "鬼索的狂暴之刃",
+     "无尽之刃",
+     "最后的轻语"
+    ]
+   },
+   {
+    "unit": "派克",
+    "star": 1
+   },
+   {
+    "unit": "莎弥拉",
+    "star": 1
+   },
+   {
+    "unit": "斯维因",
+    "star": 1
+   },
+   {
+    "unit": "弗拉基米尔",
+    "star": 1
+   },
+   {
+    "unit": "加里奥",
+    "star": 1
+   },
+   {
+    "unit": "奥拉夫",
+    "star": 2
+   },
+   {
+    "unit": "卡蜜尔",
+    "star": 2
+   }
+  ],
+  "bench": [],
+  "shop": [
+   "永恩",
+   "妮蔻",
+   "蔚",
+   "阿木木",
+   "巴德"
+  ],
+  "augments": [
+   "救赎盔甲",
+   "盔甲架"
+  ],
+  "item_components": [
+   "反曲之弓",
+   "锁子甲"
+  ]
+ },
+ "expect": {}
+}

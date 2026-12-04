@@ -1,0 +1,71 @@
+{
+ "id": "draft_24_4-1",
+ "source": "草稿（tools/make_case_drafts.py 按 OP.GG【舞者 亚索】4-1 的常见棋子随机生成）：请按实战修改局面，填写 expect 后移到 validation/cases/",
+ "state": {
+  "set": 19,
+  "stage": "4-1",
+  "level": 8,
+  "xp": 3,
+  "gold": 69,
+  "hp": 79,
+  "streak": 2,
+  "board": [
+   {
+    "unit": "凯隐",
+    "star": 2
+   },
+   {
+    "unit": "亚索",
+    "star": 2,
+    "items": [
+     "饮血剑"
+    ]
+   },
+   {
+    "unit": "佛耶戈",
+    "star": 2
+   },
+   {
+    "unit": "卡特琳娜",
+    "star": 2
+   },
+   {
+    "unit": "贝蕾亚",
+    "star": 2
+   },
+   {
+    "unit": "永恩",
+    "star": 2
+   },
+   {
+    "unit": "奎桑提",
+    "star": 2
+   },
+   {
+    "unit": "内瑟斯",
+    "star": 2
+   }
+  ],
+  "bench": [
+   {
+    "unit": "佛耶戈",
+    "star": 1
+   }
+  ],
+  "shop": [
+   "格雷福斯",
+   "奎桑提",
+   "泽丽",
+   "烬",
+   "贾克斯"
+  ],
+  "augments": [
+   "电火花 II",
+   "蔓延之根"
+  ],
+  "item_components": [
+   "无用大棒"
+  ]
+ },
+ "expect": {}
+}

@@ -1,0 +1,65 @@
+{
+ "id": "draft_22_4-1",
+ "source": "草稿（tools/make_case_drafts.py 按 OP.GG【花式射手 薇恩】4-1 的常见棋子随机生成）：请按实战修改局面，填写 expect 后移到 validation/cases/",
+ "state": {
+  "set": 19,
+  "stage": "4-1",
+  "level": 8,
+  "xp": 0,
+  "gold": 10,
+  "hp": 63,
+  "streak": 0,
+  "board": [
+   {
+    "unit": "奥拉夫",
+    "star": 2
+   },
+   {
+    "unit": "薇恩",
+    "star": 2,
+    "items": [
+     "鬼索的狂暴之刃",
+     "海妖之怒"
+    ]
+   },
+   {
+    "unit": "布隆",
+    "star": 2
+   },
+   {
+    "unit": "扎克",
+    "star": 1
+   },
+   {
+    "unit": "纳尔",
+    "star": 2
+   },
+   {
+    "unit": "德莱文",
+    "star": 2
+   },
+   {
+    "unit": "约里克",
+    "star": 1
+   },
+   {
+    "unit": "派克",
+    "star": 1
+   }
+  ],
+  "bench": [],
+  "shop": [
+   "厄运小姐",
+   "卡莎",
+   "卡莎",
+   "斯维因",
+   "奥拉夫"
+  ],
+  "augments": [
+   "法师之环",
+   "白银命运+"
+  ],
+  "item_components": []
+ },
+ "expect": {}
+}

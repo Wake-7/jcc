@@ -1,0 +1,72 @@
+{
+ "id": "draft_35_5-1",
+ "source": "草稿（tools/make_case_drafts.py 按 OP.GG【大触打击乐 德莱文】5-1 的常见棋子随机生成）：请按实战修改局面，填写 expect 后移到 validation/cases/",
+ "state": {
+  "set": 19,
+  "stage": "5-1",
+  "level": 7,
+  "xp": 7,
+  "gold": 51,
+  "hp": 60,
+  "streak": -3,
+  "board": [
+   {
+    "unit": "德莱文",
+    "star": 3,
+    "items": [
+     "无尽之刃",
+     "蓝霸符",
+     "强袭者的链枷"
+    ]
+   },
+   {
+    "unit": "布隆",
+    "star": 2
+   },
+   {
+    "unit": "斯维因",
+    "star": 2
+   },
+   {
+    "unit": "卡莎",
+    "star": 2
+   },
+   {
+    "unit": "俄洛伊",
+    "star": 2
+   },
+   {
+    "unit": "奥拉夫",
+    "star": 2
+   },
+   {
+    "unit": "薇恩",
+    "star": 1
+   }
+  ],
+  "bench": [
+   {
+    "unit": "斯维因",
+    "star": 1
+   },
+   {
+    "unit": "卡莎",
+    "star": 1
+   }
+  ],
+  "shop": [
+   "阿木木",
+   "巴德",
+   "希瓦娜",
+   "卡特琳娜",
+   "奇亚娜"
+  ],
+  "augments": [
+   "蘑菇大礼包 II",
+   "团队建设",
+   "古典乐之环"
+  ],
+  "item_components": []
+ },
+ "expect": {}
+}

@@ -1,0 +1,78 @@
+{
+ "id": "draft_39_6-1",
+ "source": "草稿（tools/make_case_drafts.py 按 OP.GG【花式射手 薇恩】6-1 的常见棋子随机生成）：请按实战修改局面，填写 expect 后移到 validation/cases/",
+ "state": {
+  "set": 19,
+  "stage": "6-1",
+  "level": 10,
+  "xp": 3,
+  "gold": 25,
+  "hp": 35,
+  "streak": -4,
+  "board": [
+   {
+    "unit": "崔斯特",
+    "star": 2
+   },
+   {
+    "unit": "薇恩",
+    "star": 2,
+    "items": [
+     "鬼索的狂暴之刃"
+    ]
+   },
+   {
+    "unit": "德莱文",
+    "star": 2
+   },
+   {
+    "unit": "纳尔",
+    "star": 2
+   },
+   {
+    "unit": "扎克",
+    "star": 2
+   },
+   {
+    "unit": "布隆",
+    "star": 2
+   },
+   {
+    "unit": "约里克",
+    "star": 2
+   },
+   {
+    "unit": "奥拉夫",
+    "star": 2
+   },
+   {
+    "unit": "派克",
+    "star": 2
+   },
+   {
+    "unit": "蔚",
+    "star": 2
+   }
+  ],
+  "bench": [
+   {
+    "unit": "德莱文",
+    "star": 1
+   }
+  ],
+  "shop": [
+   "芸阿娜",
+   "芮尔",
+   "泽丽",
+   "奇亚娜",
+   "斯维因"
+  ],
+  "augments": [
+   "弈子配送++",
+   "带之工匠",
+   "一，二，五！"
+  ],
+  "item_components": []
+ },
+ "expect": {}
+}

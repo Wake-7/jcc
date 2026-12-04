@@ -1,0 +1,68 @@
+{
+ "id": "draft_25_4-1",
+ "source": "草稿（tools/make_case_drafts.py 按 OP.GG【天才 玛尔扎哈】4-1 的常见棋子随机生成）：请按实战修改局面，填写 expect 后移到 validation/cases/",
+ "state": {
+  "set": 19,
+  "stage": "4-1",
+  "level": 7,
+  "xp": 0,
+  "gold": 46,
+  "hp": 27,
+  "streak": 0,
+  "board": [
+   {
+    "unit": "玛尔扎哈",
+    "star": 3,
+    "items": [
+     "珠光护手"
+    ]
+   },
+   {
+    "unit": "艾克",
+    "star": 2
+   },
+   {
+    "unit": "拉克丝",
+    "star": 2
+   },
+   {
+    "unit": "妮蔻",
+    "star": 2
+   },
+   {
+    "unit": "拉露恩",
+    "star": 1
+   },
+   {
+    "unit": "阿木木",
+    "star": 3
+   },
+   {
+    "unit": "布隆",
+    "star": 2
+   }
+  ],
+  "bench": [
+   {
+    "unit": "拉克丝",
+    "star": 1
+   }
+  ],
+  "shop": [
+   "巴德",
+   "格雷福斯",
+   "卡尔萨斯",
+   "加里奥",
+   "辛德拉"
+  ],
+  "augments": [
+   "世界巡演",
+   "英勇福袋+"
+  ],
+  "item_components": [
+   "负极斗篷",
+   "巨人腰带"
+  ]
+ },
+ "expect": {}
+}

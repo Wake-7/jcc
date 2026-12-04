@@ -1,0 +1,70 @@
+{
+ "id": "draft_17_3-5",
+ "source": "草稿（tools/make_case_drafts.py 按 OP.GG【法师 阿萝拉】3-5 的常见棋子随机生成）：请按实战修改局面，填写 expect 后移到 validation/cases/",
+ "state": {
+  "set": 19,
+  "stage": "3-5",
+  "level": 7,
+  "xp": 0,
+  "gold": 41,
+  "hp": 69,
+  "streak": 0,
+  "board": [
+   {
+    "unit": "加里奥",
+    "star": 1
+   },
+   {
+    "unit": "巴德",
+    "star": 1
+   },
+   {
+    "unit": "阿萝拉",
+    "star": 1
+   },
+   {
+    "unit": "卡尔萨斯",
+    "star": 1
+   },
+   {
+    "unit": "阿利斯塔",
+    "star": 1
+   },
+   {
+    "unit": "斯维因",
+    "star": 1
+   },
+   {
+    "unit": "洛克",
+    "star": 1
+   }
+  ],
+  "bench": [
+   {
+    "unit": "加里奥",
+    "star": 1
+   },
+   {
+    "unit": "卡尔萨斯",
+    "star": 1
+   }
+  ],
+  "shop": [
+   "德莱文",
+   "内瑟斯",
+   "俄洛伊",
+   "伊泽瑞尔",
+   "艾克"
+  ],
+  "augments": [
+   "独自升级",
+   "休眠锻炉"
+  ],
+  "item_components": [
+   "巨人腰带",
+   "无用大棒",
+   "拳套"
+  ]
+ },
+ "expect": {}
+}

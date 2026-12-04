@@ -1,0 +1,82 @@
+{
+ "id": "draft_36_5-1",
+ "source": "草稿（tools/make_case_drafts.py 按 OP.GG【爵士乐 金克丝】5-1 的常见棋子随机生成）：请按实战修改局面，填写 expect 后移到 validation/cases/",
+ "state": {
+  "set": 19,
+  "stage": "5-1",
+  "level": 9,
+  "xp": 4,
+  "gold": 63,
+  "hp": 64,
+  "streak": 0,
+  "board": [
+   {
+    "unit": "安妮",
+    "star": 2
+   },
+   {
+    "unit": "金克丝",
+    "star": 2,
+    "items": [
+     "鬼索的狂暴之刃",
+     "无尽之刃"
+    ]
+   },
+   {
+    "unit": "希瓦娜",
+    "star": 2
+   },
+   {
+    "unit": "加里奥",
+    "star": 2
+   },
+   {
+    "unit": "卢锡安",
+    "star": 2
+   },
+   {
+    "unit": "布隆",
+    "star": 2
+   },
+   {
+    "unit": "梅尔",
+    "star": 2
+   },
+   {
+    "unit": "悠米",
+    "star": 2
+   },
+   {
+    "unit": "史密奇",
+    "star": 1
+   }
+  ],
+  "bench": [
+   {
+    "unit": "卢锡安",
+    "star": 1
+   },
+   {
+    "unit": "安妮",
+    "star": 1
+   }
+  ],
+  "shop": [
+   "永恩",
+   "卡蜜尔",
+   "德莱文",
+   "阿萝拉",
+   "辛德拉"
+  ],
+  "augments": [
+   "光明无赖",
+   "电火花",
+   "成吨的属性！"
+  ],
+  "item_components": [
+   "拳套",
+   "无用大棒"
+  ]
+ },
+ "expect": {}
+}

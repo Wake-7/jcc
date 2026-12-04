@@ -1,0 +1,56 @@
+{
+ "id": "draft_01_2-1",
+ "source": "草稿（tools/make_case_drafts.py 按 OP.GG【离子火花 金克丝】2-1 的常见棋子随机生成）：请按实战修改局面，填写 expect 后移到 validation/cases/",
+ "state": {
+  "set": 19,
+  "stage": "2-1",
+  "level": 4,
+  "xp": 1,
+  "gold": 10,
+  "hp": 78,
+  "streak": 4,
+  "board": [
+   {
+    "unit": "伊莉丝",
+    "star": 1
+   },
+   {
+    "unit": "芸阿娜",
+    "star": 1
+   },
+   {
+    "unit": "安妮",
+    "star": 1
+   },
+   {
+    "unit": "拉克丝",
+    "star": 1
+   }
+  ],
+  "bench": [
+   {
+    "unit": "伊莉丝",
+    "star": 1
+   }
+  ],
+  "shop": [
+   "莉莉娅",
+   "佛耶戈",
+   "莉莉娅",
+   "阿木木",
+   "古拉加斯"
+  ],
+  "augments": [],
+  "item_components": [
+   "拳套",
+   "女神之泪",
+   "反曲之弓"
+  ]
+ },
+ "expect": {},
+ "augment_choices": [
+  "举高点，提伯斯！我看不到舞台",
+  "窃贼帮派",
+  "1个霸符，2个霸符"
+ ]
+}

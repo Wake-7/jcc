@@ -1,0 +1,72 @@
+{
+ "id": "draft_34_5-1",
+ "source": "草稿（tools/make_case_drafts.py 按 OP.GG【离子火花 金克丝】5-1 的常见棋子随机生成）：请按实战修改局面，填写 expect 后移到 validation/cases/",
+ "state": {
+  "set": 19,
+  "stage": "5-1",
+  "level": 9,
+  "xp": 8,
+  "gold": 31,
+  "hp": 22,
+  "streak": 2,
+  "board": [
+   {
+    "unit": "金克丝",
+    "star": 2,
+    "items": [
+     "鬼索的狂暴之刃"
+    ]
+   },
+   {
+    "unit": "安妮",
+    "star": 2
+   },
+   {
+    "unit": "伊莉丝",
+    "star": 2
+   },
+   {
+    "unit": "格温",
+    "star": 2
+   },
+   {
+    "unit": "提伯斯",
+    "star": 2
+   },
+   {
+    "unit": "希瓦娜",
+    "star": 2
+   },
+   {
+    "unit": "阿萝拉",
+    "star": 2
+   },
+   {
+    "unit": "蕾欧娜",
+    "star": 2
+   },
+   {
+    "unit": "厄运小姐",
+    "star": 1
+   }
+  ],
+  "bench": [],
+  "shop": [
+   "卡莎",
+   "雷克顿",
+   "梅尔",
+   "奎桑提",
+   "盖伦"
+  ],
+  "augments": [
+   "寄灭绝于偶像",
+   "C位的觉悟",
+   "砍价高手"
+  ],
+  "item_components": [
+   "巨人腰带",
+   "锁子甲"
+  ]
+ },
+ "expect": {}
+}

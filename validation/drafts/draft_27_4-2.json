@@ -1,0 +1,83 @@
+{
+ "id": "draft_27_4-2",
+ "source": "草稿（tools/make_case_drafts.py 按 OP.GG【五杀乐队 凯尔】4-2 的常见棋子随机生成）：请按实战修改局面，填写 expect 后移到 validation/cases/",
+ "state": {
+  "set": 19,
+  "stage": "4-2",
+  "level": 8,
+  "xp": 8,
+  "gold": 32,
+  "hp": 59,
+  "streak": 0,
+  "board": [
+   {
+    "unit": "凯尔",
+    "star": 2,
+    "items": [
+     "鬼索的狂暴之刃",
+     "珠光护手"
+    ]
+   },
+   {
+    "unit": "奥拉夫",
+    "star": 2
+   },
+   {
+    "unit": "卡尔萨斯",
+    "star": 2
+   },
+   {
+    "unit": "佛耶戈",
+    "star": 2
+   },
+   {
+    "unit": "莫德凯撒",
+    "star": 1
+   },
+   {
+    "unit": "纳尔",
+    "star": 2
+   },
+   {
+    "unit": "斯维因",
+    "star": 2
+   },
+   {
+    "unit": "洛克",
+    "star": 1
+   }
+  ],
+  "bench": [
+   {
+    "unit": "奥拉夫",
+    "star": 1
+   },
+   {
+    "unit": "凯尔",
+    "star": 1
+   }
+  ],
+  "shop": [
+   "梅尔",
+   "贝蕾亚",
+   "布隆",
+   "奎桑提",
+   "赛娜"
+  ],
+  "augments": [
+   "法杖溢流",
+   "幸运手套+"
+  ],
+  "item_components": [
+   "女神之泪",
+   "锁子甲",
+   "拳套"
+  ]
+ },
+ "expect": {},
+ "augment_choices": [
+  "更要命的战刃",
+  "节外生枝+",
+  "拥抱 II"
+ ]
+}

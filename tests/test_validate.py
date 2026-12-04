@@ -35,3 +35,23 @@ def test_baseline_answers_scored_with_same_checks():
     assert ok == {"阵容": True, "升级": False, "D 牌": False, "要买 阿萝拉": True, "不卖 阿萝拉": False}
     text = prompt(case)
     assert "4-1" in text and "阿萝拉" in text and '"keep_gold"' in text
+
+
+def test_drafts_load_in_engine():
+    import importlib.util
+    import random
+    from pathlib import Path
+
+    from jcc.knowledge import load_knowledge
+
+    spec = importlib.util.spec_from_file_location("drafts", Path("tools/make_case_drafts.py"))
+    m = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(m)
+    kn = load_knowledge(19)
+    rng = random.Random(1)
+    for i, st in enumerate(["2-1", "3-2", "4-2", "5-1"]):
+        d = m.draft(kn, rng, i, st)
+        assert d and d["expect"] == {} and d["state"]["stage"] == st
+        r = run_case(d)
+        assert r.error is None
+        assert ("augment_choices" in d) == (st in m.AUGMENT_ROUNDS)

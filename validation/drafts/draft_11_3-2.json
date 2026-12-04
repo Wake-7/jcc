@@ -1,0 +1,70 @@
+{
+ "id": "draft_11_3-2",
+ "source": "草稿（tools/make_case_drafts.py 按 OP.GG【护卫 烈娜塔·戈拉斯克】3-2 的常见棋子随机生成）：请按实战修改局面，填写 expect 后移到 validation/cases/",
+ "state": {
+  "set": 19,
+  "stage": "3-2",
+  "level": 6,
+  "xp": 8,
+  "gold": 46,
+  "hp": 54,
+  "streak": -4,
+  "board": [
+   {
+    "unit": "内瑟斯",
+    "star": 3
+   },
+   {
+    "unit": "烈娜塔·戈拉斯克",
+    "star": 3
+   },
+   {
+    "unit": "贾克斯",
+    "star": 3
+   },
+   {
+    "unit": "奎桑提",
+    "star": 2
+   },
+   {
+    "unit": "莉莉娅",
+    "star": 2
+   },
+   {
+    "unit": "蕾欧娜",
+    "star": 1
+   }
+  ],
+  "bench": [
+   {
+    "unit": "蕾欧娜",
+    "star": 1
+   },
+   {
+    "unit": "奎桑提",
+    "star": 1
+   }
+  ],
+  "shop": [
+   "韦鲁斯",
+   "贝蕾亚",
+   "卡特琳娜",
+   "塔里克",
+   "安妮"
+  ],
+  "augments": [
+   "暴击符文+"
+  ],
+  "item_components": [
+   "无用大棒",
+   "反曲之弓",
+   "负极斗篷"
+  ]
+ },
+ "expect": {},
+ "augment_choices": [
+  "弈子空投",
+  "在剧院中永生",
+  "星界赐福 III"
+ ]
+}

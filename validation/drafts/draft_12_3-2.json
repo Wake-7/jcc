@@ -1,0 +1,61 @@
+{
+ "id": "draft_12_3-2",
+ "source": "草稿（tools/make_case_drafts.py 按 OP.GG【K/DA 德莱文/卡莎】3-2 的常见棋子随机生成）：请按实战修改局面，填写 expect 后移到 validation/cases/",
+ "state": {
+  "set": 19,
+  "stage": "3-2",
+  "level": 6,
+  "xp": 0,
+  "gold": 31,
+  "hp": 69,
+  "streak": 2,
+  "board": [
+   {
+    "unit": "莎弥拉",
+    "star": 1
+   },
+   {
+    "unit": "德莱文",
+    "star": 1
+   },
+   {
+    "unit": "莉莉娅",
+    "star": 2
+   },
+   {
+    "unit": "古拉加斯",
+    "star": 1
+   },
+   {
+    "unit": "卡莎",
+    "star": 1
+   },
+   {
+    "unit": "布隆",
+    "star": 1
+   }
+  ],
+  "bench": [],
+  "shop": [
+   "希瓦娜",
+   "内瑟斯",
+   "瑟提",
+   "韦鲁斯",
+   "古拉加斯"
+  ],
+  "augments": [
+   "摇滚恶魔之冕"
+  ],
+  "item_components": [
+   "巨人腰带",
+   "反曲之弓",
+   "拳套"
+  ]
+ },
+ "expect": {},
+ "augment_choices": [
+  "剑之工匠 II",
+  "高级贷款",
+  "不侦察，不变阵"
+ ]
+}
