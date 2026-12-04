@@ -103,3 +103,11 @@ def test_next_playbook_step_hint():
     # 3-2 存钱回合也要告诉玩家接下来做什么
     _, plan = advise(load("3-2"))
     assert any(a.kind == "note" and a.text.startswith("接下来：") for a in plan.actions)
+
+
+def test_late_complete_board_does_not_pivot():
+    # 6-2 已经 10 级、国风霞成型（霞 2 星）：不转阵容；已达成的目标成型概率为 100%
+    _, plan = advise(GameState.load("examples/state_6-2_lv10.json", SD))
+    assert "霞" in plan.option.name
+    assert plan.option.goals[0].p == 1.0
+    assert not any("速 9 要扛到后期" in label for label, _ in plan.option.adjustments)

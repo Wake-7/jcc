@@ -22,12 +22,14 @@ from .common import poisson_at_least, project_gold, stage_index, stage_name
 AD_COMPONENTS = {"DA_Component_BFSword", "DA_Component_RecurveBow", "DA_Component_SparringGloves"}
 AP_COMPONENTS = {"DA_Component_NeedlesslyLargeRod", "DA_Component_TearOfTheGoddess"}
 # 转阵容的代价：现有棋子和目标阵容不重合时，场面变弱、多掉血。
-# 按阶段加权（2 阶段不算，3 阶段一半，4 阶段起全算），完全不重合时最多 +SWITCH_COST 名。
+# 按阶段加权（2 阶段不算，3 阶段一半，4 阶段全算，之后越晚越贵：剩下的回合少、血少、钱要用来补强），
+# 完全不重合时 4 阶段 +SWITCH_COST 名。
 SWITCH_COST = 0.8
 # OP.GG 成型率的缩放。Riot KR 排位回测（docs/backtest.md）里实测成型率平均比 OP.GG 低约 0.26（样本段位较低），
 # 先保持 1.0（按 OP.GG），由验证题库扫描决定是否下调。
 REACH_SCALE = 1.0
-SWITCH_WEIGHT = {2: 0.0, 3: 0.5}
+SWITCH_WEIGHT = {2: 0.0, 3: 0.5, 4: 1.0, 5: 1.5}
+SWITCH_WEIGHT_LATE = 2.0  # 6 阶段起
 
 # 各打法的"成型回合"：低费追三星 4-1 前后，6 级追三星和速 8 在 4-2 前后，7 级追三星和速 9 在 5-1 前后
 DEADLINE = {"fast8": "4-2", "fast9": "5-1", "fast10": "5-3"}
@@ -187,7 +189,9 @@ def _reach_probability(sd: SetData, state: GameState, option: CompOption, fallba
     if base is not None:
         base *= REACH_SCALE
     for g, p, r in zip(option.goals, ours, ref):
-        if base is None or r < 0.05:
+        if g.have >= g.want:
+            g.p = 1.0  # 已经达成
+        elif base is None or r < 0.05:
             g.p = p
         else:
             ratio = min(2.0, max(0.1, p / r))
@@ -260,11 +264,12 @@ def evaluate(kn: Knowledge, pbs: Playbooks | None, state: GameState, min_games: 
 
         # 血量：速 9 / 速 10 要扛到后期，血量低时不利
         from .common import hp_danger
-        if style in ("fast9", "fast10") and (hp_danger(state.stage, state.hp) or state.hp < 60 and stage_index(state.stage) >= stage_index("3-1")):
+        top_level = 9 if style == "fast9" else 10
+        if style in ("fast9", "fast10") and state.level < top_level and (hp_danger(state.stage, state.hp) or state.hp < 60 and stage_index(state.stage) >= stage_index("3-1")):
             opt.adjustments.append((f"血量 {state.hp}，速 {style[-1] if style == 'fast9' else '10'} 要扛到后期", 0.3))
 
         # 阵容延续度：自己现有的棋子里有多少属于这套阵容
-        w = SWITCH_WEIGHT.get(int(state.stage.split("-")[0]), 1.0)
+        w = SWITCH_WEIGHT.get(int(state.stage.split("-")[0]), SWITCH_WEIGHT_LATE)
         if w > 0:
             comp_keys = [u.key for u in card.units]
             owned = {u.key for u in state.my_units()}

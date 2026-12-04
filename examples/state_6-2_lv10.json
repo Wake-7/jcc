@@ -1,0 +1,5 @@
+{"set":19,"stage":"6-2","level":10,"xp":0,"gold":90,"hp":40,
+ "board":[{"unit":"霞","star":2,"items":["无尽之刃","朔极之矛","最后的轻语"]},{"unit":"孙悟空","star":2,"items":["石像鬼石板甲"]},
+  {"unit":"迦娜","star":2},{"unit":"李青","star":1,"items":["异兽绘卷"]},{"unit":"蒙多医生","star":1},{"unit":"厄运小姐","star":1},
+  {"unit":"蕾欧娜","star":2},{"unit":"拉露恩","star":2},{"unit":"奎桑提","star":2},{"unit":"阿狸","star":1}],
+ "bench":[],"shop":["李青","厄运小姐","安妮","盖伦","布隆"],"augments":[],"item_components":[]}
