@@ -72,6 +72,8 @@ def _effective_at(step: Step, opt: CompOption) -> int | None:
 
 
 def _complete(sd: SetData, state: GameState, step: Step) -> bool:
+    if step.rolls and step.by:
+        return stage_index(state.stage) > stage_index(step.by)  # 固定次数的刷新（解锁任务）过了期限就算过去了
     if step.do == "level":
         return bool(step.level) and state.level >= step.level
     if step.do in ("roll", "slow_roll"):
@@ -123,7 +125,7 @@ def _next_step(sd: SetData, state: GameState, opt: CompOption, active: list[Step
         return None
     now = stage_index(state.stage)
     for s in pb.steps:
-        if s in active or s.condition or (s.phase == "early" and now >= stage_index("3-1")) or _complete(sd, state, s):
+        if s in active or (s.phase == "early" and now >= stage_index("3-1")) or _complete(sd, state, s):
             continue
         at = _effective_at(s, opt)
         if at is not None and at <= now and _after_ok(sd, state, s):
@@ -205,6 +207,20 @@ def _decide_roll(sd: SetData, state: GameState, opt: CompOption, level: int, gol
     """返回 D 牌后的预期金币。gold 不含买商店里目标棋子的钱（D 牌计算会自己买），goal_buy_cost 是这部分花费。"""
     now = stage_index(state.stage)
     danger = hp_danger(state.stage, state.hp)
+    fixed = next((s for s in steps if s.do == "roll" and s.rolls), None)
+    if fixed is not None:
+        # 固定刷新次数（如"2 阶段选秀前 D 4 次解锁萨勒芬妮"）：不是为了找牌，按次数刷
+        cost = fixed.rolls * sd.rules["reroll_cost"]
+        steps = [s for s in steps if s is not fixed]
+        if fixed.condition:
+            plan.add("note", f"剧本：{fixed.describe(sd)}", quote=fixed.quote)
+        elif gold - goal_buy_cost >= cost:
+            plan.add("roll", f"刷新 {fixed.rolls} 次", f"剧本：{fixed.describe(sd)}，花 {cost} 金币（为了解锁任务，不是找牌）",
+                     fixed.quote)
+            gold -= cost
+        else:
+            plan.add("note", f"{fixed.by or '近期'} 之前要刷新 {fixed.rolls} 次，留出 {cost} 金币", f"剧本：{fixed.describe(sd)}",
+                     fixed.quote)
     step = next((s for s in steps if s.do in ("roll", "slow_roll", "no_roll", "save")), None)
     if step is not None and step.do in ("roll", "slow_roll"):
         need = step.level or (opt.roll_level if opt.style != "reroll" else None)
@@ -293,11 +309,12 @@ def _decide_shop(sd: SetData, state: GameState, opt: CompOption, plan: TurnPlan)
     on_board = {u.key for u in state.board}
     off_meta = _off_meta(state, opt)
     gold = state.gold
+    bought_now: dict[str, int] = {}
     for key in state.shop:
         if not key:
             continue
         c = sd.champions[key]
-        have = state.owned_copies(sd, key)
+        have = state.owned_copies(sd, key) + bought_now.get(key, 0)
         reason = None
         enough = key in want_star and have >= sd.star_copies(want_star[key])
         if enough and key not in late:
@@ -316,6 +333,7 @@ def _decide_shop(sd: SetData, state: GameState, opt: CompOption, plan: TurnPlan)
             reason = "场上棋子再买一张就升星（保持现有阵容）"
         if reason and gold >= c.cost:
             gold -= c.cost
+            bought_now[key] = bought_now.get(key, 0) + 1
             plan.add("buy", f"买 {c.display}", f"{reason}（已有 {have} 张）")
     keep = comp_units | late | (on_board if off_meta else set())
     bench_full = len(state.bench) >= BENCH_SLOTS

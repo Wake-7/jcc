@@ -69,10 +69,10 @@ class Step:
         verb = ACTIONS[self.do]
         if self.do == "level":
             parts.append(f"升到 {self.level} 级" if self.level else "继续升人口")
+        elif self.rolls:
+            parts.append(f"刷新 {self.rolls} 次")
         else:
             parts.append(f"{self.level} 级{verb}" if self.level else verb)
-        if self.rolls:
-            parts.append(f"{self.rolls} 次")
         if self.keep_gold is not None:
             parts.append(f"保留 {self.keep_gold} 金币")
         if self.until:
@@ -80,9 +80,9 @@ class Step:
             parts.append("直到 " + joiner.join(g.text(sd) for g in self.until))
         if self.board_star:
             parts.append(f"直到全员 {self.board_star} 星")
-        if self.by:
-            parts.append(f"（{self.by} 之前）")
         s = "，".join(parts)
+        if self.by:
+            s += f"（{self.by} 之前）"
         if self.condition:
             s += f"［条件：{self.condition}］"
         return s

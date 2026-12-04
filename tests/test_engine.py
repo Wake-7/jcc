@@ -119,3 +119,13 @@ def test_off_meta_late_board_keeps_units():
     assert any(a.kind == "note" and "现有阵容" in a.text for a in plan.actions)
     assert any(a.kind == "buy" and "蔚" in a.text for a in plan.actions)
     assert not any(a.kind == "sell" and "蔚" in a.text for a in plan.actions)
+
+
+def test_fixed_count_roll_for_unlock():
+    # K/DA 剧本：2 阶段选秀前刷新 4 次解锁萨勒芬妮 —— 按次数刷新，不做找牌的 D 牌计算
+    d = {"set": 19, "stage": "2-1", "level": 4, "gold": 20, "hp": 90,
+         "board": [{"unit": "妮蔻", "star": 2}, "古拉加斯", "阿卡丽(K/DA)"], "shop": ["妮蔻"]}
+    _, plan = advise(GameState.from_dict(d, SD), comp="K/DA 妮蔻")
+    roll = [a for a in plan.actions if a.kind == "roll"]
+    assert roll and roll[0].text == "刷新 4 次"
+    assert not any("下回合再大 D" in a.text for a in plan.actions)
