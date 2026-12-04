@@ -265,7 +265,12 @@ def _decide_roll(sd: SetData, state: GameState, opt: CompOption, level: int, gol
                  f"现在只有 {gold - goal_buy_cost} 金币可用，追到 {names} 的概率只有 {res.p_all * 100:.0f}%", quote)
         return gold - goal_buy_cost
     names = "、".join(f"{sd.champions[t.key].display}{_star_of(sd, t.want)}星" for t in targets)
-    if danger and res.p_all < 0.15:
+    if stop > 0 and res.p_all < 0.15 and not danger:
+        # 慢 D 本来就要分几轮追：说这一轮能买到几张，而不是"这一轮全部追到"的概率
+        got = "、".join(f"{sd.champions[t.key].display} {c:.1f} 张" for t, c in zip(targets, res.expected_copies))
+        detail = (f"{why}：只花超过 {stop} 金币的部分，这一轮预计刷新 {res.expected_rolls:.1f} 次，买到 {got}；"
+                  f"{names} 要多轮慢 D 才能追齐")
+    elif danger and res.p_all < 0.15:
         # 血量危险时 D 牌主要是给场上其他棋子升星、补强保血，目标星级这轮多半追不到：说清楚预期
         got = "、".join(f"{sd.champions[t.key].display} {c:.1f} 张" for t, c in zip(targets, res.expected_copies))
         detail = (f"{why}：主要给场上其他棋子升星、补强；{names} 这轮追到的概率只有 {res.p_all * 100:.0f}%，"
