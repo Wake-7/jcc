@@ -15,7 +15,7 @@ from ..playbook import Step
 from ..rolldown import Target, rolldown
 from ..shop import ShopModel
 from ..state import GameState
-from .common import hp_danger, stage_index
+from .common import hp_danger, stage_index, stage_name
 from .target import CompOption
 
 GRADE_VALUE = {"OP": 4.0, "S": 3.0, "A": 2.0, "B": 1.0, "C": 0.0, "D": -1.0}
@@ -114,6 +114,22 @@ def _active_steps(sd: SetData, state: GameState, opt: CompOption, plan: "TurnPla
                 break
         out.append(s)
     return out
+
+
+def _next_step(sd: SetData, state: GameState, opt: CompOption, active: list[Step]) -> tuple[Step, int | None] | None:
+    """剧本里还没到时间的下一个步骤（用于提示"接下来"）。"""
+    pb = opt.playbook
+    if pb is None:
+        return None
+    now = stage_index(state.stage)
+    for s in pb.steps:
+        if s in active or s.condition or (s.phase == "early" and now >= stage_index("3-1")) or _complete(sd, state, s):
+            continue
+        at = _effective_at(s, opt)
+        if at is not None and at <= now and _after_ok(sd, state, s):
+            continue
+        return s, at
+    return None
 
 
 def _timeline_level(opt: CompOption, now: int) -> int | None:
@@ -424,6 +440,13 @@ def plan_turn(kn: Knowledge, state: GameState, opt: CompOption, augment_choices:
     _decide_roll(sd, state, opt, level, state.gold - spent - sum(sd.champions[k].cost for k in bought), steps, plan,
                  goal_cost)
     _decide_items(sd, kn, state, opt, plan)
+    nxt = _next_step(sd, state, opt, steps)
+    if nxt:
+        step, at = nxt
+        # 剧本写了回合的，describe() 里已经带着回合
+        when = f"{stage_name(at)} " if not step.at and at is not None and at > stage_index(state.stage) else ""
+        plan.add("note", f"接下来：{when}{step.describe(sd)}", "剧本的下一步" + ("（回合按统计时间线估计）" if not step.at and at is not None else ""),
+                 step.quote)
     if opt.playbook and stage_index(state.stage) < stage_index("3-1"):
         e = opt.playbook.early
         bits = [{"win": "尽量连胜", "lose": "可以连败存钱", "any": "连胜连败都行"}[e["streak"]]]

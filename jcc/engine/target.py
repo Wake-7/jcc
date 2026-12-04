@@ -7,6 +7,8 @@
 
 from __future__ import annotations
 
+import re
+
 from dataclasses import dataclass, field
 
 from ..data import SetData
@@ -252,7 +254,8 @@ def evaluate(kn: Knowledge, pbs: Playbooks | None, state: GameState, min_games: 
         for g in opt.goals:
             c = sd.champions[g.key]
             if c.unlockable and g.key not in state.unlocked_keys():
-                cond = "；".join(c.unlock_condition)[:40]
+                # 解锁条件只有英文原文（OP.GG），完整显示，不截断
+                cond = "；".join(re.sub(r"^Unlock level: (\d+)$", r"\1 级起可解锁", x) for x in c.unlock_condition)
                 opt.adjustments.append((f"{c.display}需要解锁（{cond}）", 0.2))
 
         # 血量：速 9 / 速 10 要扛到后期，血量低时不利

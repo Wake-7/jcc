@@ -97,3 +97,9 @@ def test_hero_augment_not_picked_for_other_comp():
     aug = [a for a in plan.actions if a.kind == "augment"]
     assert aug and "救生员值班中" not in aug[0].text
     assert "阿萝拉" in plan.option.name
+
+
+def test_next_playbook_step_hint():
+    # 3-2 存钱回合也要告诉玩家接下来做什么
+    _, plan = advise(load("3-2"))
+    assert any(a.kind == "note" and a.text.startswith("接下来：") for a in plan.actions)
