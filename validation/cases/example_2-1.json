@@ -1,0 +1,9 @@
+{
+  "id": "example_2-1",
+  "source": "示例（和 tests/test_engine.py 的期望一致），待专家确认",
+  "state_file": "examples/state_2-1.json",
+  "expect": {
+    "augment": "救生员值班中",
+    "carry": "雷克顿"
+  }
+}

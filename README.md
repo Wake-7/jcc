@@ -94,6 +94,12 @@ python -m jcc advise examples/state_2-1.json
 python -m jcc unit 阿萝拉
 ```
 
+验证题库（真实局面 + 专家答案，检查引擎并校准经验参数）见 [docs/validation.md](docs/validation.md)：
+
+```bash
+python -m jcc validate
+```
+
 ```bash
 python -m jcc advise examples/state_4-1.json --quotes
 ```

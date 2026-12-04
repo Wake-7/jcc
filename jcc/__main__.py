@@ -8,6 +8,7 @@
     python -m jcc comp "迅击鼓手 雷克顿"
     python -m jcc augment 法师之环
     python -m jcc unit 阿萝拉
+    python -m jcc validate
     python -m jcc playbooks
     python -m jcc playbook 雷克顿专属强化
     python -m jcc advise examples/state_3-2.json
@@ -332,6 +333,36 @@ def cmd_unit(args) -> None:
             print(f"  {name}：{d['n']} 次，平均名次 {d['avg']:.2f}，差 {d['delta']:+.2f}（收缩后 {shrunk:+.2f}）")
 
 
+def cmd_validate(args) -> None:
+    from pathlib import Path
+
+    from .validate import CASES_DIR, load_cases, run_all, score, sweep
+
+    cases = load_cases(Path(args.dir) if args.dir else CASES_DIR)
+    if not cases:
+        sys.exit("没有题目：在 validation/cases/ 下放 JSON（格式见 docs/validation.md）")
+    if args.sweep:
+        grid = {}
+        for spec in args.sweep:
+            name, vals = spec.split("=", 1)
+            grid[name] = [float(v) for v in vals.split(",")]
+        print(f"{len(cases)} 题，参数组合 {len(list(__import__('itertools').product(*grid.values())))} 个：")
+        for combo, sc in sweep(cases, grid):
+            print(f"  {sc * 100:5.1f}%  " + "  ".join(f"{k}={v:g}" for k, v in combo.items()))
+        return
+    results = run_all(cases)
+    for r in results:
+        if r.error:
+            print(f"✗ {r.id}：题目出错 {r.error}")
+            continue
+        mark = "✓" if r.passed == len(r.checks) else "✗"
+        print(f"{mark} {r.id}：{r.passed}/{len(r.checks)}")
+        for c in r.checks:
+            if not c.ok or args.verbose:
+                print(f"    {'通过' if c.ok else '不符'} {c.name}：期望 {c.want}，引擎 {c.got}")
+    print(f"\n加权得分 {score(results) * 100:.1f}%（{len(results)} 题）")
+
+
 def main(argv: list[str] | None = None) -> None:
     ap = argparse.ArgumentParser(prog="python -m jcc", description="金铲铲 AI 工具（S19）")
     ap.add_argument("--set", type=int, default=19)
@@ -375,6 +406,12 @@ def main(argv: list[str] | None = None) -> None:
     p.add_argument("--min", type=int, default=30, help="装备至少出现多少次")
     p.add_argument("--top", type=int, default=12)
     p.set_defaults(func=cmd_unit)
+
+    p = sub.add_parser("validate", help="用验证题库（专家答案）检查引擎，或扫描经验参数")
+    p.add_argument("--dir", help="题目目录，默认 validation/cases")
+    p.add_argument("--sweep", action="append", help="参数=值1,值2,…，可重复，例如 target.SWITCH_COST=0.4,0.8")
+    p.add_argument("-v", "--verbose", action="store_true", help="通过的检查项也列出")
+    p.set_defaults(func=cmd_validate)
 
     p = sub.add_parser("playbooks", help="运营剧本列表（攻略抽取）")
     p.set_defaults(func=cmd_playbooks)
