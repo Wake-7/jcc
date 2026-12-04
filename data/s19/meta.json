@@ -1,0 +1,15 @@
+{
+ "set": 19,
+ "version": "19.1b",
+ "source": {
+  "en": "https://op.gg/tft/game-guide/champions",
+  "zh": "https://op.gg/zh-cn/tft/game-guide/champions"
+ },
+ "fetched_at": "2026-12-04T15:40:17+00:00",
+ "counts": {
+  "champions": 94,
+  "traits": 50,
+  "items": 175,
+  "augments": 345
+ }
+}

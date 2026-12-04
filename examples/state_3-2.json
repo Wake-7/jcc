@@ -1,0 +1,29 @@
+{
+ "set": 19,
+ "stage": "3-2",
+ "level": 6,
+ "xp": 4,
+ "gold": 52,
+ "hp": 58,
+ "streak": -3,
+ "board": [
+  {"unit": "安妮", "star": 2},
+  {"unit": "伊泽瑞尔", "star": 1},
+  {"unit": "卡特琳娜", "star": 2},
+  {"unit": "布隆", "star": 1},
+  {"unit": "内瑟斯", "star": 2},
+  {"unit": "德莱文", "star": 1}
+ ],
+ "bench": [
+  {"unit": "安妮", "star": 1},
+  {"unit": "伊泽瑞尔", "star": 1}
+ ],
+ "shop": ["安妮", "佐伊", "卢锡安", null, "凯南"],
+ "augments": [],
+ "item_components": [],
+ "unlocked": [],
+ "opponents": [
+  {"name": "对手1", "units": [{"unit": "安妮", "star": 1}, {"unit": "伊泽瑞尔", "star": 2}]},
+  {"name": "对手2", "units": [{"unit": "安妮", "star": 2}, {"unit": "拉克丝", "star": 2}]}
+ ]
+}

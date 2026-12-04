@@ -1,0 +1,1917 @@
+[
+ {
+  "key": "DA_AdaptiveHelm",
+  "name_en": "Adaptive Helm",
+  "name_zh": "适应性头盔",
+  "category": "core",
+  "recipe": [
+   "DA_Component_TearOfTheGoddess",
+   "DA_Component_NegatronCloak"
+  ],
+  "trait": null,
+  "description_en": "Gain an additional 15% Mana from all sources. The wearer gains an additional bonus based on their Role:\n\nTanks and Fighters: Gain 30 Armor and Magic Resistance.\n\nOther Roles: Gain 10% Attack Damage and Ability Power.",
+  "description_zh": "从所有来源中获得额外的15%法力值。携带者获得基于其角色定位的一个额外加成：\n\n坦克和战士：获得30护甲和魔法抗性。\n\n其它角色定位：获得10%物理加成和法术加成。"
+ },
+ {
+  "key": "DA_AdaptiveHelm_Radiant",
+  "name_en": "Radiant Adaptive Helm",
+  "name_zh": "光明版适应性头盔",
+  "category": "radiant",
+  "recipe": [],
+  "trait": null,
+  "description_en": "Gain an additional 30% Mana from all sources. The wearer gains an additional bonus based on their Role:\n\nTanks and Fighters: Gain 80 Armor and Magic Resistance.\n\nOther Roles: Gain 35% Attack Damage and Ability Power.",
+  "description_zh": "从所有来源中获得额外的30%法力值。携带者获得基于其角色定位的一个额外加成：\n\n坦克和战士：获得80护甲和魔法抗性。\n\n其它角色定位：获得35%物理加成和法术加成。"
+ },
+ {
+  "key": "DA_Arcanist19_Emblem",
+  "name_en": "Arcanist Emblem",
+  "name_zh": "法师纹章",
+  "category": "emblem",
+  "recipe": [
+   "DA_Component_FryingPan",
+   "DA_Component_NeedlesslyLargeRod"
+  ],
+  "trait": "DA_Arcanist19",
+  "description_en": "The holder gains the Arcanist trait.\n\nGain 10 Mana on kill.",
+  "description_zh": "携带者获得【法师】羁绊。\n\n在击杀时获得10法力值。"
+ },
+ {
+  "key": "DA_ArchangelsStaff",
+  "name_en": "Archangel's Staff",
+  "name_zh": "大天使之杖",
+  "category": "core",
+  "recipe": [
+   "DA_Component_NeedlesslyLargeRod",
+   "DA_Component_TearOfTheGoddess"
+  ],
+  "trait": null,
+  "description_en": "Gain 20% Ability Power every 5 seconds in combat.",
+  "description_zh": "在战斗期间，每5秒获得20%法术加成。"
+ },
+ {
+  "key": "DA_ArchangelsStaffRadiant",
+  "name_en": "Radiant Archangel's Staff",
+  "name_zh": "光明版大天使之杖",
+  "category": "radiant",
+  "recipe": [],
+  "trait": null,
+  "description_en": "Gain 40% Ability Power every 5 seconds in combat.",
+  "description_zh": "在战斗期间，每5秒获得40%法术加成。"
+ },
+ {
+  "key": "DA_Artifact_AegisOfDawn",
+  "name_en": "Aegis of Dawn",
+  "name_zh": "黎明圣盾",
+  "category": "artifact",
+  "recipe": [],
+  "trait": null,
+  "description_en": "Every 2.5 seconds, steal 3 Armor from enemies within 1-hex and heal ? of the holder's Armor.\n\nIf Aegis of Dusk is also equipped, trigger this item's effect every 1.25 seconds instead.\n\nHealing increases based on Stage.",
+  "description_zh": "每2.5秒，从1格内的敌人处偷取3护甲，并治疗相当于携带者?护甲值的生命值。\n\n如果还携带了【黄昏圣盾】，则转而每1.25秒触发这件装备的效果。\n\n治疗效果基于阶段提升。"
+ },
+ {
+  "key": "DA_Artifact_AegisOfDusk",
+  "name_en": "Aegis of Dusk",
+  "name_zh": "黄昏圣盾",
+  "category": "artifact",
+  "recipe": [],
+  "trait": null,
+  "description_en": "Every 2.5 seconds, steal 3 Magic Resist from enemies within 1-hex and deal 18% of the holder's Magic Resist as magic damage.\n\nIf Aegis of Dawn is also equipped, trigger this item's effect every 1.25 seconds instead.\n\nDamage increases based on Stage.",
+  "description_zh": "每2.5秒，从1格内的敌人处偷取3魔抗，并造成相当于携带者18%魔抗值的魔法伤害。\n\n如果还携带了【黎明圣盾】，则转而每1.25秒触发这件装备的效果。\n\n造成的伤害基于阶段提升。"
+ },
+ {
+  "key": "DA_Artifact_BlightingJewel",
+  "name_en": "Blighting Jewel",
+  "name_zh": "枯萎珠宝",
+  "category": "artifact",
+  "recipe": [],
+  "trait": null,
+  "description_en": "Dealing magic damage reduces the target’s Magic Resist by 3. If their Magic Resist is 0, grant the holder 2 Mana instead.\n\nDamage over time effects can only trigger on each enemy once every 0.5 seconds.",
+  "description_zh": "造成魔法伤害时会将目标的魔法抗性削减3。如果目标的魔法抗性是0，则转而为携带者提供2法力值。\n\n持续伤害每0.5秒仅能在每个敌人身上触发1次该效果。"
+ },
+ {
+  "key": "DA_Artifact_CappaJuice",
+  "name_en": "Cappa Juice",
+  "name_zh": "帽子饮品",
+  "category": "artifact",
+  "recipe": [],
+  "trait": null,
+  "description_en": "The holder dons a Hat on each takedown. The holder gains 1% Attack Damage and Ability Power per Hat. On death lose 20% of all Hats.\n\nCurrent Hats: ?",
+  "description_zh": "携带者在每次参与击杀后戴上1顶帽子。携带者从每顶帽子中获得1%物理加成和法术加成。阵亡时，失去20%总帽子数。\n\n当前帽子数：?"
+ },
+ {
+  "key": "DA_Artifact_Dawncore",
+  "name_en": "Dawncore",
+  "name_zh": "黎明核心",
+  "category": "artifact",
+  "recipe": [],
+  "trait": null,
+  "description_en": "The holder's Abilities cost 10 less Mana to cast. Subsequent casts make the Ability cost 5% less, to a minimum of 15.",
+  "description_zh": "携带者施放技能所消耗的法力值降低10。后续每次施放技能时，会使所消耗的法力值降低5%，直至最小值15。"
+ },
+ {
+  "key": "DA_Artifact_DeathsDefiance",
+  "name_en": "Death's Defiance",
+  "name_zh": "死亡蔑视",
+  "category": "artifact",
+  "recipe": [],
+  "trait": null,
+  "description_en": "50% of the damage the holder receives is instead dealt over 4 seconds as non-lethal damage.\n\nUnique - only 1 per champion",
+  "description_zh": "携带者受到伤害的50%会转而在4秒内作为非致命伤害逐渐承受。\n\n唯一 - 每个弈子仅可装备1件"
+ },
+ {
+  "key": "DA_Artifact_EternalPact",
+  "name_en": "Eternal Pact",
+  "name_zh": "永恒契约",
+  "category": "artifact",
+  "recipe": [],
+  "trait": null,
+  "description_en": "Once per combat, bind to the highest Max Health allied champion. If they die, gain 10 Mana regen and 40% Ability Power.\n\nWhen the ally uses their ability, gain 10 Mana. Every 6 seconds, shield the ally for 200% of the holder's Ability Power.",
+  "description_zh": "每场战斗仅触发1次：绑定最大生命值最高的那个己方弈子。如果该友军阵亡，则获得10法力回复和40%法术加成。\n\n当该友军使用其技能时，则获得10法力值。每6秒，为该友军提供相当于携带者200%法术加成的护盾值。"
+ },
+ {
+  "key": "DA_Artifact_Fishbones",
+  "name_en": "Fishbones",
+  "name_zh": "鱼骨头",
+  "category": "artifact",
+  "recipe": [],
+  "trait": null,
+  "description_en": "The holder's attacks target random enemies. Gain +2 Attack Range.",
+  "description_zh": "携带者的攻击会瞄准随机的敌人。获得+2攻击距离。"
+ },
+ {
+  "key": "DA_Artifact_ForbiddenIdol",
+  "name_en": "Forbidden Idol",
+  "name_zh": "禁忌雕像",
+  "category": "artifact",
+  "recipe": [],
+  "trait": null,
+  "description_en": "Shields have 40% of their value converted to max Health instead.",
+  "description_zh": "护盾效果会将其40%的护盾值转化为最大生命值作为替代。"
+ },
+ {
+  "key": "DA_Artifact_GamblersBlade",
+  "name_en": "Gambler's Blade",
+  "name_zh": "投机者之刃",
+  "category": "artifact",
+  "recipe": [],
+  "trait": null,
+  "description_en": "Grant 1% bonus Attack Speed per gold in your bank (up to 30 gold).\n\nEach attack has a 6% chance to drop 1 gold.\n\nGold generated this game: ? %i:goldCoins%\n\nUnique - only 1 per champion",
+  "description_zh": "获得1%x你金币存款的额外攻击速度（在30金币时达到最大值）。\n\n每次攻击有6%几率掉落1金币。\n\n本局游戏已生成金币：? %i:goldCoins%\n\n唯一 - 每位英雄仅可装备1件"
+ },
+ {
+  "key": "DA_Artifact_GoldCollector",
+  "name_en": "Gold Collector",
+  "name_zh": "金币收集者",
+  "category": "artifact",
+  "recipe": [],
+  "trait": null,
+  "description_en": "Attacks and Abilities execute enemies below 12% of their maximum Health. Executions on champions have a 33% chance to drop 1 gold.\n\nGold collected: ? %i:goldCoins%\n\nUnique - only 1 per champion",
+  "description_zh": "攻击和技能会处决生命值低于最大生命值12%的目标。处决有33%几率掉落1金币。\n\n已收集的金币：? %i:goldCoins%\n\n唯一 - 每个弈子仅可装备1件"
+ },
+ {
+  "key": "DA_Artifact_HellfireHatchet",
+  "name_en": "Hellfire Hatchet",
+  "name_zh": "恶火小斧",
+  "category": "artifact",
+  "recipe": [],
+  "trait": null,
+  "description_en": "Attacks deal 3% of the holder's max Health as bonus physical damage. For every 1% missing Health, gain 1.5% Attack Speed.",
+  "description_zh": "攻击造成相当于携带者最大生命值3%的额外物理伤害。每损失1%生命值，获得1.5%攻击速度。"
+ },
+ {
+  "key": "DA_Artifact_HorizonFocus",
+  "name_en": "Horizon Focus",
+  "name_zh": "视界专注",
+  "category": "artifact",
+  "recipe": [],
+  "trait": null,
+  "description_en": "Stunning an enemy causes lightning to strike them, dealing 30% of their max Health as magic damage.",
+  "description_zh": "将一名敌人眩晕时会引发闪电对其进行打击，造成相当于其30%最大生命值的魔法伤害。"
+ },
+ {
+  "key": "DA_Artifact_Hullcrusher",
+  "name_en": "Hullcrusher",
+  "name_zh": "碎舰者",
+  "category": "artifact",
+  "recipe": [],
+  "trait": null,
+  "description_en": "Combat Start: If there are no adjacent allies, gain 500 Health, 15% Attack Damage, and 15% Ability Power.",
+  "description_zh": "战斗开始时：如果邻格内没有友军，获得500生命值、15%物理加成和15%法术加成。"
+ },
+ {
+  "key": "DA_Artifact_InfinityForce",
+  "name_en": "Infinity Force",
+  "name_zh": "三相之力",
+  "category": "artifact",
+  "recipe": [],
+  "trait": null,
+  "description_en": "Tons of EVERYTHING!",
+  "description_zh": "成吨的一切！"
+ },
+ {
+  "key": "DA_Artifact_LichBane",
+  "name_en": "Lich Bane",
+  "name_zh": "巫妖之祸",
+  "category": "artifact",
+  "recipe": [],
+  "trait": null,
+  "description_en": "The holder’s first attack after each Ability cast deals ? bonus magic damage.\n\nDamage increases based on Stage.",
+  "description_zh": "携带者在每次技能施放后的第一次攻击造成?额外魔法伤害。\n\n这个伤害基于阶段数提升。"
+ },
+ {
+  "key": "DA_Artifact_LightshieldCrest",
+  "name_en": "Lightshield Crest",
+  "name_zh": "光盾徽章",
+  "category": "artifact",
+  "recipe": [],
+  "trait": null,
+  "description_en": "Every 3 seconds, Shield the lowest percent Health ally for 70% of the holder’s combined Armor and Magic Resist for 5 seconds.\n\nOn death, grant this Shield to all allies.",
+  "description_zh": "每3秒，为生命值百分比最低的友军提供持续5秒的护盾，护盾值相当于携带者70%的护甲与魔法抗性总和。\n\n阵亡时，为所有友军提供该护盾。"
+ },
+ {
+  "key": "DA_Artifact_LudensTempest",
+  "name_en": "Luden's Tempest",
+  "name_zh": "卢登的激荡",
+  "category": "artifact",
+  "recipe": [],
+  "trait": null,
+  "description_en": "100% of overkill damage plus 130 is dealt as magic damage to the two enemies nearest the target.",
+  "description_zh": "在击杀目标时，会对与目标相距最近的两个敌人造成魔法伤害，伤害值为过量伤害的100%外加130。"
+ },
+ {
+  "key": "DA_Artifact_Manazane",
+  "name_en": "Manazane",
+  "name_zh": "魔蕴",
+  "category": "artifact",
+  "recipe": [],
+  "trait": null,
+  "description_en": "After casting the first time in combat, gain 110 Mana over 5 seconds.",
+  "description_zh": "在战斗中首次施放技能后，在5秒内持续回复共110法力值。"
+ },
+ {
+  "key": "DA_Artifact_Mittens",
+  "name_en": "Mittens",
+  "name_zh": "连指手套",
+  "category": "artifact",
+  "recipe": [],
+  "trait": null,
+  "description_en": "Shrinks the holder, granting them increased movement speed and immunity to Slow, Burn, and Wound.\n\nSlow: Reduces Attack Speed.\nBurn: Deals a percent of the target’s max Health as true damage every second.\nWound: Reduces healing received.",
+  "description_zh": "将携带者缩小，为其提供移动速度提升并免疫缓速、灼烧、以及重伤。\n\n缓速：降低攻击速度。\n灼烧：每秒造成目标一部分最大生命值的真实伤害。\n重伤：降低受到的治疗效果。"
+ },
+ {
+  "key": "DA_Artifact_MogulsMail",
+  "name_en": "Mogul's Mail",
+  "name_zh": "大亨之铠",
+  "category": "artifact",
+  "recipe": [],
+  "trait": null,
+  "description_en": "Grants 1 Armor, 1 Magic Resist, and 3 Health when taking damage, stacking up to 35 times.\n\nAt full stacks, grant %i:goldCoins% 1 gold and continue gaining %i:goldCoins% 1 gold every 11 seconds.\n\nGold generated this game: ?\n\nUnique - only 1 per champion",
+  "description_zh": "在承受伤害时提供1护甲、1魔抗和3生命值，这个效果至多叠加至35次。\n\n在满层时，提供%i:goldCoins%1金币并且每11秒继续提供%i:goldCoins%1金币。\n\n这局游戏已生成的金币：?\n\n唯一 - 每位弈子仅可装备1件"
+ },
+ {
+  "key": "DA_Artifact_NavoriFlickerblade",
+  "name_en": "Flickerblades",
+  "name_zh": "纳沃利烁刃",
+  "category": "artifact",
+  "recipe": [],
+  "trait": null,
+  "description_en": "Attacks grant 4% stacking Attack Speed. Every 3 attacks also grant 2% Attack Damage and 2% Ability Power.",
+  "description_zh": "攻击提供4%可叠加的攻击速度。每3次攻击还会提供2%物理加成和2%法术加成。"
+ },
+ {
+  "key": "DA_Artifact_RapidFireCannon",
+  "name_en": "Rapid Firecannon",
+  "name_zh": "疾射火炮",
+  "category": "artifact",
+  "recipe": [],
+  "trait": null,
+  "description_en": "Gain +1 Attack Range, increased by 1 whenever the holder kills an enemy.",
+  "description_zh": "获得+1攻击距离，并且这个距离会在携带者每击败一个敌人时提升1。"
+ },
+ {
+  "key": "DA_Artifact_SeekersArmguard",
+  "name_en": "Seeker's Armguard",
+  "name_zh": "探索者的护臂",
+  "category": "artifact",
+  "recipe": [],
+  "trait": null,
+  "description_en": "Takedowns increase the holder’s Armor, Magic Resist, and Ability Power by 20.",
+  "description_zh": "参与击杀后会使携带者的护甲、魔抗和法术加成提升20。"
+ },
+ {
+  "key": "DA_Artifact_SilvermereDawn",
+  "name_en": "Silvermere Dawn",
+  "name_zh": "密银黎明",
+  "category": "artifact",
+  "recipe": [],
+  "trait": null,
+  "description_en": "Grants immunity to Stuns and the holder's attacks Stun the target for 0.8 seconds.\n\nThe holder’s Attack Speed is locked at 0.5.",
+  "description_zh": "为携带者提供免疫晕眩，并且携带者的攻击可以使目标晕眩0.8秒。\n\n携带者的攻击速度被锁定在0.5。"
+ },
+ {
+  "key": "DA_Artifact_StatikkShiv",
+  "name_en": "Statikk Shiv",
+  "name_zh": "斯塔缇克电刃",
+  "category": "artifact",
+  "recipe": [],
+  "trait": null,
+  "description_en": "Every 3rd attack deals 15 + 35% of the holder's Ability Power as additional magic damage to 6 enemies.",
+  "description_zh": "每第3次攻击对6名敌人造成15+携带者35%法术加成的额外魔法伤害。"
+ },
+ {
+  "key": "DA_Artifact_TheIndomitable",
+  "name_en": "The Indomitable",
+  "name_zh": "顽强不屈",
+  "category": "artifact",
+  "recipe": [],
+  "trait": null,
+  "description_en": "The holder's Move Speed is drastically reduced.\n\nGain 15% max Health, become unstoppable, and pull the current target into melee range.",
+  "description_zh": "携带者的移动速度大幅降低。\n\n获得15%最大生命值、不可阻挡效果，并将当前目标拉到近战距离。"
+ },
+ {
+  "key": "DA_Artifact_TitanicHydra",
+  "name_en": "Titanic Hydra",
+  "name_zh": "巨型九头蛇",
+  "category": "artifact",
+  "recipe": [],
+  "trait": null,
+  "description_en": "Attacks deal 2% of the holder's max Health plus 4% of their Attack Damage as bonus physical damage to the target and adjacent enemies.",
+  "description_zh": "攻击对目标和邻格敌人造成相当于携带者最大生命值2%外加4%物理加成的额外物理伤害。"
+ },
+ {
+  "key": "DA_Artifact_VoidGauntlet",
+  "name_en": "Void Gauntlet",
+  "name_zh": "虚空护手",
+  "category": "artifact",
+  "recipe": [],
+  "trait": null,
+  "description_en": "Store 30% max Health plus 2.5% more every second. On death, unleash the stored Health as magic damage split between enemies within 4 hexes.\n\nUnique - only 1 per champion",
+  "description_zh": "储存30%最大生命值且每秒再额外储存2.5%。阵亡时，释放相当于已储存生命值的魔法伤害，由4格内的敌人均摊。\n\n唯一 - 每个弈子仅可装备1件"
+ },
+ {
+  "key": "DA_Artifact_WitsEnd",
+  "name_en": "Wit's End",
+  "name_zh": "智慧末刃",
+  "category": "artifact",
+  "recipe": [],
+  "trait": null,
+  "description_en": "Attacks deal ? bonus magic damage.\nHeals the holder for 25% of all magic damage dealt.\n\nDamage increases based on Stage.",
+  "description_zh": "攻击造成?额外魔法伤害。\n治疗携带者，数额为造成所有魔法伤害的25%。\n\n此伤害基于阶段提升。"
+ },
+ {
+  "key": "DA_Artifact_ZhonyasParadox",
+  "name_en": "Zhonya's Paradox",
+  "name_zh": "中娅悖论",
+  "category": "artifact",
+  "recipe": [],
+  "trait": null,
+  "description_en": "Once per combat at 40% Health, become invulnerable, unstoppable, and untargetable for 3 seconds.\n\nUnique - only 1 per champion",
+  "description_zh": "每场战斗仅触发1次：在40%生命值时，携带者获得持续3秒的免疫伤害、不可阻挡和不可被选取效果。\n\n唯一 - 每个弈子仅可装备1件"
+ },
+ {
+  "key": "DA_Bard19_UniqueItem",
+  "name_en": "Bard's Horn of the Traveler",
+  "name_zh": "巴德的旅者号角",
+  "category": "misc",
+  "recipe": [],
+  "trait": null,
+  "description_en": "Change Bard’s Ability to one that summons meeps which you can sell for XP. This Ability costs 130 more Mana to cast.\n\nOnly Bard can hold this item. Bench Bard to remove it! Temporarily breaks in rounds vs monsters and after casting in overtime.",
+  "description_zh": "将【巴德】的技能替换为一个召唤木灵的技能，你可以出售这些木灵来获取经验值。施放该技能需额外消耗130法力值。\n\n只能由【巴德】携带该装备。将【巴德】移至备战席，即可移除该装备！在超时状态施放后，或在野怪对战回合中，会暂时中断"
+ },
+ {
+  "key": "DA_Bloodthirster",
+  "name_en": "Bloodthirster",
+  "name_zh": "饮血剑",
+  "category": "core",
+  "recipe": [
+   "DA_Component_BFSword",
+   "DA_Component_NegatronCloak"
+  ],
+  "trait": null,
+  "description_en": "Once per combat at 60% Health, gain a 25% max Health Shield. After this effect triggers gain 15% Omnivamp for the rest of combat.",
+  "description_zh": "每场战斗仅触发1次：在60%生命值时，获得相当于25%最大生命值的护盾值。在该效果触发后，获得15%全能吸血，持续至战斗结束。"
+ },
+ {
+  "key": "DA_BloodthirsterRadiant",
+  "name_en": "Radiant Bloodthirster",
+  "name_zh": "光明版饮血剑",
+  "category": "radiant",
+  "recipe": [],
+  "trait": null,
+  "description_en": "Once per combat at 60% Health, gain a 50% max Health Shield. After this effect triggers gain 30% Omnivamp for the rest of combat.",
+  "description_zh": "每场战斗仅触发1次：在60%生命值时，获得相当于50%最大生命值的护盾值。在该效果触发后，获得30%全能吸血，持续至战斗结束。"
+ },
+ {
+  "key": "DA_BlueBuff",
+  "name_en": "Blue Buff",
+  "name_zh": "蓝霸符",
+  "category": "core",
+  "recipe": [
+   "DA_Component_TearOfTheGoddess",
+   "DA_Component_TearOfTheGoddess"
+  ],
+  "trait": null,
+  "description_en": "Combat Start: Gain 10 Mana.",
+  "description_zh": "战斗开始时：获得10法力值。"
+ },
+ {
+  "key": "DA_BlueBuffRadiant",
+  "name_en": "Radiant Blue Buff",
+  "name_zh": "光明版蓝霸符",
+  "category": "radiant",
+  "recipe": [],
+  "trait": null,
+  "description_en": "Combat Start: Gain 20 Mana.",
+  "description_zh": "战斗开始时：获得20法力值。"
+ },
+ {
+  "key": "DA_Bodyguard19_Emblem",
+  "name_en": "Bodyguard Emblem",
+  "name_zh": "护卫纹章",
+  "category": "emblem",
+  "recipe": [
+   "DA_Component_FryingPan",
+   "DA_Component_ChainVest"
+  ],
+  "trait": "DA_Bodyguard19",
+  "description_en": "The holder gains the Bodyguard trait.\n\nGain Attack Damage equal to 20% of total Armor and Ability Power equal to 20% of total Magic Resist.",
+  "description_zh": "携带者获得【护卫】羁绊。\n\n获得相当于20%总护甲的物理加成和相当于20%总魔法抗性的法术加成。"
+ },
+ {
+  "key": "DA_BrambleVest",
+  "name_en": "Bramble Vest",
+  "name_zh": "棘刺背心",
+  "category": "core",
+  "recipe": [
+   "DA_Component_ChainVest",
+   "DA_Component_ChainVest"
+  ],
+  "trait": null,
+  "description_en": "Gain 6% max Health.\n\nTake 5% reduced damage from attacks. When struck by any attack, deal 100 magic damage to all adjacent enemies.\n\nCooldown: 2 seconds",
+  "description_zh": "获得6%最大生命值。\n\n减免来自攻击的5%伤害。在被任一攻击命中时，对邻格所有敌人造成100魔法伤害。\n\n冷却时间：2秒"
+ },
+ {
+  "key": "DA_BrambleVestRadiant",
+  "name_en": "Radiant Bramble Vest",
+  "name_zh": "光明版棘刺背心",
+  "category": "radiant",
+  "recipe": [],
+  "trait": null,
+  "description_en": "Gain 12% max Health.\n\nTake 10% reduced damage from attacks. When struck by any attack, deal 200 magic damage to all adjacent enemies.\n\nCooldown: 2 seconds",
+  "description_zh": "获得12%最大生命值。\n\n使来自攻击的伤害降低10%。在被任一攻击命中时，对邻格所有敌人造成200魔法伤害。\n\n冷却时间：2秒"
+ },
+ {
+  "key": "DA_ChaliceOfPower",
+  "name_en": "Chalice of Power",
+  "name_zh": "能量圣杯",
+  "category": "support",
+  "recipe": [],
+  "trait": null,
+  "description_en": "Grant 25% Ability Power and 1 Mana Regen to the holder and allies within 2 hexes in the same row.",
+  "description_zh": "提供25%法术加成和1法力回复给携带者和同一排2格内的友军。"
+ },
+ {
+  "key": "DA_Choreographer19_Emblem",
+  "name_en": "Choreographer Emblem",
+  "name_zh": "编舞师纹章",
+  "category": "emblem",
+  "recipe": [],
+  "trait": "DA_Choreographer19",
+  "description_en": "The holder gains the Choreographer trait and an additional bonus based on if they're placed in the front 2 rows or back 2 rows.\n\nFront: 25% increased healing and shielding.\n\nBack: 20% Attack Speed and additional movement speed.\n\nElusive - Cannot be crafted.",
+  "description_zh": "携带者获得【编舞师】羁绊，并根据其位于前2排还是后2排获得额外加成。\n\n前排：提升25%治疗量和护盾值。\n\n后排：20%攻击速度和额外移动速度。\n\n难以捉摸 - 无法被打造。"
+ },
+ {
+  "key": "DA_Component_BFSword",
+  "name_en": "B.F. Sword",
+  "name_zh": "暴风大剑",
+  "category": "component",
+  "recipe": [],
+  "trait": null,
+  "description_en": "%i:scaleAD% +10% Attack Damage",
+  "description_zh": "%i:scaleAD% +10%物理加成"
+ },
+ {
+  "key": "DA_Component_ChainVest",
+  "name_en": "Chain Vest",
+  "name_zh": "锁子甲",
+  "category": "component",
+  "recipe": [],
+  "trait": null,
+  "description_en": "%i:scaleArmor% +20 Armor",
+  "description_zh": "%i:scaleArmor% +20护甲"
+ },
+ {
+  "key": "DA_Component_FryingPan",
+  "name_en": "Frying Pan",
+  "name_zh": "金锅锅",
+  "category": "component",
+  "recipe": [],
+  "trait": null,
+  "description_en": "...why else would it be here?",
+  "description_zh": ".……不然它怎么会在这里？"
+ },
+ {
+  "key": "DA_Component_GiantsBelt",
+  "name_en": "Giant's Belt",
+  "name_zh": "巨人腰带",
+  "category": "component",
+  "recipe": [],
+  "trait": null,
+  "description_en": "%i:scaleHealth% +150 Health",
+  "description_zh": "%i:scaleHealth% +150生命值"
+ },
+ {
+  "key": "DA_Component_NeedlesslyLargeRod",
+  "name_en": "Needlessly Large Rod",
+  "name_zh": "无用大棒",
+  "category": "component",
+  "recipe": [],
+  "trait": null,
+  "description_en": "%i:scaleAP% +10% Ability Power",
+  "description_zh": "%i:scaleAP% +10%法术加成"
+ },
+ {
+  "key": "DA_Component_NegatronCloak",
+  "name_en": "Negatron Cloak",
+  "name_zh": "负极斗篷",
+  "category": "component",
+  "recipe": [],
+  "trait": null,
+  "description_en": "%i:scaleMR% +20 Magic Resist",
+  "description_zh": "%i:scaleMR% +20魔抗"
+ },
+ {
+  "key": "DA_Component_RecurveBow",
+  "name_en": "Recurve Bow",
+  "name_zh": "反曲之弓",
+  "category": "component",
+  "recipe": [],
+  "trait": null,
+  "description_en": "%i:scaleAS% +10% Attack Speed",
+  "description_zh": "%i:scaleAS%+10%攻击速度"
+ },
+ {
+  "key": "DA_Component_SparringGloves",
+  "name_en": "Sparring Gloves",
+  "name_zh": "拳套",
+  "category": "component",
+  "recipe": [],
+  "trait": null,
+  "description_en": "%i:scaleCrit% +20% Critical Strike Chance",
+  "description_zh": "%i:scaleCrit%+20%暴击几率"
+ },
+ {
+  "key": "DA_Component_Spatula",
+  "name_en": "Spatula",
+  "name_zh": "金铲铲",
+  "category": "component",
+  "recipe": [],
+  "trait": null,
+  "description_en": "It must do something...",
+  "description_zh": "它必须做点什么..."
+ },
+ {
+  "key": "DA_Component_TearOfTheGoddess",
+  "name_en": "Tear Of The Goddess",
+  "name_zh": "女神之泪",
+  "category": "component",
+  "recipe": [],
+  "trait": null,
+  "description_en": "%i:scaleManaRegen% +1 Mana Regeneration",
+  "description_zh": "%i:scaleManaRegen% +1法力回复"
+ },
+ {
+  "key": "DA_Consumable_ChampionDuplicator",
+  "name_en": "Champion Duplicator",
+  "name_zh": "英雄复制器",
+  "category": "misc",
+  "recipe": [],
+  "trait": null,
+  "description_en": "Use on a champion to create a 1-star copy on your bench.\n\nConsumable - This item disappears when used.",
+  "description_zh": "用在一个弈子身上，即可生成一个该弈子的1星版本到你的备战区。\n\n消耗品 - 此物品会在使用后消失。"
+ },
+ {
+  "key": "DA_Consumable_GoldenItemRemover",
+  "name_en": "Golden Item Remover",
+  "name_zh": "金制装备拆卸器",
+  "category": "misc",
+  "recipe": [],
+  "trait": null,
+  "description_en": "Use on a champion to unequip all items as many times as you want. Converts all future Magnetic Removers to Reforgers.\n\nCannot be used on champions in combat. Does not disappear when used.",
+  "description_zh": "用在一个弈子身上，即可卸下其所有装备，次数不限。将所有未来的【装备拆卸器】转化为【装备重铸器】。\n\n无法在战斗时对弈子使用。使用后不会消失。"
+ },
+ {
+  "key": "DA_Consumable_ItemRemover",
+  "name_en": "Item Remover",
+  "name_zh": "装备拆卸器",
+  "category": "misc",
+  "recipe": [],
+  "trait": null,
+  "description_en": "Use on a champion to unequip all items.\n\nCannot be used on champions in combat.\nConsumable: This item disappears when used.",
+  "description_zh": "用在一个弈子身上即可取下其所有装备。\n\n无法在战斗时对弈子们使用。\n消耗品：此物品会在使用后消失。"
+ },
+ {
+  "key": "DA_Consumable_LesserChampionDuplicator",
+  "name_en": "Lesser Champion Duplicator",
+  "name_zh": "次级英雄复制器",
+  "category": "misc",
+  "recipe": [],
+  "trait": null,
+  "description_en": "Use on a 3-cost champion or less to create a 1-star copy on your bench.\n\nConsumable: This item disappears when used.",
+  "description_zh": "对一个3费或以下的弈子使用，即可生成一个该弈子的1星版本到你的备战区。\n\n消耗品：此物品会在使用后消失。"
+ },
+ {
+  "key": "DA_Crownguard",
+  "name_en": "Crownguard",
+  "name_zh": "冕卫",
+  "category": "core",
+  "recipe": [
+   "DA_Component_NeedlesslyLargeRod",
+   "DA_Component_ChainVest"
+  ],
+  "trait": null,
+  "description_en": "Combat start: Gain a 20% max Health Shield for 8 seconds.\n\nAll healing and shielding applied to the holder is increased by 25%.",
+  "description_zh": "战斗开始时：获得持续8秒的相当于20%最大生命值的护盾值。\n\n携带者获得的所有治疗量和护盾值提升25%。"
+ },
+ {
+  "key": "DA_CrownguardRadiant",
+  "name_en": "Prismatic Crownguard",
+  "name_zh": "棱彩版冕卫",
+  "category": "radiant",
+  "recipe": [],
+  "trait": null,
+  "description_en": "Combat start: Gain a 30% max Health Shield for 8 seconds.\n\nAll healing and shielding applied to the holder is increased by 50%.",
+  "description_zh": "战斗开始时：获得持续8秒的相当于30%最大生命值的护盾值。\n\n携带者获得的所有治疗量和护盾值提升50%。"
+ },
+ {
+  "key": "DA_Deathblade",
+  "name_en": "Deathblade",
+  "name_zh": "死亡之刃",
+  "category": "core",
+  "recipe": [
+   "DA_Component_BFSword",
+   "DA_Component_BFSword"
+  ],
+  "trait": null,
+  "description_en": "Gain 15% additional Attack Damage from all sources.?",
+  "description_zh": "从所有来源中获得15%额外物理加成。?"
+ },
+ {
+  "key": "DA_DeathbladeRadiant",
+  "name_en": "Radiant Deathblade",
+  "name_zh": "光明版死亡之刃",
+  "category": "radiant",
+  "recipe": [],
+  "trait": null,
+  "description_en": "Gain 30% additional Attack Damage from all sources.?",
+  "description_zh": "从所有来源中获得30%额外物理加成。?"
+ },
+ {
+  "key": "DA_DemonVision19_Emblem",
+  "name_en": "Rock Emblem",
+  "name_zh": "摇滚恶魔纹章",
+  "category": "emblem",
+  "recipe": [
+   "DA_Component_Spatula",
+   "DA_Component_SparringGloves"
+  ],
+  "trait": "DA_DemonVision19",
+  "description_en": "The holder gains the Rock trait.",
+  "description_zh": "携带者获得【摇滚恶魔】羁绊。"
+ },
+ {
+  "key": "DA_DragonsClaw",
+  "name_en": "Dragon's Claw",
+  "name_zh": "巨龙之爪",
+  "category": "core",
+  "recipe": [
+   "DA_Component_NegatronCloak",
+   "DA_Component_NegatronCloak"
+  ],
+  "trait": null,
+  "description_en": "Gain 6% max Health. Every 2 seconds, heal 2.5% max Health.",
+  "description_zh": "获得6%最大生命值。每2秒，回复2.5%最大生命值。"
+ },
+ {
+  "key": "DA_DragonsClawRadiant",
+  "name_en": "Radiant Dragon's Claw",
+  "name_zh": "光明版巨龙之爪",
+  "category": "radiant",
+  "recipe": [],
+  "trait": null,
+  "description_en": "Gain 28% max Health.\n\nEvery 2 seconds, heal 5% max Health.",
+  "description_zh": "获得28%最大生命值。\n\n每2秒，回复5%最大生命值。"
+ },
+ {
+  "key": "DA_EdgeOfNight",
+  "name_en": "Edge of Night",
+  "name_zh": "夜之锋刃",
+  "category": "core",
+  "recipe": [
+   "DA_Component_BFSword",
+   "DA_Component_ChainVest"
+  ],
+  "trait": null,
+  "description_en": "At 40% Health, briefly become untargetable, shed negative effects, and heal 15% missing health.",
+  "description_zh": "在40%生命值时，短暂变为不可被选取状态、摆脱负面效果并回复15%已损失生命值。"
+ },
+ {
+  "key": "DA_EdgeOfNightRadiant",
+  "name_en": "Radiant Edge of Night",
+  "name_zh": "光明版夜之锋刃",
+  "category": "radiant",
+  "recipe": [],
+  "trait": null,
+  "description_en": "At 40% Health, briefly become untargetable, shed negative effects, and heal all missing health.",
+  "description_zh": "在40%生命值时，短暂变为不可被选取状态、摆脱负面效果并治疗所有已损失生命值。"
+ },
+ {
+  "key": "DA_Evenshroud",
+  "name_en": "Evenshroud",
+  "name_zh": "薄暮法袍",
+  "category": "core",
+  "recipe": [
+   "DA_Component_NegatronCloak",
+   "DA_Component_GiantsBelt"
+  ],
+  "trait": null,
+  "description_en": "30% Sunder enemies within 2 hexes. Gain 15 Armor and Magic Resist for the first 15 seconds of combat.\n\nSunder: Reduce Armor",
+  "description_zh": "2格内的敌人们会被施加30%护甲击碎。在战斗的最初15秒获得15护甲和魔抗。\n\n护甲击碎：降低护甲值"
+ },
+ {
+  "key": "DA_EvenshroudRadiant",
+  "name_en": "Radiant Evenshroud",
+  "name_zh": "光明版薄暮法袍",
+  "category": "radiant",
+  "recipe": [],
+  "trait": null,
+  "description_en": "30% Sunder enemies within 3 hexes. Gain 50 Armor and Magic Resist for the first 20 seconds of combat.\n\nSunder: Reduce Armor",
+  "description_zh": "3格内的敌人们会被施加30%护甲击碎。在战斗的最初20秒获得50护甲和魔抗。\n\n护甲击碎：降低护甲值"
+ },
+ {
+  "key": "DA_Frontman19_Emblem",
+  "name_en": "Frontman Emblem",
+  "name_zh": "主唱纹章",
+  "category": "emblem",
+  "recipe": [
+   "DA_Component_FryingPan",
+   "DA_Component_GiantsBelt"
+  ],
+  "trait": "DA_Frontman19",
+  "description_en": "The holder gains the Frontman trait.\n\nEvery 5 seconds, the next attack deals 12% of the holder's max Health as magic damage.",
+  "description_zh": "携带者获得【主唱】羁绊。\n\n每过5秒，携带者的下次攻击会造成相当于其12%最大生命值的魔法伤害。"
+ },
+ {
+  "key": "DA_GargoyleStoneplate",
+  "name_en": "Gargoyle Stoneplate",
+  "name_zh": "石像鬼石板甲",
+  "category": "core",
+  "recipe": [
+   "DA_Component_ChainVest",
+   "DA_Component_NegatronCloak"
+  ],
+  "trait": null,
+  "description_en": "Gain 10 Armor and 10 Magic Resist for each enemy targeting the holder.",
+  "description_zh": "每有一个敌人以携带者为目标，携带者就会获得10护甲和10魔抗。"
+ },
+ {
+  "key": "DA_GargoyleStoneplate_Radiant",
+  "name_en": "Radiant Gargoyle Stoneplate",
+  "name_zh": "光明版石像鬼石板甲",
+  "category": "radiant",
+  "recipe": [],
+  "trait": null,
+  "description_en": "Gain 20 Armor and 20 Magic Resist for each enemy targeting the holder.",
+  "description_zh": "每有一个敌人以携带者为目标，携带者就会获得20护甲和20魔抗。"
+ },
+ {
+  "key": "DA_GiantSlayer",
+  "name_en": "Giant Slayer",
+  "name_zh": "巨人杀手",
+  "category": "core",
+  "recipe": [
+   "DA_Component_RecurveBow",
+   "DA_Component_BFSword"
+  ],
+  "trait": null,
+  "description_en": "Gain 15% additional Damage Amp against Tanks.",
+  "description_zh": "对抗坦克时获得15%额外伤害增幅。"
+ },
+ {
+  "key": "DA_GiantSlayer_Radiant",
+  "name_en": "Radiant Giant Slayer",
+  "name_zh": "光明版巨人杀手",
+  "category": "radiant",
+  "recipe": [],
+  "trait": null,
+  "description_en": "Gain 30% additional Damage Amp against Tanks.",
+  "description_zh": "对抗坦克时获得30%额外伤害增幅。"
+ },
+ {
+  "key": "DA_GlitterBomb19_Emblem",
+  "name_en": "Hyperpop Emblem",
+  "name_zh": "高能流行纹章",
+  "category": "emblem",
+  "recipe": [],
+  "trait": "DA_GlitterBomb19",
+  "description_en": "The holder gains the Hyperpop trait.\n\nElusive - Cannot be crafted.",
+  "description_zh": "携带者获得【高能流行】羁绊。\n\n难以捉摸 - 无法被打造。"
+ },
+ {
+  "key": "DA_GuinsoosRageblade",
+  "name_en": "Guinsoo's Rageblade",
+  "name_zh": "鬼索的狂暴之刃",
+  "category": "core",
+  "recipe": [
+   "DA_Component_RecurveBow",
+   "DA_Component_NeedlesslyLargeRod"
+  ],
+  "trait": null,
+  "description_en": "Gain 7% stacking Attack Speed every second.",
+  "description_zh": "每秒获得7%可叠加的攻击速度。"
+ },
+ {
+  "key": "DA_GuinsoosRagebladeRadiant",
+  "name_en": "Radiant Guinsoo's Rageblade",
+  "name_zh": "光明版鬼索的狂暴之刃",
+  "category": "radiant",
+  "recipe": [],
+  "trait": null,
+  "description_en": "Gain 16% stacking Attack Speed every second.",
+  "description_zh": "每秒获得16%可叠加的攻击速度。"
+ },
+ {
+  "key": "DA_HandOfJustice",
+  "name_en": "Hand Of Justice",
+  "name_zh": "正义之手",
+  "category": "core",
+  "recipe": [
+   "DA_Component_TearOfTheGoddess",
+   "DA_Component_SparringGloves"
+  ],
+  "trait": null,
+  "description_en": "Gain 2 effects:\n• 18% Attack Damage and 18% Ability Power.\n• 12% Omnivamp.\n\nWhile above 50% health, double the Attack Damage and Ability Power. While below 50% Health, double the Omnivamp.",
+  "description_zh": "获得2个效果：\n• 18%物理加成和18%法术加成。\n• 12%全能吸血。\n\n生命值高于50%时，物理加成和法术加成翻倍。生命值低于50%时，全能吸血翻倍。"
+ },
+ {
+  "key": "DA_HandOfJusticeRadiant",
+  "name_en": "Radiant Hand of Justice",
+  "name_zh": "光明版正义之手",
+  "category": "radiant",
+  "recipe": [],
+  "trait": null,
+  "description_en": "Gain 2 effects:\n• 35% Attack Damage and 35% Ability Power.\n• 25% Omnivamp.\n\nWhile above 50% health, double the Attack Damage and Ability Power. While below 50% Health, double the Omnivamp.",
+  "description_zh": "获得2个效果：\n• 35%物理加成和35%法术加成。\n• 25%全能吸血。\n\n生命值高于50%时，物理加成和法术加成翻倍。生命值低于50%时，全能吸血翻倍。"
+ },
+ {
+  "key": "DA_Heartsteel19_Emblem",
+  "name_en": "Heartsteel Emblem",
+  "name_zh": "心之钢纹章",
+  "category": "emblem",
+  "recipe": [
+   "DA_Component_Spatula",
+   "DA_Component_ChainVest"
+  ],
+  "trait": "DA_Heartsteel19",
+  "description_en": "The holder gains the Heartsteel trait.\n\nBias Effect: Gain 125% of every Heartsteel bonus.",
+  "description_zh": "携带者获得【心之钢】羁绊。\n\n【本命】效果：获得每种【心之钢】加成的125%。"
+ },
+ {
+  "key": "DA_Heartsteel19_PrismaticQuestItem",
+  "name_en": "Heartsteel Prismatic Quest",
+  "name_zh": "【心之钢】棱彩任务",
+  "category": "synergy",
+  "recipe": [],
+  "trait": null,
+  "description_en": "Help the Heartsteel members prepare for their next comeback!",
+  "description_zh": "帮助【心之钢】成员为他们的下一次回归做准备！"
+ },
+ {
+  "key": "DA_Heavenscale19_DangerousItem",
+  "name_en": "Scroll of The Beast",
+  "name_zh": "异兽绘卷",
+  "category": "synergy",
+  "recipe": [],
+  "trait": null,
+  "description_en": "Immediately gain XP equal to 20% of your Player Health (?? XP). The Beast Who Devours All Song looms over you for the rest of the game. If you lose 2 player combats in a row, The Beast consumes YOU!\n\nWhen you win player combat, gain 6 XP, increased to 250 at Level 10. Reach Level 11 by gaining 999 XP to enlighten The Beast and obtain Heavenly power.\n\nOnly Gu Feng champions can hold this item.",
+  "description_zh": "立刻获得相当于你20%玩家生命值的经验值(??经验值)。吞噬万曲之兽对你虎视眈眈，这份威压将笼罩至游戏结束。如果你连续输掉2场玩家对战，异兽会将你吞噬！\n\n当你赢得玩家对战时，获得6经验值，若你已到达10级则获得250经验值。通过获得999经验值到达11级后，你将开悟异兽，并羽化登仙。\n\n只能由【国风】弈子携带该装备。"
+ },
+ {
+  "key": "DA_Heavenscale19_HeavenlyPrayer",
+  "name_en": "Scroll of Heavenly Prayer",
+  "name_zh": "天祈绘卷",
+  "category": "synergy",
+  "recipe": [],
+  "trait": null,
+  "description_en": "Each round: equip 1 random recommended item.\n\nOnly Gu Feng champions can hold this item.",
+  "description_zh": "每回合：配备1件随机推荐装备。\n\n只能由【国风】弈子携带该装备。"
+ },
+ {
+  "key": "DA_HextechGunblade",
+  "name_en": "Hextech Gunblade",
+  "name_zh": "海克斯科技枪刃",
+  "category": "core",
+  "recipe": [
+   "DA_Component_BFSword",
+   "DA_Component_NeedlesslyLargeRod"
+  ],
+  "trait": null,
+  "description_en": "Heal the lowest percent Health ally for 20% of damage dealt.\n\nAlly Healing: ?",
+  "description_zh": "为生命值百分比最低的友军提供相当于造成伤害值20%的治疗。\n\n友军治疗：?"
+ },
+ {
+  "key": "DA_HextechGunbladeRadiant",
+  "name_en": "Radiant Hextech Gunblade",
+  "name_zh": "光明版海克斯科技枪刃",
+  "category": "radiant",
+  "recipe": [],
+  "trait": null,
+  "description_en": "Heal the lowest percent Health ally for 40% of damage dealt.\n\nAlly Healing: ?",
+  "description_zh": "为生命值百分比最低的友军提供相当于造成伤害40%的治疗。\n\n友军治疗：?"
+ },
+ {
+  "key": "DA_Hitmaker19_Emblem",
+  "name_en": "Hitmaker Emblem",
+  "name_zh": "音乐制作人纹章",
+  "category": "emblem",
+  "recipe": [
+   "DA_Component_FryingPan",
+   "DA_Component_BFSword"
+  ],
+  "trait": "DA_Hitmaker19",
+  "description_en": "The holder gains the Hitmaker trait.\n\nBecome an additional Big Shot.",
+  "description_zh": "携带者获得【音乐制作人】羁绊。\n\n变为1个额外的【金曲制作人】。"
+ },
+ {
+  "key": "DA_IllBeats19_Emblem",
+  "name_en": "IllBeats Emblem",
+  "name_zh": "大触打击乐纹章",
+  "category": "emblem",
+  "recipe": [
+   "DA_Component_Spatula",
+   "DA_Component_GiantsBelt"
+  ],
+  "trait": "DA_Illbeats19",
+  "description_en": "The holder gains the IllBeats trait.",
+  "description_zh": "携带者获得【大触打击乐】羁绊。"
+ },
+ {
+  "key": "DA_InfinityEdge",
+  "name_en": "Infinity Edge",
+  "name_zh": "无尽之刃",
+  "category": "core",
+  "recipe": [
+   "DA_Component_BFSword",
+   "DA_Component_SparringGloves"
+  ],
+  "trait": null,
+  "description_en": "Gain Precision.\n\nPrecision: Ability damage can critically strike. Extra Precision grants 10% Critical Strike Damage.",
+  "description_zh": "获得技能暴击。\n\n【技能暴击】：技能伤害可以造成暴击。额外的【技能暴击】提供10%暴击伤害。"
+ },
+ {
+  "key": "DA_InfinityEdgeRadiant",
+  "name_en": "Radiant Infinity Edge",
+  "name_zh": "光明版无尽之刃",
+  "category": "radiant",
+  "recipe": [],
+  "trait": null,
+  "description_en": "Gain Precision.\n\nPrecision: Ability damage can critically strike. Extra Precision grants 10% Critical Strike Damage.",
+  "description_zh": "获得技能暴击。\n\n【技能暴击】：技能伤害可以造成暴击。额外的【技能暴击】提供10%暴击伤害。"
+ },
+ {
+  "key": "DA_IonicSpark",
+  "name_en": "Ionic Spark",
+  "name_zh": "离子火花",
+  "category": "core",
+  "recipe": [
+   "DA_Component_NeedlesslyLargeRod",
+   "DA_Component_NegatronCloak"
+  ],
+  "trait": null,
+  "description_en": "30% Shred enemies within 2 hexes. When enemies cast an Ability, deal magic damage equal to 150% of the Mana spent.\n\nShred: Reduce Magic Resist",
+  "description_zh": "对2格内的敌人们施加30%魔抗击碎。在敌人施放一次技能时，对该敌人造成相当于其150%法力值消耗的魔法伤害。\n\n魔抗击碎：降低魔法抗性"
+ },
+ {
+  "key": "DA_IonicSpark19_Emblem",
+  "name_en": "Ionic Spark Emblem",
+  "name_zh": "离子火花纹章",
+  "category": "emblem",
+  "recipe": [
+   "DA_Component_Spatula",
+   "DA_Component_NegatronCloak"
+  ],
+  "trait": "DA_IonicSpark19",
+  "description_en": "The holder gains the Ionic Spark trait.",
+  "description_zh": "携带者获得【离子火花】羁绊。"
+ },
+ {
+  "key": "DA_IonicSpark19_GreaterEncore",
+  "name_en": "Encore",
+  "name_zh": "安可应援",
+  "category": "synergy",
+  "recipe": [],
+  "trait": null,
+  "description_en": "Use on an Ionic Spark champion to create a 1-star copy on your bench.\n\nConsumable: This item disappears when used.",
+  "description_zh": "用在一个【离子火花】弈子身上，即可生成1个该弈子的1星复制体到你的备战席。\n\n消耗品：这个物品会在使用后消失"
+ },
+ {
+  "key": "DA_IonicSpark19_LargeAPConsumable",
+  "name_en": "Large Hex Mix",
+  "name_zh": "大型海克斯组合",
+  "category": "synergy",
+  "recipe": [],
+  "trait": null,
+  "description_en": "Use on an Ionic Spark unit to give them 50% Ability Power.\n\nConsumable: This item disappears when used.",
+  "description_zh": "用在一个【离子火花】弈子身上，可为其提供50%法术加成。\n\n消耗品：这个物品会在使用后消失"
+ },
+ {
+  "key": "DA_IonicSpark19_LargeASConsumable",
+  "name_en": "Large Shark Chips",
+  "name_zh": "大型鲨鱼薯片",
+  "category": "synergy",
+  "recipe": [],
+  "trait": null,
+  "description_en": "Use on an Ionic Spark unit to give them 50% Attack Speed.\n\nConsumable: This item disappears when used.",
+  "description_zh": "用在一个【离子火花】弈子身上，可为其提供50%攻击速度。\n\n消耗品：这个物品会在使用后消失"
+ },
+ {
+  "key": "DA_IonicSpark19_LargeCritConsumable",
+  "name_en": "Large Purritos Bag",
+  "name_zh": "大型猫咪卷包",
+  "category": "synergy",
+  "recipe": [],
+  "trait": null,
+  "description_en": "Use on an Ionic Spark unit to give them 50% Critical Strike Chance.\n\nConsumable: This item disappears when used.",
+  "description_zh": "用在一个【离子火花】弈子身上，可为其提供50%暴击几率。\n\n消耗品：这个物品会在使用后消失"
+ },
+ {
+  "key": "DA_IonicSpark19_LargeHPConsumable",
+  "name_en": "Large SHREDDED Celery",
+  "name_zh": "大型芹菜碎粒",
+  "category": "synergy",
+  "recipe": [],
+  "trait": null,
+  "description_en": "Use on an Ionic Spark unit to give them 50% max Health.\n\nConsumable: This item disappears when used.",
+  "description_zh": "用在一个【离子火花】弈子身上，可为其提供50%最大生命值。\n\n消耗品：这个物品会在使用后消失"
+ },
+ {
+  "key": "DA_IonicSpark19_LesserEncore",
+  "name_en": "Small Encore",
+  "name_zh": "小型安可应援",
+  "category": "synergy",
+  "recipe": [],
+  "trait": null,
+  "description_en": "Use on a 3-cost or less Ionic Spark champion to create a 1-star copy on your bench.\n\nConsumable: This item disappears when used.",
+  "description_zh": "用在一个3费或以下的【离子火花】弈子身上，即可生成1个该弈子的1星复制体到你的备战席。\n\n消耗品：这个物品会在使用后消失"
+ },
+ {
+  "key": "DA_IonicSpark19_PrismaticQuestItem",
+  "name_en": "Ionic Spark Prismatic Quest",
+  "name_zh": "【离子火花】棱彩任务",
+  "category": "synergy",
+  "recipe": [],
+  "trait": null,
+  "description_en": "Become Ionic Spark's #1 fan!",
+  "description_zh": "成为离子火花的头号粉丝！"
+ },
+ {
+  "key": "DA_IonicSpark19_SmallADConsumable",
+  "name_en": "Fearless Charm",
+  "name_zh": "无畏护符",
+  "category": "synergy",
+  "recipe": [],
+  "trait": null,
+  "description_en": "Use on an Ionic Spark champion to give them 15% Attack Damage.\n\nConsumable: This item disappears when used.",
+  "description_zh": "用在一个【离子火花】弈子身上，可为其提供15%物理加成。\n\n消耗品：这个物品会在使用后消失"
+ },
+ {
+  "key": "DA_IonicSpark19_SmallAPConsumable",
+  "name_en": "Passion Charm",
+  "name_zh": "热情护符",
+  "category": "synergy",
+  "recipe": [],
+  "trait": null,
+  "description_en": "Use on an Ionic Spark champion to give them 15% Ability Power.\n\nConsumable: This item disappears when used.",
+  "description_zh": "用在一个【离子火花】弈子身上，可为其提供15%法术加成。\n\n消耗品：这个物品会在使用后消失"
+ },
+ {
+  "key": "DA_IonicSpark19_SmallASConsumable",
+  "name_en": "Energetic Charm",
+  "name_zh": "元气护符",
+  "category": "synergy",
+  "recipe": [],
+  "trait": null,
+  "description_en": "Use on an Ionic Spark champion to give them 12% Attack Speed.\n\nConsumable: This item disappears when used.",
+  "description_zh": "用在一个【离子火花】弈子身上，可为其提供12%攻击速度。\n\n消耗品：这个物品会在使用后消失"
+ },
+ {
+  "key": "DA_IonicSpark19_SmallCritConsumable",
+  "name_en": "Lucky Charm",
+  "name_zh": "幸运护符",
+  "category": "synergy",
+  "recipe": [],
+  "trait": null,
+  "description_en": "Use on an Ionic Spark champion to give them 10% Critical Strike Chance.\n\nConsumable: This item disappears when used.",
+  "description_zh": "用在一个【离子火花】弈子身上，可为其提供10%暴击几率。\n\n消耗品：这个物品会在使用后消失"
+ },
+ {
+  "key": "DA_IonicSpark19_SmallHPConsumable",
+  "name_en": "Joyous Charm",
+  "name_zh": "喜悦护符",
+  "category": "synergy",
+  "recipe": [],
+  "trait": null,
+  "description_en": "Use on an Ionic Spark champion to give them 15% max Health.\n\nConsumable: This item disappears when used.",
+  "description_zh": "用在一个【离子火花】弈子身上，可为其提供15%最大生命值。\n\n消耗品：这个物品会在使用后消失"
+ },
+ {
+  "key": "DA_IonicSparkRadiant",
+  "name_en": "Radiant Ionic Spark",
+  "name_zh": "光明版离子火花",
+  "category": "radiant",
+  "recipe": [],
+  "trait": null,
+  "description_en": "30% Shred enemies within 2 hexes. When enemies cast an Ability, deal magic damage equal to 300% of the Mana spent.\n\nShred: Reduce Magic Resist",
+  "description_zh": "对2格内的敌人们施加30%魔抗击碎。在敌人施放一次技能时，对该敌人造成相当于其300%法力值消耗的魔法伤害。\n\n魔抗击碎：降低魔法抗性"
+ },
+ {
+  "key": "DA_Item_Artifact_TalismanOfAscension",
+  "name_en": "Talisman of Ascension",
+  "name_zh": "飞升护符",
+  "category": "artifact",
+  "recipe": [],
+  "trait": null,
+  "description_en": "After 22 seconds gain 100% max Health, 12 Mana Regen, and 120% Damage Amp for the rest of combat.",
+  "description_zh": "在22秒后，获得100%最大生命值、12法力回复和120%伤害增幅，持续到战斗环节结束。"
+ },
+ {
+  "key": "DA_Jazz19_Emblem",
+  "name_en": "Jazz Emblem",
+  "name_zh": "爵士乐纹章",
+  "category": "emblem",
+  "recipe": [],
+  "trait": "DA_Jazz19",
+  "description_en": "The holder gains the Jazz trait.\n\nElusive - Cannot be crafted.",
+  "description_zh": "携带者获得【爵士乐】羁绊。\n\n难以捉摸 - 无法被打造。"
+ },
+ {
+  "key": "DA_JeweledGauntlet",
+  "name_en": "Jeweled Gauntlet",
+  "name_zh": "珠光护手",
+  "category": "core",
+  "recipe": [
+   "DA_Component_SparringGloves",
+   "DA_Component_NeedlesslyLargeRod"
+  ],
+  "trait": null,
+  "description_en": "Gain Precision.\n\nPrecision: Ability damage can critically strike. Extra Precision grants 10% Critical Strike Damage.",
+  "description_zh": "获得技能暴击。\n\n【技能暴击】：技能伤害可以造成暴击。额外的【技能暴击】提供10%暴击伤害。"
+ },
+ {
+  "key": "DA_JeweledGauntletRadiant",
+  "name_en": "Radiant Jeweled Gauntlet",
+  "name_zh": "光明版珠光护手",
+  "category": "radiant",
+  "recipe": [],
+  "trait": null,
+  "description_en": "Gain Precision.\n\nPrecision: Ability damage can critically strike. Extra Precision grants 10% Critical Strike Damage.",
+  "description_zh": "获得技能暴击。\n\n【技能暴击】：技能伤害可以造成暴击。额外的【技能暴击】提供10%暴击伤害。"
+ },
+ {
+  "key": "DA_Juggernaut19_Emblem",
+  "name_en": "Juggernaut Emblem",
+  "name_zh": "主宰纹章",
+  "category": "emblem",
+  "recipe": [],
+  "trait": "DA_Juggernaut19",
+  "description_en": "The holder gains the Juggernaut trait and becomes unstoppable.\n\nThey also gain 5% Damage Amp per 1,000 max Health.\n\nElusive - Cannot be crafted.",
+  "description_zh": "携带者获得【主宰】羁绊，以及不可阻挡效果。\n\n携带者每拥有1000最大生命值，就会获得5%伤害增幅。\n\n难以捉摸 - 无法被打造。"
+ },
+ {
+  "key": "DA_KDA19_Emblem",
+  "name_en": "K/DA Emblem",
+  "name_zh": "K/DA纹章",
+  "category": "emblem",
+  "recipe": [
+   "DA_Component_Spatula",
+   "DA_Component_NeedlesslyLargeRod"
+  ],
+  "trait": "DA_KDA19",
+  "description_en": "The holder gains the K/DA trait.",
+  "description_zh": "携带者获得【K/DA】羁绊。"
+ },
+ {
+  "key": "DA_KDA19_PrismaticQuestItem",
+  "name_en": "KDA Prismatic Quest",
+  "name_zh": "【KDA】棱彩任务",
+  "category": "synergy",
+  "recipe": [],
+  "trait": null,
+  "description_en": "Reach 21★ K/DA star levels!",
+  "description_zh": "【K/DA】总星级达到21★！"
+ },
+ {
+  "key": "DA_KrakensFury",
+  "name_en": "Kraken's Fury",
+  "name_zh": "海妖之怒",
+  "category": "core",
+  "recipe": [
+   "DA_Component_RecurveBow",
+   "DA_Component_NegatronCloak"
+  ],
+  "trait": null,
+  "description_en": "Attacks grant 3.5% stacking Attack Damage, up to 15 attacks. After 15 attacks, gain 15% Attack Speed.",
+  "description_zh": "每次攻击提供3.5%可叠加物理加成，最多叠加15次。攻击15次后，获得15%攻击速度。"
+ },
+ {
+  "key": "DA_KrakensFury_Radiant",
+  "name_en": "Radiant Kraken's Fury",
+  "name_zh": "光明版海妖之怒",
+  "category": "radiant",
+  "recipe": [],
+  "trait": null,
+  "description_en": "Attacks grant 7% stacking Attack Damage, up to 15 attacks. After 15 attacks, gain 30% Attack Speed.",
+  "description_zh": "每次普攻提供7%可叠加物理加成，最多叠加15次。攻击15次后，获得30%攻击速度。"
+ },
+ {
+  "key": "DA_LastWhisper",
+  "name_en": "Last Whisper",
+  "name_zh": "最后的轻语",
+  "category": "core",
+  "recipe": [
+   "DA_Component_RecurveBow",
+   "DA_Component_SparringGloves"
+  ],
+  "trait": null,
+  "description_en": "Attacks and Ability damage 30% Sunders the target for 3 seconds. This effect does not stack.\n\nSunder: Reduce Armor",
+  "description_zh": "普攻和技能伤害都会对目标施加持续3秒的30%护甲击碎。这个效果不会叠加。\n\n护甲击碎：降低护甲值"
+ },
+ {
+  "key": "DA_LastWhisperRadiant",
+  "name_en": "Radiant Last Whisper",
+  "name_zh": "光明版最后的轻语",
+  "category": "radiant",
+  "recipe": [],
+  "trait": null,
+  "description_en": "Attacks and Ability damage 30% Sunders the target for the rest of combat. This effect does not stack.\n\nSunder: Reduce Armor",
+  "description_zh": "攻击和技能伤害都会对目标施加持续至战斗环节结束的30%护甲击碎。这个效果不会叠加。\n\n护甲击碎：降低护甲值"
+ },
+ {
+  "key": "DA_LuckyItemChest",
+  "name_en": "Lucky Item Chest",
+  "name_zh": "幸运装备宝箱",
+  "category": "misc",
+  "recipe": [],
+  "trait": null,
+  "description_en": "Use on a champion to open an armory of items especially suited for them.\n\nThese items are based on the champion's recommended items.",
+  "description_zh": "用在一个弈子身上即可开启一个武器库，包含为其特别定制的装备。\n\n这些装备都是基于该弈子的推荐装备。"
+ },
+ {
+  "key": "DA_Manager19_Emblem",
+  "name_en": "Manager Emblem",
+  "name_zh": "经纪人纹章",
+  "category": "emblem",
+  "recipe": [],
+  "trait": "DA_Manager19",
+  "description_en": "The holder gains the Manager trait.\n\nOn cast, grant the ally in the Spotlight Hex 20% of Mana spent.\n\nElusive - Cannot be crafted.",
+  "description_zh": "携带者获得【经纪人】羁绊。\n\n在施放技能时，将携带者消耗法力值的20%提供给位于【聚光灯格】内的友军。\n\n难以捉摸 - 无法被打造。"
+ },
+ {
+  "key": "DA_MasterworkUpgrade",
+  "name_en": "Masterwork Upgrade",
+  "name_zh": "杰作升级",
+  "category": "misc",
+  "recipe": [],
+  "trait": null,
+  "description_en": "Use on a champion to choose a Radiant version of that champion's craftable completed items. Upgrade the item you choose to its Radiant equivalent and unequip it.",
+  "description_zh": "用在一个弈子上，即可选择该弈子身上可合成的成装的一个光明版。将你所选的装备升级为光明版，并将其卸下。"
+ },
+ {
+  "key": "DA_Morellonomicon",
+  "name_en": "Morellonomicon",
+  "name_zh": "莫雷洛秘典",
+  "category": "core",
+  "recipe": [
+   "DA_Component_GiantsBelt",
+   "DA_Component_NeedlesslyLargeRod"
+  ],
+  "trait": null,
+  "description_en": "Attacks and Abilities deal 1% Burn and 33% Wound to enemies for 10 seconds.\n\nBurn: Deals a percent of the target’s max Health as true damage every second.\nWound: Reduces healing received.",
+  "description_zh": "攻击和技能的伤害对敌人们造成持续10秒的1%灼烧效果和33%重伤效果。\n\n灼烧：每秒造成目标一部分最大生命值的真实伤害\n重伤：降低受到的治疗效果"
+ },
+ {
+  "key": "DA_MorellonomiconRadiant",
+  "name_en": "Radiant Morellonomicon",
+  "name_zh": "光明版莫雷洛秘典",
+  "category": "radiant",
+  "recipe": [],
+  "trait": null,
+  "description_en": "Attacks and Abilities deal 2% Burn and 33% Wound to enemies for 10 seconds.\n\nBurn: Deals a percent of the target’s max Health as true damage every second.\nWound: Reduces healing received.",
+  "description_zh": "攻击和技能的伤害对敌人们造成持续10秒的2%灼烧效果和33%重伤效果。\n\n灼烧：每秒造成目标一部分最大生命值的真实伤害\n重伤：降低受到的治疗效果"
+ },
+ {
+  "key": "DA_Mosher19_Emblem",
+  "name_en": "Slayer Emblem",
+  "name_zh": "舞者纹章",
+  "category": "emblem",
+  "recipe": [
+   "DA_Component_FryingPan",
+   "DA_Component_NegatronCloak"
+  ],
+  "trait": "DA_Mosher19",
+  "description_en": "The holder gains the Slayer trait.\n\nDeal up to 40% more damage to enemies based on their missing Health.",
+  "description_zh": "携带者获得【舞者】羁绊。\n\n基于敌人的已损失生命值，对其造成至多40%额外伤害。"
+ },
+ {
+  "key": "DA_NashorsTooth",
+  "name_en": "Nashor's Tooth",
+  "name_zh": "纳什之牙",
+  "category": "core",
+  "recipe": [
+   "DA_Component_RecurveBow",
+   "DA_Component_GiantsBelt"
+  ],
+  "trait": null,
+  "description_en": "Attacks grant 2 bonus Mana, increased to 4 if they critically strike.",
+  "description_zh": "每次普攻提供2额外法力值，如果暴击则提升至4额外法力值。"
+ },
+ {
+  "key": "DA_NashorsToothRadiant",
+  "name_en": "Radiant Nashor's Tooth",
+  "name_zh": "光明版纳什之牙",
+  "category": "radiant",
+  "recipe": [],
+  "trait": null,
+  "description_en": "Attacks grant 4 bonus Mana, increased to 6 if they critically strike.",
+  "description_zh": "每次普攻提供4额外法力值，如果暴击则提升至6额外法力值。"
+ },
+ {
+  "key": "DA_Oceansong19_Emblem",
+  "name_en": "Beach Pop Emblem",
+  "name_zh": "海之歌纹章",
+  "category": "emblem",
+  "recipe": [
+   "DA_Component_Spatula",
+   "DA_Component_TearOfTheGoddess"
+  ],
+  "trait": "DA_OceanSong19",
+  "description_en": "The holder gains the Beach Pop trait.",
+  "description_zh": "携带者获得【海之歌】羁绊。"
+ },
+ {
+  "key": "DA_Pentakill19_Emblem",
+  "name_en": "Pentakill Emblem",
+  "name_zh": "五杀乐队纹章",
+  "category": "emblem",
+  "recipe": [
+   "DA_Component_Spatula",
+   "DA_Component_BFSword"
+  ],
+  "trait": "DA_Pentakill19",
+  "description_en": "The holder gains the Pentakill trait.",
+  "description_zh": "携带者获得【五杀乐队】羁绊。"
+ },
+ {
+  "key": "DA_Pentakill19_PrismaticQuestItem",
+  "name_en": "Pentakill Prismatic Quest",
+  "name_zh": "【五杀乐队】棱彩任务",
+  "category": "synergy",
+  "recipe": [],
+  "trait": null,
+  "description_en": "Score a Pentakill!",
+  "description_zh": "拿到1次五杀！"
+ },
+ {
+  "key": "DA_ProtectorsVow",
+  "name_en": "Protector's Vow",
+  "name_zh": "圣盾使的誓约",
+  "category": "core",
+  "recipe": [
+   "DA_Component_ChainVest",
+   "DA_Component_TearOfTheGoddess"
+  ],
+  "trait": null,
+  "description_en": "Combat Start: Gain 20 Mana.\n\nAt 40% Health, gain 15 Mana and a Shield equal to 20% max Health.",
+  "description_zh": "战斗开始时：获得20法力值。\n\n生命值达到40%时，获得15法力值和相当于20%最大生命值的护盾值。"
+ },
+ {
+  "key": "DA_ProtectorsVowRadiant",
+  "name_en": "Radiant Protector's Vow",
+  "name_zh": "光明版圣盾使的誓约",
+  "category": "radiant",
+  "recipe": [],
+  "trait": null,
+  "description_en": "Combat Start: Gain 40 Mana.\n\nAt 40% Health, gain 30 Mana and a Shield equal to 50% max Health",
+  "description_zh": "战斗开始时：获得40法力值。\n\n生命值达到40%时，获得30法力值和相当于最大生命值50%的护盾值。"
+ },
+ {
+  "key": "DA_Quicksilver",
+  "name_en": "Quicksilver",
+  "name_zh": "水银",
+  "category": "core",
+  "recipe": [
+   "DA_Component_NegatronCloak",
+   "DA_Component_SparringGloves"
+  ],
+  "trait": null,
+  "description_en": "Become Unstoppable for the first 18 seconds of combat.\n\nGain 3% stacking Attack Speed every second.",
+  "description_zh": "在战斗的最初18秒内获得不可阻挡效果。\n\n每秒获得3%可叠加的攻击速度。"
+ },
+ {
+  "key": "DA_QuicksilverRadiant",
+  "name_en": "Radiant Quicksilver",
+  "name_zh": "光明版水银",
+  "category": "radiant",
+  "recipe": [],
+  "trait": null,
+  "description_en": "Gain Unstoppable for the first 45 seconds of combat.\n\nGain 6% stacking Attack Speed every second.",
+  "description_zh": "在战斗的最初45秒内获得不可阻挡效果。\n\n每秒获得6%可叠加的攻击速度。"
+ },
+ {
+  "key": "DA_RabadonsDeathcap",
+  "name_en": "Rabadon's Deathcap",
+  "name_zh": "灭世者的死亡之帽",
+  "category": "core",
+  "recipe": [
+   "DA_Component_NeedlesslyLargeRod",
+   "DA_Component_NeedlesslyLargeRod"
+  ],
+  "trait": null,
+  "description_en": "Gain 15% additional Ability Power from all sources.?",
+  "description_zh": "从所有来源中获得15%额外法术加成。?"
+ },
+ {
+  "key": "DA_RabadonsDeathcap_Radiant",
+  "name_en": "Radiant Rabadon's Deathcap",
+  "name_zh": "光明版灭世者的死亡之帽",
+  "category": "radiant",
+  "recipe": [],
+  "trait": null,
+  "description_en": "Gain 30% additional Ability Power from all sources.?",
+  "description_zh": "从所有来源中获得30%额外法术加成。?"
+ },
+ {
+  "key": "DA_RadiantLuckyItemChest",
+  "name_en": "Radiant Lucky Item Chest",
+  "name_zh": "光明版幸运装备宝箱",
+  "category": "misc",
+  "recipe": [],
+  "trait": null,
+  "description_en": "Use on a champion to open an armory of items especially suited for them.\n\nThese items are based on the champion's recommended items.",
+  "description_zh": "用在一个弈子身上即可开启一个武器库，包含为其特别定制的装备。\n\n这些装备都是基于该弈子的推荐装备。"
+ },
+ {
+  "key": "DA_RanduinsOmen",
+  "name_en": "Randuin's Omen",
+  "name_zh": "兰顿之兆",
+  "category": "support",
+  "recipe": [],
+  "trait": null,
+  "description_en": "Grant 33 Armor and Magic Resist to the holder and allies within 1 hex.",
+  "description_zh": "提供33护甲和魔法抗性给携带者和1格内的友军。"
+ },
+ {
+  "key": "DA_RedBuff",
+  "name_en": "Red Buff",
+  "name_zh": "红霸符",
+  "category": "core",
+  "recipe": [
+   "DA_Component_RecurveBow",
+   "DA_Component_RecurveBow"
+  ],
+  "trait": null,
+  "description_en": "Attacks and Abilities 1% Burn and 33% Wound enemies for 5 seconds.\n\nBurn: Deals a percent of the target’s max Health as true damage every second.\nWound: Reduces healing received.",
+  "description_zh": "攻击和技能的伤害对敌人们造成持续5秒的1%灼烧效果和33%重伤效果。\n\n灼烧：每秒造成目标一部分最大生命值的真实伤害\n重伤：降低受到的治疗效果"
+ },
+ {
+  "key": "DA_RedBuffRadiant",
+  "name_en": "Radiant Red Buff",
+  "name_zh": "光明版红霸符",
+  "category": "radiant",
+  "recipe": [],
+  "trait": null,
+  "description_en": "Attacks and Abilities 2% Burn and 33% Wound enemies for 5 seconds.\n\nBurn: Deals a percent of the target’s max Health as true damage every second.\nWound: Reduces healing received.",
+  "description_zh": "攻击和技能的伤害对敌人们造成持续5秒的2%灼烧效果和33%重伤效果。\n\n灼烧：每秒造成目标一部分最大生命值的真实伤害\n重伤：降低受到的治疗效果"
+ },
+ {
+  "key": "DA_Reforger",
+  "name_en": "Reforger",
+  "name_zh": "装备重铸器",
+  "category": "misc",
+  "recipe": [],
+  "trait": null,
+  "description_en": "Unequip all items and randomly transform them into new ones of a similar type and quality.\n\nCannot be used on champions in combat.\nConsumable: This item disappears when used.",
+  "description_zh": "卸下所有装备并将它们随机变形为拥有相似类型和品质的全新装备。\n\n无法在战斗中对弈子使用。\n消耗品：这个物品会在使用后消失"
+ },
+ {
+  "key": "DA_Renegade19_Emblem",
+  "name_en": "Renegade Emblem",
+  "name_zh": "非主流纹章",
+  "category": "emblem",
+  "recipe": [
+   "DA_Component_FryingPan",
+   "DA_Component_SparringGloves"
+  ],
+  "trait": "DA_Renegade19",
+  "description_en": "The holder gains the Renegade trait.\n\nCritical Strikes have a 50% chance to deal 40% bonus Critical Strike Damage.",
+  "description_zh": "携带者获得【非主流】羁绊。\n\n暴击有50%几率造成40%额外暴击伤害。"
+ },
+ {
+  "key": "DA_ScissorSalvager",
+  "name_en": "Salvager",
+  "name_zh": "打捞术",
+  "category": "misc",
+  "recipe": [],
+  "trait": null,
+  "description_en": "Use on a champion to remove all their items and break them down into components.\n\nTactician's items and Emblems cannot be broken apart.\nCannot be used on champions in combat.\nConsumable: This item disappears when used.",
+  "description_zh": "用在一个弈子身上，即可移除其所有装备并将它们拆分为基础装备。\n\n冠冕系装备和纹章无法被拆分。\n无法在战斗中对弈子使用。\n消耗品：这个物品会在使用后消失"
+ },
+ {
+  "key": "DA_SpearOfShojin",
+  "name_en": "Spear of Shojin",
+  "name_zh": "朔极之矛",
+  "category": "core",
+  "recipe": [
+   "DA_Component_TearOfTheGoddess",
+   "DA_Component_BFSword"
+  ],
+  "trait": null,
+  "description_en": "Attacks grant 5 bonus Mana.",
+  "description_zh": "每次普攻提供5额外法力值。"
+ },
+ {
+  "key": "DA_SpearOfShojinRadiant",
+  "name_en": "Radiant Spear of Shojin",
+  "name_zh": "光明版朔极之矛",
+  "category": "radiant",
+  "recipe": [],
+  "trait": null,
+  "description_en": "Attacks grant 10 bonus Mana.",
+  "description_zh": "每次攻击提供10 额外法力值。"
+ },
+ {
+  "key": "DA_SpiritVisage",
+  "name_en": "Spirit Visage",
+  "name_zh": "振奋盔甲",
+  "category": "core",
+  "recipe": [
+   "DA_Component_GiantsBelt",
+   "DA_Component_TearOfTheGoddess"
+  ],
+  "trait": null,
+  "description_en": "Regenerate 2% of missing Health each second.",
+  "description_zh": "每秒回复2%已损失生命值。"
+ },
+ {
+  "key": "DA_SpiritVisage_Radiant",
+  "name_en": "Radiant Spirit Visage",
+  "name_zh": "光明版振奋盔甲",
+  "category": "radiant",
+  "recipe": [],
+  "trait": null,
+  "description_en": "Regenerate 4% of missing Health each second.",
+  "description_zh": "每秒回复4%已损失生命值。"
+ },
+ {
+  "key": "DA_SteadfastHeart",
+  "name_en": "Steadfast Heart",
+  "name_zh": "坚定之心",
+  "category": "core",
+  "recipe": [
+   "DA_Component_ChainVest",
+   "DA_Component_SparringGloves"
+  ],
+  "trait": null,
+  "description_en": "Gain 5% Durability. While above 50% Health, instead gain 15%  Durability.?",
+  "description_zh": "获得5%伤害减免。在高于50%生命值时，转而获得15%伤害减免。?"
+ },
+ {
+  "key": "DA_SteadfastHeartRadiant",
+  "name_en": "Radiant Steadfast Heart",
+  "name_zh": "光明版坚定之心",
+  "category": "radiant",
+  "recipe": [],
+  "trait": null,
+  "description_en": "Gain 10% Durability. While above 50% Health, instead gain 30% Durability.?",
+  "description_zh": "获得10%伤害减免。在高于50%生命值时，转而获得30%伤害减免。?"
+ },
+ {
+  "key": "DA_SteraksGage",
+  "name_en": "Sterak's Gage",
+  "name_zh": "斯特拉克的挑战护手",
+  "category": "core",
+  "recipe": [
+   "DA_Component_BFSword",
+   "DA_Component_GiantsBelt"
+  ],
+  "trait": null,
+  "description_en": "At 40% Health, gain a Shield equal to 40% of the wearer's maximum Health that rapidly decays over 4 seconds.",
+  "description_zh": "在40%生命值时，获得相当于携带者40%最大生命值的护盾值，在4秒内快速衰减。"
+ },
+ {
+  "key": "DA_SteraksGageRadiant",
+  "name_en": "Radiant Sterak's Gage",
+  "name_zh": "光明版斯特拉克的挑战护手",
+  "category": "radiant",
+  "recipe": [],
+  "trait": null,
+  "description_en": "At 40% Health, gain a Shield equal to 80% of the wearer's maximum Health that rapidly decays over 6 seconds.",
+  "description_zh": "在40%生命值时，获得相当于携带者80%最大生命值的护盾值，在6秒内快速衰减。"
+ },
+ {
+  "key": "DA_StrikersFlail",
+  "name_en": "Striker's Flail",
+  "name_zh": "强袭者的链枷",
+  "category": "core",
+  "recipe": [
+   "DA_Component_GiantsBelt",
+   "DA_Component_SparringGloves"
+  ],
+  "trait": null,
+  "description_en": "Critical Strikes grant 5% Damage Amp for 5 seconds, stacking up to 4 times.",
+  "description_zh": "暴击提供持续5秒的5%伤害增幅，可叠加至多4次。"
+ },
+ {
+  "key": "DA_StrikersFlailRadiant",
+  "name_en": "Radiant Striker's Flail",
+  "name_zh": "光明版强袭者的链枷",
+  "category": "radiant",
+  "recipe": [],
+  "trait": null,
+  "description_en": "Critical Strikes grant 10% Damage Amp for 5 seconds, stacking up to 4 times.",
+  "description_zh": "暴击提供持续5秒的10%伤害增幅，可叠加至多4次。"
+ },
+ {
+  "key": "DA_SunfireCape",
+  "name_en": "Sunfire Cape",
+  "name_zh": "日炎斗篷",
+  "category": "core",
+  "recipe": [
+   "DA_Component_ChainVest",
+   "DA_Component_GiantsBelt"
+  ],
+  "trait": null,
+  "description_en": "Gain 8% max Health.\n\nEvery 2 seconds, deal 1% Burn and 33% Wound to an enemy within 2 hexes for 10 seconds.\n\nBurn: Deals a percent of the target’s max Health as true damage every second.\nWound: Reduces healing received.",
+  "description_zh": "获得8%最大生命值。\n\n每过2秒，对2格内的一名敌人施加持续10秒的1%灼烧效果和33%重伤效果。\n\n灼烧：每秒造成目标一部分最大生命值的真实伤害\n重伤：降低受到的治疗效果。"
+ },
+ {
+  "key": "DA_SunfireCape_Radiant",
+  "name_en": "Radiant Sunfire Cape",
+  "name_zh": "光明版日炎斗篷",
+  "category": "radiant",
+  "recipe": [],
+  "trait": null,
+  "description_en": "Gain 16% max Health.\n\nEvery 2 seconds, deal 2% Burn and 33% Wound to an enemy within 2 hexes for 10 seconds.\n\nBurn: Deals a percent of the target’s max Health as true damage every second.\nWound: Reduces healing received.",
+  "description_zh": "获得16%最大生命值。\n\n每过2秒，对2格内的一名敌人施加持续10秒的2%灼烧效果和33%重伤效果。\n\n灼烧：每秒造成目标一部分最大生命值的真实伤害\n重伤：降低受到的治疗效果。"
+ },
+ {
+  "key": "DA_Swiftstriker19_Emblem",
+  "name_en": "Swiftstriker Emblem",
+  "name_zh": "迅击鼓手纹章",
+  "category": "emblem",
+  "recipe": [
+   "DA_Component_FryingPan",
+   "DA_Component_RecurveBow"
+  ],
+  "trait": "DA_Swiftstriker19",
+  "description_en": "The holder gains the Swiftstriker trait.\n\nAttacks deal ? bonus true damage.\n\nDamage increases based on Stage.",
+  "description_zh": "携带者获得【迅击鼓手】羁绊。\n\n攻击造成?额外真实伤害。\n\n伤害基于阶段数提升。"
+ },
+ {
+  "key": "DA_TacticiansCape",
+  "name_en": "Tactician's Cape",
+  "name_zh": "金锅铲冠冕",
+  "category": "core",
+  "recipe": [
+   "DA_Component_Spatula",
+   "DA_Component_FryingPan"
+  ],
+  "trait": null,
+  "description_en": "Your team gains +1 maximum team size.\n\n10% chance to drop 1 gold after 10 seconds of combat.\n\n...and a bit of Luck.",
+  "description_zh": "你的队伍获得最大队伍规模+1。\n\n在战斗10秒后，有10%几率掉落1金币。\n\n……外加几分运气。"
+ },
+ {
+  "key": "DA_TacticiansCrown",
+  "name_en": "Tacticians Crown",
+  "name_zh": "金铲铲冠冕",
+  "category": "core",
+  "recipe": [
+   "DA_Component_Spatula",
+   "DA_Component_Spatula"
+  ],
+  "trait": null,
+  "description_en": "Your team gains +1 maximum team size.\n\n10% chance to drop 1 gold when you win combat.\n\n...the Heart of a hero...",
+  "description_zh": "你的队伍获得+1最大队伍规模。\n在你赢下战斗时，有10%几率掉落1金币。\n\n“……英雄的心……”"
+ },
+ {
+  "key": "DA_TacticiansShield",
+  "name_en": "Tacticians Shield",
+  "name_zh": "金锅锅冠冕",
+  "category": "core",
+  "recipe": [
+   "DA_Component_FryingPan",
+   "DA_Component_FryingPan"
+  ],
+  "trait": null,
+  "description_en": "Your team gains +1 maximum team size.\n\n10% chance to drop 1 gold when the holder dies.\n\nImbued with a Philosopher's wisdom...",
+  "description_zh": "你的队伍获得+1最大队伍规模。\n\n在携带者阵亡时，有10%几率掉落1金币。\n\n充满了某位哲学家的智慧……"
+ },
+ {
+  "key": "DA_ThiefsGloves",
+  "name_en": "Thief's Gloves",
+  "name_zh": "窃贼手套",
+  "category": "core",
+  "recipe": [
+   "DA_Component_SparringGloves",
+   "DA_Component_SparringGloves"
+  ],
+  "trait": null,
+  "description_en": "Each round: Equip 2 random items\n\n[Consumes 3 item slots.]",
+  "description_zh": "每回合：装备2件随机装备\n\n[需要用掉3个装备格。]"
+ },
+ {
+  "key": "DA_ThiefsGlovesRadiant",
+  "name_en": "Radiant Thief's Gloves",
+  "name_zh": "光明版窃贼手套",
+  "category": "radiant",
+  "recipe": [],
+  "trait": null,
+  "description_en": "Each round: Equip 2 random Radiant items\n\n[Consumes 3 item slots.]",
+  "description_zh": "每回合：装备2件随机光明版装备\n\n[需要用掉3个装备格。]"
+ },
+ {
+  "key": "DA_TitansResolve",
+  "name_en": "Titan's Resolve",
+  "name_zh": "泰坦的坚决",
+  "category": "core",
+  "recipe": [
+   "DA_Component_RecurveBow",
+   "DA_Component_ChainVest"
+  ],
+  "trait": null,
+  "description_en": "Gain 2% Attack Damage and Ability Power when attacking or taking damage, stacking up to 25 times.\n\nAt full stacks, gain 15% max Health and become Unstoppable.",
+  "description_zh": "在攻击或受到伤害时获得2%物理加成和法术加成，至多可叠加25次。\n\n在叠满层数后，获得15%最大生命值，并获得不可阻挡效果。"
+ },
+ {
+  "key": "DA_TitansResolve_Radiant",
+  "name_en": "Radiant Titan's Resolve",
+  "name_zh": "光明版泰坦的坚决",
+  "category": "radiant",
+  "recipe": [],
+  "trait": null,
+  "description_en": "Gain 4% Attack Damage and Ability Power when attacking or taking damage, stacking up to 25 times.\n\nAt full stacks, gain 30% max Health and become Unstoppable.",
+  "description_zh": "在攻击或受到伤害时获得4%物理加成和法术加成，至多可叠加25次。\n\n在叠满层数后，获得30%最大生命值，并获得不可阻挡效果。"
+ },
+ {
+  "key": "DA_TrueDamage19_Emblem",
+  "name_en": "True Damage Emblem",
+  "name_zh": "真实伤害纹章",
+  "category": "emblem",
+  "recipe": [],
+  "trait": "DA_TrueDamage19",
+  "description_en": "The holder gains the True Damage trait.\n\nElusive - Cannot be crafted.",
+  "description_zh": "携带者获得【真实伤害】羁绊。\n\n难以捉摸 - 无法被打造。"
+ },
+ {
+  "key": "DA_TrueDamage19_PrismaticQuestItem",
+  "name_en": "True Damage Prismatic Quest",
+  "name_zh": "【真实伤害】棱彩任务",
+  "category": "synergy",
+  "recipe": [],
+  "trait": null,
+  "description_en": "Write a True Damage remix!",
+  "description_zh": "写一首【真实伤害】的混音曲！"
+ },
+ {
+  "key": "DA_Virtuosos19_Emblem",
+  "name_en": "Classical Emblem",
+  "name_zh": "古典乐纹章",
+  "category": "emblem",
+  "recipe": [
+   "DA_Component_Spatula",
+   "DA_Component_RecurveBow"
+  ],
+  "trait": "DA_Virtuosos19",
+  "description_en": "The holder gains the Classical trait. Enemies hit by their Ability are Captivated for 3 seconds.\n\nCaptivated enemies grant bonuses to Classical champions.",
+  "description_zh": "携带者获得【古典乐】羁绊。被其技能命中的敌人会陷入沉醉3秒。\n\n陷入【沉醉】的敌人会为【古典乐】弈子提供加成。"
+ },
+ {
+  "key": "DA_VoidStaff",
+  "name_en": "Void Staff",
+  "name_zh": "虚空之杖",
+  "category": "core",
+  "recipe": [
+   "DA_Component_RecurveBow",
+   "DA_Component_TearOfTheGoddess"
+  ],
+  "trait": null,
+  "description_en": "Attacks and Ability damage 30% Shred the target for 5 seconds. This effect does not stack.\n\nShred: Reduce Magic Resist",
+  "description_zh": "攻击和技能伤害都会对目标施加持续5秒的30%魔抗击碎。这个效果不会叠加。\n\n魔抗击碎：降低魔法抗性"
+ },
+ {
+  "key": "DA_VoidStaffRadiant",
+  "name_en": "Radiant Void Staff",
+  "name_zh": "光明版虚空之杖",
+  "category": "radiant",
+  "recipe": [],
+  "trait": null,
+  "description_en": "Attacks and Ability damage 30% Shred the target for the rest of combat. This effect does not stack.\n\nShred: Reduce Magic Resist",
+  "description_zh": "攻击和技能伤害都会对目标施加持续至战斗环节结束的30%魔抗击碎。这个效果不会叠加。\n\n魔抗击碎：降低魔法抗性"
+ },
+ {
+  "key": "DA_WarmogsArmor",
+  "name_en": "Warmog's Armor",
+  "name_zh": "狂徒铠甲",
+  "category": "core",
+  "recipe": [
+   "DA_Component_GiantsBelt",
+   "DA_Component_GiantsBelt"
+  ],
+  "trait": null,
+  "description_en": "Gain 18% max Health.",
+  "description_zh": "获得18%最大生命值。"
+ },
+ {
+  "key": "DA_WarmogsArmorRadiant",
+  "name_en": "Radiant Warmog's Armor",
+  "name_zh": "光明版狂徒铠甲",
+  "category": "radiant",
+  "recipe": [],
+  "trait": null,
+  "description_en": "Gain 36% max Health.",
+  "description_zh": "获得36%最大生命值。"
+ },
+ {
+  "key": "DA_ZZRotPortal",
+  "name_en": "Zz'Rot Portal",
+  "name_zh": "兹若特传送门",
+  "category": "support",
+  "recipe": [],
+  "trait": null,
+  "description_en": "Summon a large Voidspawn. Its strength increases with each Stage.",
+  "description_zh": "召唤1个大型虚灵。它的强度基于阶段数提升。"
+ },
+ {
+  "key": "DA_ZekesHerald",
+  "name_en": "Zeke's Herald",
+  "name_zh": "基克的先驱",
+  "category": "support",
+  "recipe": [],
+  "trait": null,
+  "description_en": "Grant 33% Attack Speed to the holder and allies within 2 hexes in the same row.",
+  "description_zh": "提供33%攻击速度给携带者和同一排2格内的友军。"
+ },
+ {
+  "key": "TFT_Consumable_ChampionDuplicator_I",
+  "name_en": "Tiny Champion Duplicator",
+  "name_zh": "微型英雄复制器",
+  "category": "misc",
+  "recipe": [],
+  "trait": null,
+  "description_en": "Use on a 1-cost champion to create a 1-star copy on your bench.\n\nConsumable: This item disappears when used.",
+  "description_zh": "用在一个1费弈子身上，即可生成一个该弈子的1星版本到你的备战区。\n\n消耗品 - 此物品会在使用后消失。"
+ },
+ {
+  "key": "TFT_Emblem_CHANGEME",
+  "name_en": "Prodigy Emblem",
+  "name_zh": "天才纹章",
+  "category": "emblem",
+  "recipe": [
+   "DA_Component_FryingPan",
+   "DA_Component_TearOfTheGoddess"
+  ],
+  "trait": "DA_Prodigy19",
+  "description_en": "The holder gains the Prodigy trait.\n\nOn cast, gain 1% max Health for every 10 Mana spent.",
+  "description_zh": "携带者获得【天才】羁绊。\n\n施放技能时，每消耗10法力值，就会获得1%最大生命值。"
+ },
+ {
+  "key": "DA_Heartsteel19_Selector1",
+  "name_en": "Bias Selector #1",
+  "name_zh": "本命选择器#1",
+  "category": "synergy",
+  "recipe": [],
+  "trait": null,
+  "description_en": "Use on a Heartsteel champion to make them your Bias and improve their Ability.",
+  "description_zh": "用在一个【心之钢】成员身上，使其成为你的【本命】，并将其技能升级。"
+ },
+ {
+  "key": "DA_Heartsteel19_Selector2",
+  "name_en": "Bias Selector #2",
+  "name_zh": "本命选择器#2",
+  "category": "synergy",
+  "recipe": [],
+  "trait": null,
+  "description_en": "Use on another Heartsteel member to improve their Ability.",
+  "description_zh": "用在另一个【心之钢】成员身上，将其技能升级。"
+ },
+ {
+  "key": "DA_DrMundo19_UniqueTrait_ContractItem",
+  "name_en": "Dr. Mundo's Record Contract",
+  "name_zh": "蒙多医生的唱片合约",
+  "category": "misc",
+  "recipe": [],
+  "trait": null,
+  "description_en": "Use on a champion to sign them as a Recording Artist. They gain 5% Damage Amp and their kills grant Dr. Mundo permanent Health.\n\nCannot be used on champions in combat.\nBench or sell the champion to remove the contract!",
+  "description_zh": "用在一个弈子身上，即可将其签约为【录音艺人】。其获得5%伤害增幅，且在击杀时为【蒙多医生】提供永久生命值。\n\n无法在战斗中对弈子使用。\n将该弈子移至备战席或出售，即可解除签约！"
+ }
+]

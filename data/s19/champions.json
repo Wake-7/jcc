@@ -1,0 +1,2531 @@
+[
+ {
+  "key": "DA_19_Ahri",
+  "name_en": "Ahri",
+  "name_zh": "阿狸",
+  "aliases": [],
+  "cost": 4,
+  "traits": [
+   "DA_KDA19",
+   "DA_Choreographer19"
+  ],
+  "unlockable": false,
+  "unlock_condition": [],
+  "stats": {
+   "hp": 850,
+   "damage": null,
+   "armor": 40,
+   "magicResist": 40,
+   "attackSpeed": 0.8,
+   "range": 4,
+   "critChance": null,
+   "critMultiplier": null,
+   "mana": 30,
+   "initialMana": 0
+  },
+  "ability_en": "Passive: Start combat with 6 fox-fires and gain 2/2/4 after casting, up to 14. Then enter a flow state, moving faster and empowering subsequent casts.\n\nActive: Launch all fox-fires at the target, each dealing 27/40/400 %i:scaleAP% magic damage. If in the flow, instead launch a heart at the target that deals 235/350/2000 %i:scaleAP% magic damage and split the fox-fires among all enemies within 2 hexes of them."
+ },
+ {
+  "key": "DA_AkaliKDA19",
+  "name_en": "Akali",
+  "name_zh": "阿卡丽",
+  "aliases": [
+   "阿卡丽(K/DA)",
+   "Akali(K/DA)"
+  ],
+  "cost": 5,
+  "traits": [
+   "DA_KDA19"
+  ],
+  "unlockable": true,
+  "unlock_condition": [
+   "12 unique star levels of K/DA without True Damage Akali unlocked."
+  ],
+  "stats": {
+   "hp": 1200,
+   "damage": null,
+   "armor": 60,
+   "magicResist": 60,
+   "attackSpeed": 0.85,
+   "range": null,
+   "critChance": null,
+   "critMultiplier": null,
+   "mana": 45,
+   "initialMana": 0
+  },
+  "ability_en": "Skateboard through the longest line of unpainted enemies, dealing 80/120/5999 %i:scaleAD% %i:scaleAP% physical damage to enemies hit and spray-painting them and any hexes along the path. Enemies covered in paint or standing in painted hexes are 10% Vulnerable.\n\nAfter every 3rd cast, ignite the paint, dealing 260/390/19496.75 %i:scaleAD% %i:scaleAP% physical damage to all enemies who are painted or are standing in a painted hex.\n\nVulnerable: Increase Damage Taken"
+ },
+ {
+  "key": "DA_Akali_TrueDamage19",
+  "name_en": "Akali",
+  "name_zh": "阿卡丽",
+  "aliases": [
+   "阿卡丽(真实伤害)",
+   "Akali(True Damage)"
+  ],
+  "cost": 5,
+  "traits": [
+   "DA_TrueDamage19",
+   "DA_Akali_TrueDamage19_UniqueTrait"
+  ],
+  "unlockable": true,
+  "unlock_condition": [
+   "Earn 320 True Damage Bling without K/DA Akali unlocked."
+  ],
+  "stats": {
+   "hp": 1200,
+   "damage": null,
+   "armor": 65,
+   "magicResist": 65,
+   "attackSpeed": 0.9,
+   "range": null,
+   "critChance": null,
+   "critMultiplier": null,
+   "mana": 50,
+   "initialMana": 0
+  },
+  "ability_en": "B-Side Passive: After every 4 takedowns, gain 1/1/10 Player Health. (?/4)\n\nActive: Rapidly slash through the current target, dealing 520/780/9999 %i:scaleAP% magic damage, increased by 50% against Tanks. While casting, gain 25% Durability and become untargetable by attacks.\n\nAfterwards, blink over the target and throw a bomb that deals 620/930/9999 %i:scaleAP% magic damage split amongst all enemies within 2/2/8 hexes."
+ },
+ {
+  "key": "DA_Alistar19",
+  "name_en": "Alistar",
+  "name_zh": "阿利斯塔",
+  "aliases": [],
+  "cost": 4,
+  "traits": [
+   "DA_Alistar19_UniqueTrait"
+  ],
+  "unlockable": true,
+  "unlock_condition": [
+   "Unlock level: 7",
+   "A Chain Vest equipped to a Caster or Marksman."
+  ],
+  "stats": {
+   "hp": 1400,
+   "damage": null,
+   "armor": 60,
+   "magicResist": 60,
+   "attackSpeed": 0.65,
+   "range": null,
+   "critChance": null,
+   "critMultiplier": null,
+   "mana": 155,
+   "initialMana": 70
+  },
+  "ability_en": "Heal 285/320/2000 %i:scaleAP%, increased by up to 100% based on missing Health. Then slam the target, knocking up enemies within 3 hexes of them for 1.5/1.75/8 seconds and dealing 100/150/2500 %i:scaleAP% magic damage to all enemies hit."
+ },
+ {
+  "key": "DA_Alune19",
+  "name_en": "Alune",
+  "name_zh": "拉露恩",
+  "aliases": [],
+  "cost": 4,
+  "traits": [
+   "DA_Heartsteel19",
+   "DA_Manager19",
+   "DA_Prodigy19"
+  ],
+  "unlockable": true,
+  "unlock_condition": [
+   "Unlock level: 7",
+   "4 unique Heartsteel or Prodigy champions."
+  ],
+  "stats": {
+   "hp": 800,
+   "damage": null,
+   "armor": 40,
+   "magicResist": 40,
+   "attackSpeed": 0.75,
+   "range": 4,
+   "critChance": null,
+   "critMultiplier": null,
+   "mana": 65,
+   "initialMana": 20
+  },
+  "ability_en": "Call down a spotlight on the target, dealing 315/475/2250 %i:scaleAP% magic damage. All enemies within 2 hexes of them split 340/510/2750 %i:scaleAP% magic damage. If the target dies, split excess damage between the 2 nearest enemies.\n\n? Heartsteel Upgrade: ? Fire 5 blasts at target that deal ? 30/45/72 %i:scaleAP%? 30/45/72 %i:scaleAP% magic damage."
+ },
+ {
+  "key": "DA_Amumu19",
+  "name_en": "Amumu",
+  "name_zh": "阿木木",
+  "aliases": [],
+  "cost": 3,
+  "traits": [
+   "DA_Amumu19_UniqueTrait"
+  ],
+  "unlockable": false,
+  "unlock_condition": [],
+  "stats": {
+   "hp": 1200,
+   "damage": null,
+   "armor": 60,
+   "magicResist": 60,
+   "attackSpeed": 0.65,
+   "range": null,
+   "critChance": null,
+   "critMultiplier": null,
+   "mana": 120,
+   "initialMana": 60
+  },
+  "ability_en": "Heal 450/575/725 %i:scaleAP%. Toss bandages at the 4 nearest enemies, dealing 100/150/240 %i:scaleAP% magic damage and Stunning them for 1.25/1.5/1.75 seconds."
+ },
+ {
+  "key": "DA_Annie19",
+  "name_en": "Annie",
+  "name_zh": "安妮",
+  "aliases": [],
+  "cost": 2,
+  "traits": [
+   "DA_IonicSpark19",
+   "DA_Arcanist19",
+   "DA_Juggernaut19"
+  ],
+  "unlockable": false,
+  "unlock_condition": [],
+  "stats": {
+   "hp": 900,
+   "damage": null,
+   "armor": 45,
+   "magicResist": 45,
+   "attackSpeed": 0.6,
+   "range": null,
+   "critChance": null,
+   "critMultiplier": null,
+   "mana": 80,
+   "initialMana": 20
+  },
+  "ability_en": "Gain 350/400/550 %i:scaleAP% Shield for 4 seconds. Unleash a cone of fire, dealing 80/120/180 %i:scaleAP% magic damage to enemies. 1% Burn and Wound them for 4 seconds."
+ },
+ {
+  "key": "DA_Aphelios19",
+  "name_en": "Aphelios",
+  "name_zh": "厄斐琉斯",
+  "aliases": [],
+  "cost": 5,
+  "traits": [
+   "DA_Heartsteel19"
+  ],
+  "unlockable": true,
+  "unlock_condition": [
+   "2-star Alune or Yone."
+  ],
+  "stats": {
+   "hp": 900,
+   "damage": null,
+   "armor": 45,
+   "magicResist": 45,
+   "attackSpeed": 0.8,
+   "range": 5,
+   "critChance": null,
+   "critMultiplier": null,
+   "mana": 180,
+   "initialMana": 40
+  },
+  "ability_en": "Passive: Gain a Chakram every 4 attacks, up to 15. Attacks deal 7/10/200 %i:scaleAD% bonus physical damage for every Chakram equipped. After collecting 15, gain 30/30/500% Attack Damage and infinite range.\n\nActive: Fire bolts at the 3 nearest enemies that deal 340/510/3300 %i:scaleAD% %i:scaleAP% physical damage, then split into 16 bolts that deal 51/76.5/3300 %i:scaleAD% %i:scaleAP% physical damage to enemies they pass through. Gain 75% Attack Speed for 4 seconds.\n\n? Heartsteel Upgrade: ? Start combat with 5 Chakrams equipped."
+ },
+ {
+  "key": "DA_Ashe19",
+  "name_en": "Ashe",
+  "name_zh": "艾希",
+  "aliases": [],
+  "cost": 2,
+  "traits": [
+   "DA_OceanSong19",
+   "DA_Swiftstriker19"
+  ],
+  "unlockable": true,
+  "unlock_condition": [
+   "A Beach Pop champion with 2 items."
+  ],
+  "stats": {
+   "hp": 550,
+   "damage": null,
+   "armor": 30,
+   "magicResist": 30,
+   "attackSpeed": 0.75,
+   "range": 5,
+   "critChance": null,
+   "critMultiplier": null,
+   "mana": 60,
+   "initialMana": 20
+  },
+  "ability_en": "The next 6 attacks have 50% %i:scaleAP% Attack Speed and are replaced with flurries of 3 arrows. Each arrow deals 35/53/80 %i:scaleAD% physical damage."
+ },
+ {
+  "key": "DA_Aurora19",
+  "name_en": "Aurora",
+  "name_zh": "阿萝拉",
+  "aliases": [],
+  "cost": 4,
+  "traits": [
+   "DA_IonicSpark19",
+   "DA_Renegade19"
+  ],
+  "unlockable": false,
+  "unlock_condition": [],
+  "stats": {
+   "hp": 850,
+   "damage": null,
+   "armor": 40,
+   "magicResist": 40,
+   "attackSpeed": 0.75,
+   "range": 4,
+   "critChance": null,
+   "critMultiplier": null,
+   "mana": 60,
+   "initialMana": 0
+  },
+  "ability_en": "Blink away and fire a blast through the best line. The blast deals 320/480/2000 %i:scaleAP% magic damage to the 2 highest Health enemies, and 95/145/1500 %i:scaleAP% magic damage to the rest. Then, blink back."
+ },
+ {
+  "key": "DA_Bard19",
+  "name_en": "Bard",
+  "name_zh": "巴德",
+  "aliases": [],
+  "cost": 3,
+  "traits": [
+   "DA_Jazz19",
+   "DA_Swiftstriker19"
+  ],
+  "unlockable": false,
+  "unlock_condition": [],
+  "stats": {
+   "hp": 650,
+   "damage": null,
+   "armor": 35,
+   "magicResist": 35,
+   "attackSpeed": 0.75,
+   "range": 4,
+   "critChance": null,
+   "critMultiplier": null,
+   "mana": 80,
+   "initialMana": 20
+  },
+  "ability_en": "Passive: Gain the Horn of the Traveler. While equipped, casts generate XP and attacks grant bonus Mana.\n\nActive: Summon a wave of meeps that deal 245/365/590 %i:scaleAP% magic damage to enemies hit, reduced by 30% for each one it passes through (minimum 30%)."
+ },
+ {
+  "key": "DA_BaronNashor19",
+  "name_en": "Baron Nashor",
+  "name_zh": "纳什男爵",
+  "aliases": [],
+  "cost": 7,
+  "traits": [
+   "DA_BaronNashor19_UniqueTrait"
+  ],
+  "unlockable": true,
+  "unlock_condition": [
+   "Collect all 5 members of Baron's ensemble.\nDeal 60000 damage with your strongest Malzahar."
+  ],
+  "stats": {
+   "hp": 2500,
+   "damage": null,
+   "armor": 80,
+   "magicResist": 80,
+   "attackSpeed": 0.55,
+   "range": 2,
+   "critChance": null,
+   "critMultiplier": null,
+   "mana": 120,
+   "initialMana": 80
+  },
+  "ability_en": "Summon an 8-man orchestra and a Riff Herald, knocking up all enemies for 1 seconds. Deal 550/825/2475 %i:scaleAD% physical damage and 650/1000/3000 %i:scaleAP% magic damage split among all enemies.\n\nEach minion attacks 4 times, with each attack dealing 33/50/250 %i:scaleAD% physical damage."
+ },
+ {
+  "key": "DA_Braum19",
+  "name_en": "Braum",
+  "name_zh": "布隆",
+  "aliases": [],
+  "cost": 3,
+  "traits": [
+   "DA_Illbeats19",
+   "DA_Juggernaut19"
+  ],
+  "unlockable": false,
+  "unlock_condition": [],
+  "stats": {
+   "hp": 1100,
+   "damage": null,
+   "armor": 50,
+   "magicResist": 50,
+   "attackSpeed": 0.6,
+   "range": null,
+   "critChance": null,
+   "critMultiplier": null,
+   "mana": 135,
+   "initialMana": 75
+  },
+  "ability_en": "Gain 385/523/731 %i:scaleAP% %i:scaleHealth% Shield for 4 seconds. Then slam the ground, dealing 120/180/300 %i:scaleAP% magic damage to adjacent enemies and Stunning them for 1.5 seconds."
+ },
+ {
+  "key": "DA_Briar19",
+  "name_en": "Briar",
+  "name_zh": "贝蕾亚",
+  "aliases": [],
+  "cost": 3,
+  "traits": [
+   "DA_IonicSpark19",
+   "DA_Mosher19"
+  ],
+  "unlockable": false,
+  "unlock_condition": [],
+  "stats": {
+   "hp": 850,
+   "damage": null,
+   "armor": 50,
+   "magicResist": 50,
+   "attackSpeed": 0.8,
+   "range": null,
+   "critChance": null,
+   "critMultiplier": null,
+   "mana": 30,
+   "initialMana": 0
+  },
+  "ability_en": "Heal 100/150/200 %i:scaleAP% and kick a snack at the furthest enemy within 3 hexes. Dash toward it, dealing 95/145/230 %i:scaleAD% physical damage in a 1 hex area.\n\nThen chow down, gaining 200% Attack Speed for the next 3 attacks and replacing them with slashes that deal 80/120/190 %i:scaleAD% physical damage."
+ },
+ {
+  "key": "DA_Camille19",
+  "name_en": "Camille",
+  "name_zh": "卡蜜尔",
+  "aliases": [],
+  "cost": 2,
+  "traits": [
+   "DA_DemonVision19",
+   "DA_Mosher19"
+  ],
+  "unlockable": false,
+  "unlock_condition": [],
+  "stats": {
+   "hp": 750,
+   "damage": null,
+   "armor": 45,
+   "magicResist": 45,
+   "attackSpeed": 0.8,
+   "range": null,
+   "critChance": null,
+   "critMultiplier": null,
+   "mana": 40,
+   "initialMana": 0
+  },
+  "ability_en": "Passive: When the target dies, hookshot to the next one and deal 90/135/210 %i:scaleAD% physical damage to them.\n\nActive: Do a sweeping kick, dealing 240/360/585 %i:scaleAD% %i:scaleAP% physical damage in a cone."
+ },
+ {
+  "key": "DA_DrMundo19",
+  "name_en": "Dr. Mundo",
+  "name_zh": "蒙多医生",
+  "aliases": [],
+  "cost": 5,
+  "traits": [
+   "DA_DrMundo19_UniqueTrait",
+   "DA_Manager19"
+  ],
+  "unlockable": false,
+  "unlock_condition": [],
+  "stats": {
+   "hp": 1300,
+   "damage": null,
+   "armor": 60,
+   "magicResist": 60,
+   "attackSpeed": 0.6,
+   "range": null,
+   "critChance": null,
+   "critMultiplier": null,
+   "mana": 80,
+   "initialMana": 20
+  },
+  "ability_en": "Passive: While Dr. Mundo has 3000 max Health or more, he becomes Pumped Up, gaining 25/25/300% max Health and causing attacks to deal an additional 89/145.2/5212 %i:scaleHealth% magic damage.\n\nActive: Restore 555/709/7212 %i:scaleHealth% Health over 5/5/3.5 seconds and deal 25/39.4/218.48 %i:scaleHealth% %i:scaleAP% magic damage each second to all enemies within 2/2/5 hexes."
+ },
+ {
+  "key": "DA_Draven19",
+  "name_en": "Draven",
+  "name_zh": "德莱文",
+  "aliases": [],
+  "cost": 3,
+  "traits": [
+   "DA_Illbeats19",
+   "DA_Trickshot19"
+  ],
+  "unlockable": false,
+  "unlock_condition": [],
+  "stats": {
+   "hp": 650,
+   "damage": null,
+   "armor": 35,
+   "magicResist": 35,
+   "attackSpeed": 0.75,
+   "range": 4,
+   "critChance": null,
+   "critMultiplier": null,
+   "mana": 60,
+   "initialMana": 0
+  },
+  "ability_en": "Throw a massive spinning record at the target, dealing 155/235/370 %i:scaleAD% physical damage. The record leaves behind a vortex that lasts 3 seconds and deals 130/200/310 %i:scaleAD% %i:scaleAP% physical damage per second split amongst enemies within 1 hex."
+ },
+ {
+  "key": "DA_Ekko19",
+  "name_en": "Ekko",
+  "name_zh": "艾克",
+  "aliases": [],
+  "cost": 3,
+  "traits": [
+   "DA_TrueDamage19",
+   "DA_Juggernaut19",
+   "DA_Prodigy19"
+  ],
+  "unlockable": false,
+  "unlock_condition": [],
+  "stats": {
+   "hp": 1100,
+   "damage": null,
+   "armor": 50,
+   "magicResist": 50,
+   "attackSpeed": 0.65,
+   "range": null,
+   "critChance": null,
+   "critMultiplier": null,
+   "mana": 120,
+   "initialMana": 30
+  },
+  "ability_en": "Passive: Rewind 30% of damage taken over 4 seconds.\n\nActive: Instantly heal all damage being rewinded + 125/150/200 %i:scaleAP% Health. Then whack the current target for 230/345/675 %i:scaleAP% magic damage."
+ },
+ {
+  "key": "DA_Elise19",
+  "name_en": "Elise",
+  "name_zh": "伊莉丝",
+  "aliases": [],
+  "cost": 1,
+  "traits": [
+   "DA_IonicSpark19",
+   "DA_Frontman19"
+  ],
+  "unlockable": false,
+  "unlock_condition": [],
+  "stats": {
+   "hp": 700,
+   "damage": null,
+   "armor": 40,
+   "magicResist": 40,
+   "attackSpeed": 0.6,
+   "range": null,
+   "critChance": null,
+   "critMultiplier": null,
+   "mana": 120,
+   "initialMana": 60
+  },
+  "ability_en": "Transform into Spider Form, gaining 280/330/400 %i:scaleAP% Health. Then, fire webbing at the enemy that dealt the most damage this round, Stunning the first enemy hit for 1.5 seconds and dealing 90/135/200 %i:scaleAP% magic damage.\n\nSubsequent casts heal 230/300/350 %i:scaleAP%, then fire webbing."
+ },
+ {
+  "key": "DA_Evelynn19",
+  "name_en": "Evelynn",
+  "name_zh": "伊芙琳",
+  "aliases": [],
+  "cost": 3,
+  "traits": [
+   "DA_KDA19",
+   "DA_Renegade19"
+  ],
+  "unlockable": true,
+  "unlock_condition": [
+   "3 unique K/DA or Renegade champions."
+  ],
+  "stats": {
+   "hp": 850,
+   "damage": null,
+   "armor": 50,
+   "magicResist": 50,
+   "attackSpeed": 0.8,
+   "range": null,
+   "critChance": null,
+   "critMultiplier": null,
+   "mana": 40,
+   "initialMana": 0
+  },
+  "ability_en": "Passive: At combat start, teleport behind the current target, then become enshrouded for 15 seconds. While enshrouded, become untargetable to attacks and gain 50% Durability if at least 3 other allies are alive.\n\nActive: Deal 230/345/550 %i:scaleAP% magic damage to the current target and 90/135/215 %i:scaleAP% magic damage to other enemies in a semicircle. Ignore 40% of enemy Magic Resist."
+ },
+ {
+  "key": "DA_Ezreal19",
+  "name_en": "Ezreal",
+  "name_zh": "伊泽瑞尔",
+  "aliases": [],
+  "cost": 2,
+  "traits": [
+   "DA_Heartsteel19",
+   "DA_Encore19"
+  ],
+  "unlockable": false,
+  "unlock_condition": [],
+  "stats": {
+   "hp": 550,
+   "damage": null,
+   "armor": 30,
+   "magicResist": 30,
+   "attackSpeed": 0.75,
+   "range": 4,
+   "critChance": null,
+   "critMultiplier": null,
+   "mana": 35,
+   "initialMana": 0
+  },
+  "ability_en": "Fire a missile that marks the target, then fire a second blast that detonates it. The explosion deals 220/330/510 %i:scaleAD% %i:scaleAP% physical damage to the target and 72.6/108.9/168.3 %i:scaleAD% %i:scaleAP% physical damage to enemies within 1 hex.\n\n? Heartsteel Upgrade: ? Detonation deals 25% more damage. Every 3rd cast hits enemies in a 2 hex radius instead."
+ },
+ {
+  "key": "DA_Galio19",
+  "name_en": "Galio",
+  "name_zh": "加里奥",
+  "aliases": [],
+  "cost": 3,
+  "traits": [
+   "DA_Jazz19",
+   "DA_Frontman19"
+  ],
+  "unlockable": false,
+  "unlock_condition": [],
+  "stats": {
+   "hp": 1100,
+   "damage": null,
+   "armor": 50,
+   "magicResist": 50,
+   "attackSpeed": 0.65,
+   "range": null,
+   "critChance": null,
+   "critMultiplier": null,
+   "mana": 120,
+   "initialMana": 50
+  },
+  "ability_en": "Gain 435/598/906.4 %i:scaleHealth% %i:scaleAP% Shield for 4 seconds. Stun for 1 second and deal 120/180/300 %i:scaleAP% magic damage to the enemy that's dealt the most damage this combat."
+ },
+ {
+  "key": "DA_Garen19",
+  "name_en": "Garen",
+  "name_zh": "盖伦",
+  "aliases": [],
+  "cost": 4,
+  "traits": [
+   "DA_Garen19_UniqueTrait",
+   "DA_Choreographer19"
+  ],
+  "unlockable": false,
+  "unlock_condition": [],
+  "stats": {
+   "hp": 1300,
+   "damage": null,
+   "armor": 70,
+   "magicResist": 70,
+   "attackSpeed": 0.65,
+   "range": null,
+   "critChance": null,
+   "critMultiplier": null,
+   "mana": 100,
+   "initialMana": 30
+  },
+  "ability_en": "Heal 456/630.8/2905.44 %i:scaleHealth% %i:scaleAP%, then fire a wave towards the current target, dealing 70/105/2800 %i:scaleAD% physical damage to enemies hit and 10% Weakening them for 4 seconds.\n\nWeaken: Reduce Damage Dealt"
+ },
+ {
+  "key": "DA_Gnar19",
+  "name_en": "Gnar",
+  "name_zh": "纳尔",
+  "aliases": [],
+  "cost": 1,
+  "traits": [
+   "DA_Pentakill19",
+   "DA_Trickshot19"
+  ],
+  "unlockable": false,
+  "unlock_condition": [],
+  "stats": {
+   "hp": 500,
+   "damage": null,
+   "armor": 25,
+   "magicResist": 25,
+   "attackSpeed": 0.7,
+   "range": 4,
+   "critChance": null,
+   "critMultiplier": null,
+   "mana": 3,
+   "initialMana": 0
+  },
+  "ability_en": "Passive: Every 3rd attack is replaced with a rock that deals 120/180/270 %i:scaleAD% physical damage and grants Gnar 9% %i:scaleAP% Attack Speed."
+ },
+ {
+  "key": "DA_Gragas19",
+  "name_en": "Gragas",
+  "name_zh": "古拉加斯",
+  "aliases": [],
+  "cost": 2,
+  "traits": [
+   "DA_KDA19",
+   "DA_Juggernaut19"
+  ],
+  "unlockable": false,
+  "unlock_condition": [],
+  "stats": {
+   "hp": 950,
+   "damage": null,
+   "armor": 45,
+   "magicResist": 45,
+   "attackSpeed": 0.55,
+   "range": null,
+   "critChance": null,
+   "critMultiplier": null,
+   "mana": 80,
+   "initialMana": 30
+  },
+  "ability_en": "Become boisterous for 5 seconds, restoring 75/95.2/129.56 %i:scaleHealth% %i:scaleAP% Health per second and dealing 117/182.6/284.68 %i:scaleHealth% %i:scaleAP% bonus magic damage on attack.\n\nFor every 3-star K/DA ally, increase both effects by 15%. (Total Increase: ?)"
+ },
+ {
+  "key": "DA_Graves19",
+  "name_en": "Graves",
+  "name_zh": "格雷福斯",
+  "aliases": [],
+  "cost": 4,
+  "traits": [
+   "DA_OceanSong19",
+   "DA_Renegade19"
+  ],
+  "unlockable": false,
+  "unlock_condition": [],
+  "stats": {
+   "hp": 1100,
+   "damage": null,
+   "armor": 60,
+   "magicResist": 60,
+   "attackSpeed": 0.6,
+   "range": 2,
+   "critChance": null,
+   "critMultiplier": null,
+   "mana": 30,
+   "initialMana": 0
+  },
+  "ability_en": "For the next 2 attacks, gain 125% Attack Speed, dash to targets, and replace attacks with a cone of 5 bullets that deal 47/70/360 %i:scaleAD% %i:scaleAP% physical damage each. On kill, empower an additional attack."
+ },
+ {
+  "key": "DA_Gwen19",
+  "name_en": "Gwen",
+  "name_zh": "格温",
+  "aliases": [],
+  "cost": 5,
+  "traits": [
+   "DA_IonicSpark19",
+   "DA_Gwen19_UniqueTrait"
+  ],
+  "unlockable": true,
+  "unlock_condition": [
+   "Ionic Spark fans cheer 250 times."
+  ],
+  "stats": {
+   "hp": 1200,
+   "damage": null,
+   "armor": 60,
+   "magicResist": 60,
+   "attackSpeed": 0.8,
+   "range": 2,
+   "critChance": null,
+   "critMultiplier": null,
+   "mana": 100,
+   "initialMana": 0
+  },
+  "ability_en": "Passive: Attacks deal 60/90/1000 %i:scaleAP% bonus magic damage to the target and 22/35/500 %i:scaleAP% to other enemies in a cone. Dash to new targets.\n\nActive: Summon a massive pair of scissors over the battlefield. After a short delay, snip a horizontal line on the target, dealing 90/135/4000 %i:scaleAP% magic damage to all enemies hit + 830/1300/8000 %i:scaleAP% split between them. If 1 or fewer enemies are hit, refund 50/50/200 Mana."
+ },
+ {
+  "key": "DA_Illaoi19",
+  "name_en": "Illaoi",
+  "name_zh": "俄洛伊",
+  "aliases": [],
+  "cost": 2,
+  "traits": [
+   "DA_Illbeats19",
+   "DA_Frontman19"
+  ],
+  "unlockable": false,
+  "unlock_condition": [],
+  "stats": {
+   "hp": 950,
+   "damage": null,
+   "armor": 45,
+   "magicResist": 45,
+   "attackSpeed": 0.65,
+   "range": null,
+   "critChance": null,
+   "critMultiplier": null,
+   "mana": 90,
+   "initialMana": 30
+  },
+  "ability_en": "Active: Heal 275/325/525 %i:scaleAP% and deal 120/180/270 %i:scaleAP% magic damage in a 2 hex line.\n\nQuest: On cast during player combat, Illaoi gains 2 Fame + 1 more for every 10g you have, up to 70g. At 185 Fame, Illaoi goes Platinum, gaining 15% Durability and dropping 1 gold on cast instead.\n\n? (Current Fame: ?/185)? Illaoi has gone Platinum!?  (Gold Generated: ?)"
+ },
+ {
+  "key": "DA_Janna19",
+  "name_en": "Janna",
+  "name_zh": "迦娜",
+  "aliases": [],
+  "cost": 5,
+  "traits": [
+   "DA_Janna19_UniqueTrait",
+   "DA_Heavenscale19",
+   "DA_Prodigy19"
+  ],
+  "unlockable": true,
+  "unlock_condition": [
+   "Earn 25 interest while fielding Xayah."
+  ],
+  "stats": {
+   "hp": 900,
+   "damage": null,
+   "armor": 45,
+   "magicResist": 45,
+   "attackSpeed": 0.85,
+   "range": 4,
+   "critChance": null,
+   "critMultiplier": null,
+   "mana": 45,
+   "initialMana": 0
+  },
+  "ability_en": "Fire celestial dragons at up to 3 nearby enemies, each dealing 155/250/9999 %i:scaleAP% magic damage.\n\nAfter 4/4/1 casts, the arena is enveloped by the Heaven's Gale, dealing 1800/2700/9000 %i:scaleAP% magic damage to every enemy over 45 seconds."
+ },
+ {
+  "key": "DA_Jax19",
+  "name_en": "Jax",
+  "name_zh": "贾克斯",
+  "aliases": [],
+  "cost": 2,
+  "traits": [
+   "DA_EDM19",
+   "DA_Bodyguard19",
+   "DA_Swiftstriker19"
+  ],
+  "unlockable": false,
+  "unlock_condition": [],
+  "stats": {
+   "hp": 750,
+   "damage": null,
+   "armor": 50,
+   "magicResist": 50,
+   "attackSpeed": 0.75,
+   "range": null,
+   "critChance": null,
+   "critMultiplier": null,
+   "mana": 30,
+   "initialMana": 0
+  },
+  "ability_en": "Bash the current target, dealing 200/300/480 %i:scaleAP% magic damage and healing for 20% of damage dealt. Gain 15% Attack Speed for the rest of combat.\n\n? EDM Upgrade: ? Fire beams at the 2 nearest enemies that deal ? 50/75/115 %i:scaleAP%? 50/75/115 %i:scaleAP% magic damage, reduced by 40% for each enemy they pass through."
+ },
+ {
+  "key": "DA_Jhin19",
+  "name_en": "Jhin",
+  "name_zh": "烬",
+  "aliases": [],
+  "cost": 4,
+  "traits": [
+   "DA_Virtuosos19",
+   "DA_Encore19"
+  ],
+  "unlockable": false,
+  "unlock_condition": [],
+  "stats": {
+   "hp": 804,
+   "damage": null,
+   "armor": 44,
+   "magicResist": 44,
+   "attackSpeed": 0.84,
+   "range": 5,
+   "critChance": null,
+   "critMultiplier": null,
+   "mana": 4,
+   "initialMana": 4
+  },
+  "ability_en": "Passive: Convert 1% bonus Attack Speed into 0.8% Attack Damage.\n\nAttacks summon violins that attack in unison, dealing 27/41/124 %i:scaleAD% physical damage and Captivating the target for 4 seconds. Every 4th attack is empowered, dealing 94/141/848 %i:scaleAD% %i:scaleAP% physical damage and resetting the violins.\n\nOn the 4th sequence onwards, all violins remain out, Jhin gains infinite range, and attacks pierce, dealing 60% reduced damage for each target hit."
+ },
+ {
+  "key": "DA_Jinx19",
+  "name_en": "Jinx",
+  "name_zh": "金克丝",
+  "aliases": [],
+  "cost": 4,
+  "traits": [
+   "DA_IonicSpark19",
+   "DA_Hitmaker19"
+  ],
+  "unlockable": true,
+  "unlock_condition": [
+   "Unlock level: 7",
+   "3 items on an Ionic Spark or Hitmaker champion."
+  ],
+  "stats": {
+   "hp": 850,
+   "damage": null,
+   "armor": 40,
+   "magicResist": 40,
+   "attackSpeed": 0.8,
+   "range": 4,
+   "critChance": null,
+   "critMultiplier": null,
+   "mana": 90,
+   "initialMana": 30
+  },
+  "ability_en": "Rapidly fire ? %i:scaleAS% missiles at nearby enemies, each dealing 49/74/380 %i:scaleAD% %i:scaleAP% physical damage."
+ },
+ {
+  "key": "DA_KSante19",
+  "name_en": "K'Sante",
+  "name_zh": "奎桑提",
+  "aliases": [],
+  "cost": 3,
+  "traits": [
+   "DA_Heartsteel19",
+   "DA_Bodyguard19"
+  ],
+  "unlockable": false,
+  "unlock_condition": [],
+  "stats": {
+   "hp": 1100,
+   "damage": null,
+   "armor": 50,
+   "magicResist": 50,
+   "attackSpeed": 0.65,
+   "range": null,
+   "critChance": null,
+   "critMultiplier": null,
+   "mana": 140,
+   "initialMana": 70
+  },
+  "ability_en": "Gain 550/650/800 %i:scaleAP% Shield for 4 seconds. Charge and push the target, Stunning them and other enemies hit for 1.25 seconds. Then slam them, dealing 150/225/360 %i:scaleAD% physical damage. After charging, Taunt nearby enemies.\n\n? Heartsteel Upgrade: ? Gain ? 25? 25 Armor and Magic Resist and deal ? 50/75/120 %i:scaleArmor% %i:scaleMR%? 50/75/120 %i:scaleArmor% %i:scaleMR% bonus physical damage on attack."
+ },
+ {
+  "key": "DA_Kaisa19",
+  "name_en": "Kai'Sa",
+  "name_zh": "卡莎",
+  "aliases": [],
+  "cost": 3,
+  "traits": [
+   "DA_KDA19",
+   "DA_Trickshot19"
+  ],
+  "unlockable": false,
+  "unlock_condition": [],
+  "stats": {
+   "hp": 650,
+   "damage": null,
+   "armor": 35,
+   "magicResist": 35,
+   "attackSpeed": 0.75,
+   "range": 5,
+   "critChance": null,
+   "critMultiplier": null,
+   "mana": 30,
+   "initialMana": 0
+  },
+  "ability_en": "Passive: Every 3 attacks, fire 3 missiles that deal 39/59/95 %i:scaleAD% %i:scaleAP% physical damage.\n\nActive: Gain 15% Attack Speed for the rest of combat."
+ },
+ {
+  "key": "DA_Karthus19",
+  "name_en": "Karthus",
+  "name_zh": "卡尔萨斯",
+  "aliases": [],
+  "cost": 2,
+  "traits": [
+   "DA_Pentakill19",
+   "DA_Arcanist19"
+  ],
+  "unlockable": false,
+  "unlock_condition": [],
+  "stats": {
+   "hp": 550,
+   "damage": null,
+   "armor": 30,
+   "magicResist": 30,
+   "attackSpeed": 0.75,
+   "range": 4,
+   "critChance": null,
+   "critMultiplier": null,
+   "mana": 50,
+   "initialMana": 10
+  },
+  "ability_en": "After a brief delay, deal 440/660/1000 %i:scaleAP% magic damage to the current target. If they die, recast this ability at 70% effectiveness."
+ },
+ {
+  "key": "DA_Katarina19",
+  "name_en": "Katarina",
+  "name_zh": "卡特琳娜",
+  "aliases": [],
+  "cost": 1,
+  "traits": [
+   "DA_Virtuosos19",
+   "DA_Mosher19"
+  ],
+  "unlockable": false,
+  "unlock_condition": [],
+  "stats": {
+   "hp": 650,
+   "damage": null,
+   "armor": 35,
+   "magicResist": 35,
+   "attackSpeed": 0.75,
+   "range": null,
+   "critChance": null,
+   "critMultiplier": null,
+   "mana": 40,
+   "initialMana": 0
+  },
+  "ability_en": "Twirl, slashing adjacent enemies for 120/180/285 %i:scaleAP% magic damage. Then, eviscerate the current target, dealing 240/360/610 %i:scaleAP% magic damage to them. Enemies hit are Captivated for 8 seconds.\n\nCaptivated enemies grant bonuses to Classical champions."
+ },
+ {
+  "key": "DA_Kayle19",
+  "name_en": "Kayle",
+  "name_zh": "凯尔",
+  "aliases": [],
+  "cost": 4,
+  "traits": [
+   "DA_Pentakill19",
+   "DA_Swiftstriker19"
+  ],
+  "unlockable": true,
+  "unlock_condition": [
+   "Unlock level: 7",
+   "4 unique Pentakill or Swiftstriker champions."
+  ],
+  "stats": {
+   "hp": 850,
+   "damage": null,
+   "armor": 40,
+   "magicResist": 40,
+   "attackSpeed": 0.8,
+   "range": 4,
+   "critChance": null,
+   "critMultiplier": null,
+   "mana": 50,
+   "initialMana": 0
+  },
+  "ability_en": "Passive: Attacks deal 40/60/500 %i:scaleAP% bonus magic damage.\n\nActive: For 4 seconds, gain 80% Attack Speed, infinite range, and summon a sword with each attack. Afterwards, rain swords on the target, dealing 180/270/2000 %i:scaleAP% to all enemies within 2 hexes, plus 45/68/480 %i:scaleAP% magic damage to the target for each sword."
+ },
+ {
+  "key": "DA_Kayn19",
+  "name_en": "Kayn",
+  "name_zh": "凯隐",
+  "aliases": [],
+  "cost": 1,
+  "traits": [
+   "DA_Heartsteel19",
+   "DA_Mosher19"
+  ],
+  "unlockable": false,
+  "unlock_condition": [],
+  "stats": {
+   "hp": 650,
+   "damage": null,
+   "armor": 35,
+   "magicResist": 35,
+   "attackSpeed": 0.75,
+   "range": null,
+   "critChance": null,
+   "critMultiplier": null,
+   "mana": 30,
+   "initialMana": 0
+  },
+  "ability_en": "Dash and swipe, dealing 120/185/285 %i:scaleAD% %i:scaleAP% physical damage to enemies in a 2 hex line.\n\n? Heartsteel Upgrade: ? At 70% Health, turn into the Shadow Assassin, briefly becoming untargetable and dealing 35% bonus magic damage for the rest of combat."
+ },
+ {
+  "key": "DA_Kennen19",
+  "name_en": "Kennen",
+  "name_zh": "凯南",
+  "aliases": [],
+  "cost": 1,
+  "traits": [
+   "DA_TrueDamage19",
+   "DA_Bodyguard19"
+  ],
+  "unlockable": false,
+  "unlock_condition": [],
+  "stats": {
+   "hp": 700,
+   "damage": null,
+   "armor": 45,
+   "magicResist": 45,
+   "attackSpeed": 0.65,
+   "range": null,
+   "critChance": null,
+   "critMultiplier": null,
+   "mana": 0,
+   "initialMana": 0
+  },
+  "ability_en": "Passive: Reduce all incoming damage by 13/16/21 %i:scaleAP%. Every second, zap adjacent enemies, dealing 12/18/30 %i:scaleAP% magic damage."
+ },
+ {
+  "key": "DA_Kobuko19",
+  "name_en": "Kobuko",
+  "name_zh": "可酷伯",
+  "aliases": [],
+  "cost": 1,
+  "traits": [
+   "DA_GlitterBomb19",
+   "DA_Frontman19"
+  ],
+  "unlockable": true,
+  "unlock_condition": [
+   "2-star Ziggs with 1 item"
+  ],
+  "stats": {
+   "hp": 700,
+   "damage": null,
+   "armor": 40,
+   "magicResist": 40,
+   "attackSpeed": 0.6,
+   "range": null,
+   "critChance": null,
+   "critMultiplier": null,
+   "mana": 90,
+   "initialMana": 40
+  },
+  "ability_en": "Passive: Your strongest Kobuko gains bonus Health equal to 75% of your Hyperpop Hype. (Current Health: ?)\n\nActive: Amp Up for 8 seconds, healing 42/57.6/82.68 %i:scaleHealth% %i:scaleAP% each second."
+ },
+ {
+  "key": "DA_LeeSin19",
+  "name_en": "Lee Sin",
+  "name_zh": "李青",
+  "aliases": [],
+  "cost": 5,
+  "traits": [
+   "DA_Heavenscale19"
+  ],
+  "unlockable": true,
+  "unlock_condition": [
+   "Deal 40 player damage while fielding Xayah."
+  ],
+  "stats": {
+   "hp": 1200,
+   "damage": null,
+   "armor": 70,
+   "magicResist": 70,
+   "attackSpeed": 0.85,
+   "range": null,
+   "critChance": null,
+   "critMultiplier": null,
+   "mana": 50,
+   "initialMana": 0
+  },
+  "ability_en": "Unleash a devastating 2/2/99-part combo attack, starting from Dragon Slam and performing moves in sequence. Subsequent casts increase the length of the combo.\n\nDragon Slam: Deal 190/300/10560 %i:scaleAD% %i:scaleAP% physical damage to the target. Other enemies within 2 hexes take 40% of the damage.\n\nTempest Spin: Deal 256.5/405/14256 %i:scaleAD% %i:scaleAP% physical damage to the target, knocking them up for 1/1/10 second. Other enemies within 1 hex take 50% of the damage.\n\nCelestial Punch: Deal 475/750/26400 %i:scaleAD% %i:scaleAP% physical damage to the target and mark them. If they are already marked, the punch strikes their core, dealing 400% bonus true damage."
+ },
+ {
+  "key": "DA_Leona19",
+  "name_en": "Leona",
+  "name_zh": "蕾欧娜",
+  "aliases": [],
+  "cost": 4,
+  "traits": [
+   "DA_KDA19",
+   "DA_Bodyguard19",
+   "DA_Manager19"
+  ],
+  "unlockable": false,
+  "unlock_condition": [],
+  "stats": {
+   "hp": 1300,
+   "damage": null,
+   "armor": 60,
+   "magicResist": 60,
+   "attackSpeed": 0.65,
+   "range": null,
+   "critChance": null,
+   "critMultiplier": null,
+   "mana": 115,
+   "initialMana": 60
+  },
+  "ability_en": "Gain 600/750/2000 %i:scaleAP% Shield for 4 seconds. Call down 7/7/25 beams of light on nearby enemies, each dealing 50/75/1500 %i:scaleAP% magic damage and reducing their target's Magic Resist by 4."
+ },
+ {
+  "key": "DA_Lillia19",
+  "name_en": "Lillia",
+  "name_zh": "莉莉娅",
+  "aliases": [],
+  "cost": 1,
+  "traits": [
+   "DA_KDA19",
+   "DA_Bodyguard19"
+  ],
+  "unlockable": false,
+  "unlock_condition": [],
+  "stats": {
+   "hp": 700,
+   "damage": null,
+   "armor": 40,
+   "magicResist": 40,
+   "attackSpeed": 0.6,
+   "range": null,
+   "critChance": null,
+   "critMultiplier": null,
+   "mana": 100,
+   "initialMana": 40
+  },
+  "ability_en": "Heal 280/350/550 %i:scaleAP% Health and strike the target, dealing 120/180/270 %i:scaleAP% magic damage to enemies in a 1 hex radius and 10% Weakening them for 5 seconds.\n\nWeaken: reduce Damage Amp"
+ },
+ {
+  "key": "DA_Locke19",
+  "name_en": "Locke",
+  "name_zh": "洛克",
+  "aliases": [],
+  "cost": 4,
+  "traits": [
+   "DA_DemonVision19",
+   "DA_Swiftstriker19"
+  ],
+  "unlockable": false,
+  "unlock_condition": [],
+  "stats": {
+   "hp": null,
+   "damage": null,
+   "armor": 65,
+   "magicResist": 65,
+   "attackSpeed": 0.9,
+   "range": null,
+   "critChance": null,
+   "critMultiplier": null,
+   "mana": 25,
+   "initialMana": 0
+  },
+  "ability_en": "Passive: Attacks deal 45/68/500 %i:scaleAP% bonus magic damage. All damage Locke deals to enemies is increased by 15% for each mark he has applied to them.\n\nActive: Hurl 3 Soul Nails at the furthest enemy within 4 hexes, each dealing 15/22/400 %i:scaleAP% magic damage and marking all enemies hit. Then, teleport to the enemy and deal 125/185/2500 %i:scaleAP% magic damage."
+ },
+ {
+  "key": "DA_Lucian19",
+  "name_en": "Lucian",
+  "name_zh": "卢锡安",
+  "aliases": [],
+  "cost": 2,
+  "traits": [
+   "DA_Jazz19",
+   "DA_Hitmaker19",
+   "DA_Encore19"
+  ],
+  "unlockable": false,
+  "unlock_condition": [],
+  "stats": {
+   "hp": 550,
+   "damage": null,
+   "armor": 30,
+   "magicResist": 30,
+   "attackSpeed": 0.75,
+   "range": 4,
+   "critChance": null,
+   "critMultiplier": null,
+   "mana": 20,
+   "initialMana": 0
+  },
+  "ability_en": "Dash to a nearby hex, then fire 2 shots at target that each deal 93/142/218 %i:scaleAD% %i:scaleAP%  physical damage."
+ },
+ {
+  "key": "DA_Lulu19",
+  "name_en": "Lulu",
+  "name_zh": "璐璐",
+  "aliases": [],
+  "cost": 2,
+  "traits": [
+   "DA_GlitterBomb19",
+   "DA_Choreographer19"
+  ],
+  "unlockable": true,
+  "unlock_condition": [
+   "Have your Hyperpop champions cast 10 times with the trait active."
+  ],
+  "stats": {
+   "hp": 550,
+   "damage": null,
+   "armor": 30,
+   "magicResist": 30,
+   "attackSpeed": 0.75,
+   "range": 4,
+   "critChance": null,
+   "critMultiplier": null,
+   "mana": 40,
+   "initialMana": 0
+  },
+  "ability_en": "Rotate between 2 effects:\n\nWhimsy!: Grant an ally 80/90/100% %i:scaleAP% decaying Attack Speed and 20/30/45 %i:scaleAP% magic damage on hit for 5 seconds.\n\nWild Growth: Increase an ally's Health by 175/260/395 %i:scaleAP% for 5 seconds. While active, adjacent enemies take 20/30/45 %i:scaleAP% magic damage each second."
+ },
+ {
+  "key": "DA_Lux19",
+  "name_en": "Lux",
+  "name_zh": "拉克丝",
+  "aliases": [],
+  "cost": 2,
+  "traits": [
+   "DA_IonicSpark19",
+   "DA_Prodigy19"
+  ],
+  "unlockable": false,
+  "unlock_condition": [],
+  "stats": {
+   "hp": 550,
+   "damage": null,
+   "armor": 30,
+   "magicResist": 30,
+   "attackSpeed": 0.75,
+   "range": 4,
+   "critChance": null,
+   "critMultiplier": null,
+   "mana": 40,
+   "initialMana": 0
+  },
+  "ability_en": "Toss a prism into the air, then blast it with a beam of light. The beam splits, dealing 300/450/675 %i:scaleAP% magic damage to the target, and 160/240/360 %i:scaleAP% to another nearby enemy. For each one that dies, gain 8 Mana."
+ },
+ {
+  "key": "DA_Malzahar19",
+  "name_en": "Malzahar",
+  "name_zh": "玛尔扎哈",
+  "aliases": [],
+  "cost": 3,
+  "traits": [
+   "DA_Malzahar19_UniqueTrait",
+   "DA_Prodigy19"
+  ],
+  "unlockable": false,
+  "unlock_condition": [],
+  "stats": {
+   "hp": 800,
+   "damage": null,
+   "armor": 35,
+   "magicResist": 35,
+   "attackSpeed": 0.8,
+   "range": 4,
+   "critChance": null,
+   "critMultiplier": null,
+   "mana": 55,
+   "initialMana": 0
+  },
+  "ability_en": "Fire a beam at the target for 2 seconds, dealing 260/390/625 %i:scaleAP% magic damage. The energy rhythmically explodes 4 times, 30% Shredding enemies in a 1 hex area for 4 seconds, and dealing 36/54/86 %i:scaleAP% magic damage each time.\n\nShred: reduce Magic Resist"
+ },
+ {
+  "key": "DA_Mel19",
+  "name_en": "Mel",
+  "name_zh": "梅尔",
+  "aliases": [],
+  "cost": 4,
+  "traits": [
+   "DA_RnB19",
+   "DA_Arcanist19"
+  ],
+  "unlockable": false,
+  "unlock_condition": [],
+  "stats": {
+   "hp": 850,
+   "damage": null,
+   "armor": 40,
+   "magicResist": 40,
+   "attackSpeed": 0.75,
+   "range": 4,
+   "critChance": null,
+   "critMultiplier": null,
+   "mana": 40,
+   "initialMana": 0
+  },
+  "ability_en": "Fire 30/30/60 missiles split between the 3 closest enemies that each deal 19/29/200 %i:scaleAP% magic damage and apply a stack of Blues. For every 3 stacks of Blues, enemies take 5% more damage from this Ability."
+ },
+ {
+  "key": "DA_MissFortune19",
+  "name_en": "Miss Fortune",
+  "name_zh": "厄运小姐",
+  "aliases": [],
+  "cost": 5,
+  "traits": [
+   "DA_MissFortune19_UniqueTrait",
+   "DA_Hitmaker19"
+  ],
+  "unlockable": false,
+  "unlock_condition": [],
+  "stats": {
+   "hp": 900,
+   "damage": null,
+   "armor": 45,
+   "magicResist": 45,
+   "attackSpeed": 0.8,
+   "range": 4,
+   "critChance": null,
+   "critMultiplier": null,
+   "mana": 50,
+   "initialMana": 0
+  },
+  "ability_en": "Fire a pinball towards the target, dealing 165/250/2245 %i:scaleAD% %i:scaleAP% physical damage. After hitting an enemy, it continues bouncing until damaging enemies 12 times, reducing its damage by 30% each hit. (Minimum damage: 20%)"
+ },
+ {
+  "key": "DA_Mordekaiser19",
+  "name_en": "Mordekaiser",
+  "name_zh": "莫德凯撒",
+  "aliases": [],
+  "cost": 5,
+  "traits": [
+   "DA_Pentakill19"
+  ],
+  "unlockable": true,
+  "unlock_condition": [
+   "9 unique star levels of Pentakill."
+  ],
+  "stats": {
+   "hp": 1200,
+   "damage": null,
+   "armor": 65,
+   "magicResist": 65,
+   "attackSpeed": 0.5,
+   "range": null,
+   "critChance": null,
+   "critMultiplier": null,
+   "mana": 60,
+   "initialMana": 0
+  },
+  "ability_en": "Briefly gain 40% Durability. Summon a claw that deals 100/150/800 %i:scaleAP% magic damage in a massive line. The 4 closest enemies take 25% more damage and are pulled towards Mordekaiser.\n\nFor the rest of combat, gain 20% Omnivamp, +1 Attack Range, and replace attacks with a slam that deals 300/480/3000 %i:scaleAP% magic damage to the target and 70/105/1500 %i:scaleAP% damage to other enemies within 2 hexes."
+ },
+ {
+  "key": "DA_Nasus19",
+  "name_en": "Nasus",
+  "name_zh": "内瑟斯",
+  "aliases": [],
+  "cost": 2,
+  "traits": [
+   "DA_Virtuosos19",
+   "DA_Bodyguard19"
+  ],
+  "unlockable": false,
+  "unlock_condition": [],
+  "stats": {
+   "hp": 950,
+   "damage": null,
+   "armor": 45,
+   "magicResist": 45,
+   "attackSpeed": 0.6,
+   "range": null,
+   "critChance": null,
+   "critMultiplier": null,
+   "mana": 75,
+   "initialMana": 25
+  },
+  "ability_en": "Create a magnificent 2 hex field that lasts 5 seconds. While active, heal 100/130/225 %i:scaleAP% each second and allies within the field heal 20/30/50 %i:scaleAP%. Enemies take 30/45/70 %i:scaleAP% magic damage and are Captivated if they have less max Health than Nasus.\n\nCaptivated enemies grant bonuses to Classical champions."
+ },
+ {
+  "key": "DA_Neeko19",
+  "name_en": "Neeko",
+  "name_zh": "妮蔻",
+  "aliases": [],
+  "cost": 1,
+  "traits": [
+   "DA_KDA19",
+   "DA_Encore19",
+   "DA_Prodigy19"
+  ],
+  "unlockable": false,
+  "unlock_condition": [],
+  "stats": {
+   "hp": 500,
+   "damage": null,
+   "armor": 25,
+   "magicResist": 25,
+   "attackSpeed": 0.7,
+   "range": 4,
+   "critChance": null,
+   "critMultiplier": null,
+   "mana": 40,
+   "initialMana": 0
+  },
+  "ability_en": "Convene the K/DA fan club, throwing 3 confetti streams at the target that each deal 70/105/155 %i:scaleAP% magic damage. If they kill, permanently gain 1% Ability Power.\n\nCurrent Bonus: ? Ability Power"
+ },
+ {
+  "key": "DA_Nidalee19",
+  "name_en": "Nidalee",
+  "name_zh": "奈德丽",
+  "aliases": [],
+  "cost": 5,
+  "traits": [
+   "DA_Nidalee19_UniqueTrait",
+   "DA_Choreographer19"
+  ],
+  "unlockable": false,
+  "unlock_condition": [],
+  "stats": {
+   "hp": 1200,
+   "damage": null,
+   "armor": 65,
+   "magicResist": 65,
+   "attackSpeed": 0.8,
+   "range": 6,
+   "critChance": null,
+   "critMultiplier": null,
+   "mana": 45,
+   "initialMana": 20
+  },
+  "ability_en": "Pounce Party: Pounce 4/4/99 times on enemies, dealing 125/185/2000 %i:scaleAP% magic damage, increased by 40/40/75% each pounce.\n\nDance of Life: Heal 325/500/2000 %i:scaleAP%. Hurl a javelin at the target, dealing 360/540/3000 %i:scaleAP% magic damage and scattering 3 flowers around them. Flowers deal 80/120/500 %i:scaleAP% magic damage to enemies in a 1 Hex radius after a brief delay.\n\nCasts Pounce Party in Cougar Form and Dance of Life in Human form."
+ },
+ {
+  "key": "DA_Nunu19",
+  "name_en": "Nunu & Willump",
+  "name_zh": "努努和威朗普",
+  "aliases": [],
+  "cost": 5,
+  "traits": [
+   "DA_Nunu19_UniqueTrait",
+   "DA_Frontman19"
+  ],
+  "unlockable": false,
+  "unlock_condition": [],
+  "stats": {
+   "hp": 1200,
+   "damage": null,
+   "armor": 60,
+   "magicResist": 60,
+   "attackSpeed": 0.5,
+   "range": null,
+   "critChance": null,
+   "critMultiplier": null,
+   "mana": 75,
+   "initialMana": 20
+  },
+  "ability_en": "Passive: Gain 10/10/40 Mana Regen. Slowly roll around a disco ball, dealing ? %i:scaleAP% magic damage to all enemies it passes through.\n\nActive: For the rest of combat, move faster and increase the size and damage of the disco ball by 30/30/200%."
+ },
+ {
+  "key": "DA_Olaf19",
+  "name_en": "Olaf",
+  "name_zh": "奥拉夫",
+  "aliases": [],
+  "cost": 1,
+  "traits": [
+   "DA_Pentakill19",
+   "DA_DemonVision19",
+   "DA_Juggernaut19"
+  ],
+  "unlockable": false,
+  "unlock_condition": [],
+  "stats": {
+   "hp": 650,
+   "damage": null,
+   "armor": 40,
+   "magicResist": 40,
+   "attackSpeed": 0.6,
+   "range": null,
+   "critChance": null,
+   "critMultiplier": null,
+   "mana": 0,
+   "initialMana": 0
+  },
+  "ability_en": "Passive: On attack, heal 18.5/27.7/46.06 %i:scaleHealth% %i:scaleAP%.\n\nOn death, instead heal to full and gain 100% Attack Speed, but continuously lose 22% max Health each second."
+ },
+ {
+  "key": "DA_Pyke19",
+  "name_en": "Pyke",
+  "name_zh": "派克",
+  "aliases": [],
+  "cost": 5,
+  "traits": [
+   "DA_DemonVision19",
+   "DA_Renegade19"
+  ],
+  "unlockable": true,
+  "unlock_condition": [
+   "Unlock level: 7",
+   "Have 85 or more gold at the end of combat."
+  ],
+  "stats": {
+   "hp": 1200,
+   "damage": null,
+   "armor": 65,
+   "magicResist": 65,
+   "attackSpeed": 0.9,
+   "range": null,
+   "critChance": null,
+   "critMultiplier": null,
+   "mana": 30,
+   "initialMana": 0
+  },
+  "ability_en": "Passive: Whenever an enemy drops below 10/10/93% %i:scaleAP% max Health, instantly cast on them, then dash back to the current target.\n\nActive: Deal 320/515/4000 %i:scaleAD% physical damage to the target and 100/150/800 %i:scaleAD% to all other enemies in an X shape. Execute any enemies below 10/10/93% %i:scaleAP% Health."
+ },
+ {
+  "key": "DA_Qiyana19",
+  "name_en": "Qiyana",
+  "name_zh": "奇亚娜",
+  "aliases": [],
+  "cost": 2,
+  "traits": [
+   "DA_TrueDamage19",
+   "DA_Renegade19"
+  ],
+  "unlockable": false,
+  "unlock_condition": [],
+  "stats": {
+   "hp": 750,
+   "damage": null,
+   "armor": 40,
+   "magicResist": 40,
+   "attackSpeed": 0.8,
+   "range": null,
+   "critChance": null,
+   "critMultiplier": null,
+   "mana": 40,
+   "initialMana": 0
+  },
+  "ability_en": "Passive: Qiyana's ring changes color periodically, giving her Ability bonus effects.\n\nActive: Dash to strike enemies in a line, dealing 240/360/545 %i:scaleAD% %i:scaleAP% physical damage to the target and 120/180/272.5 %i:scaleAD% %i:scaleAP% to other enemies hit.\n\nRed: Deal 20% bonus damage.\nGreen: Heal for 20% of damage dealt.\nBlue: Refund 10 Mana.\nGold: Gain 1 gold and randomly use another effect. (Gold Gained: ?)"
+ },
+ {
+  "key": "DA_Rakan19",
+  "name_en": "Rakan",
+  "name_zh": "洛",
+  "aliases": [],
+  "cost": 7,
+  "traits": [
+   "DA_Rakan19_UniqueTrait",
+   "DA_Choreographer19"
+  ],
+  "unlockable": true,
+  "unlock_condition": [
+   "Win 4 combats in a row at Level 8+\nLose 3 combats in a row at Level 8+"
+  ],
+  "stats": {
+   "hp": 1450,
+   "damage": null,
+   "armor": 80,
+   "magicResist": 80,
+   "attackSpeed": 0.9,
+   "range": 2,
+   "critChance": null,
+   "critMultiplier": null,
+   "mana": 55,
+   "initialMana": 0
+  },
+  "ability_en": "Dash to a nearby group of enemies, then fling 8/8/32 feathers split amongst enemies within 1 hex, each dealing 115/190/2400 %i:scaleAP% magic damage.\n\nThe main Rakan hits enemies within 2 hexes and briefly knocks up them up."
+ },
+ {
+  "key": "DA_Rell19",
+  "name_en": "Rell",
+  "name_zh": "芮尔",
+  "aliases": [],
+  "cost": 5,
+  "traits": [
+   "DA_RnB19",
+   "DA_Rell19_UniqueTrait"
+  ],
+  "unlockable": false,
+  "unlock_condition": [],
+  "stats": {
+   "hp": 1400,
+   "damage": null,
+   "armor": 65,
+   "magicResist": 65,
+   "attackSpeed": 0.7,
+   "range": null,
+   "critChance": null,
+   "critMultiplier": null,
+   "mana": 100,
+   "initialMana": 40
+  },
+  "ability_en": "Rhythm Blaster: For 4 seconds, gain 650/800/2000 %i:scaleAP% Shield and summon 3 speakers. Each second, they blast a wave of sound, dealing 104/156/1950 %i:scaleArmor% %i:scaleMR% magic damage to enemies hit.\n\nMetal Pony Club: Slam into a crowd of enemies, dealing 124.8/187.2/39000 %i:scaleArmor% %i:scaleMR% magic damage to the center enemy and 187.2/280.8/39000 %i:scaleArmor% %i:scaleMR% damage split among enemies within 2 hexes.\n\nCasts Rhythm Blaster while unmounted and Metal Pony Club while mounted."
+ },
+ {
+  "key": "DA_RenataGlasc19",
+  "name_en": "Renata Glasc",
+  "name_zh": "烈娜塔·戈拉斯克",
+  "aliases": [],
+  "cost": 2,
+  "traits": [
+   "DA_Virtuosos19",
+   "DA_Choreographer19"
+  ],
+  "unlockable": false,
+  "unlock_condition": [],
+  "stats": {
+   "hp": 550,
+   "damage": null,
+   "armor": 30,
+   "magicResist": 30,
+   "attackSpeed": 0.75,
+   "range": 4,
+   "critChance": null,
+   "critMultiplier": null,
+   "mana": 45,
+   "initialMana": 0
+  },
+  "ability_en": "Fire a musical bar at the target, applying 2 stacks of Toxin. Toxin stacks deal 160/240/580 %i:scaleAP% magic damage over 15 seconds. Additionally, apply 1 stack of Toxin to 2 nearby enemies, prioritizing unpoisoned enemies.\n\nEnemies are Captivated for 3 seconds upon Toxin application, increased to 6 seconds if their star level is less than Renata's.\n\nCaptivated enemies grant bonuses to Classical champions."
+ },
+ {
+  "key": "DA_Renekton19",
+  "name_en": "Renekton",
+  "name_zh": "雷克顿",
+  "aliases": [],
+  "cost": 2,
+  "traits": [
+   "DA_OceanSong19",
+   "DA_Frontman19"
+  ],
+  "unlockable": false,
+  "unlock_condition": [],
+  "stats": {
+   "hp": 950,
+   "damage": null,
+   "armor": 40,
+   "magicResist": 40,
+   "attackSpeed": 0.65,
+   "range": null,
+   "critChance": null,
+   "critMultiplier": null,
+   "mana": 110,
+   "initialMana": 60
+  },
+  "ability_en": "Grow larger, gaining 180/230/325 %i:scaleAP% max Health for the rest of combat. Then spin, dealing 176/281.8/486.24 %i:scaleHealth% %i:scaleAD% physical damage to adjacent enemies."
+ },
+ {
+  "key": "DA_Samira19",
+  "name_en": "Samira",
+  "name_zh": "莎弥拉",
+  "aliases": [],
+  "cost": 2,
+  "traits": [
+   "DA_Virtuosos19",
+   "DA_Renegade19",
+   "DA_Trickshot19"
+  ],
+  "unlockable": true,
+  "unlock_condition": [
+   "2 items on a Classical, Renegade, or Trickshot champion."
+  ],
+  "stats": {
+   "hp": 550,
+   "damage": null,
+   "armor": 30,
+   "magicResist": 30,
+   "attackSpeed": 0.75,
+   "range": 4,
+   "critChance": null,
+   "critMultiplier": null,
+   "mana": 55,
+   "initialMana": 0
+  },
+  "ability_en": "Passive: When Samira critically strikes an enemy, they become Captivated for 7 seconds.\n\nActive: Fire 10 bullets at the current target, each dealing 42/63/95 %i:scaleAD% %i:scaleAP% damage.\n\nCaptivated enemies grant bonuses to Classical champions."
+ },
+ {
+  "key": "DA_Senna19",
+  "name_en": "Senna",
+  "name_zh": "赛娜",
+  "aliases": [],
+  "cost": 3,
+  "traits": [
+   "DA_TrueDamage19",
+   "DA_Hitmaker19"
+  ],
+  "unlockable": false,
+  "unlock_condition": [],
+  "stats": {
+   "hp": 650,
+   "damage": null,
+   "armor": 35,
+   "magicResist": 35,
+   "attackSpeed": 0.75,
+   "range": 4,
+   "critChance": null,
+   "critMultiplier": null,
+   "mana": 20,
+   "initialMana": 0
+  },
+  "ability_en": "Blast the target, dealing 200/300/480 %i:scaleAD% %i:scaleAP% physical damage and marking them. If they are marked, detonate it instead, dealing 300/450/720 %i:scaleAD% %i:scaleAP% damage.\n\nOn detonation or killing a marked enemy, gain 8% Damage Amp until the end of combat."
+ },
+ {
+  "key": "DA_Seraphine19_Indie",
+  "name_en": "Seraphine",
+  "name_zh": "萨勒芬妮",
+  "aliases": [],
+  "cost": 2,
+  "traits": [
+   "DA_Seraphine19_IndieTrait"
+  ],
+  "unlockable": true,
+  "unlock_condition": [
+   "Reroll 4 times before Stage 2 Carousel."
+  ],
+  "stats": {
+   "hp": 700,
+   "damage": null,
+   "armor": 30,
+   "magicResist": 30,
+   "attackSpeed": 0.75,
+   "range": 4,
+   "critChance": null,
+   "critMultiplier": null,
+   "mana": 50,
+   "initialMana": 0
+  },
+  "ability_en": "Indie: Release a stream of notes at the target while posing for the fans, dealing 550/825/1160 %i:scaleAP% magic damage over 2.5 seconds.\n\nRising Star: Release bonus notes at nearby enemies.\n\nSuperstar: Toss high notes at every enemy."
+ },
+ {
+  "key": "DA_Sett19",
+  "name_en": "Sett",
+  "name_zh": "瑟提",
+  "aliases": [],
+  "cost": 1,
+  "traits": [
+   "DA_Heartsteel19",
+   "DA_Frontman19"
+  ],
+  "unlockable": false,
+  "unlock_condition": [],
+  "stats": {
+   "hp": 700,
+   "damage": null,
+   "armor": 30,
+   "magicResist": 30,
+   "attackSpeed": 0.6,
+   "range": null,
+   "critChance": null,
+   "critMultiplier": null,
+   "mana": 90,
+   "initialMana": 30
+  },
+  "ability_en": "Passive: Gain 30% more max Health from all sources.\n\nActive: Heal 228/260/311 %i:scaleAP% %i:scaleHealth%. Strike the target twice, dealing 49/88/159 %i:scaleHealth% physical damage on each hit.\n\n? Heartsteel Upgrade: ? Every 4 seconds, heal 4% max Health, increased by up to 100% based on missing Health."
+ },
+ {
+  "key": "DA_Shyvana19",
+  "name_en": "Shyvana",
+  "name_zh": "希瓦娜",
+  "aliases": [],
+  "cost": 4,
+  "traits": [
+   "DA_IonicSpark19",
+   "DA_Frontman19"
+  ],
+  "unlockable": false,
+  "unlock_condition": [],
+  "stats": {
+   "hp": null,
+   "damage": null,
+   "armor": 60,
+   "magicResist": 60,
+   "attackSpeed": 0.65,
+   "range": null,
+   "critChance": null,
+   "critMultiplier": null,
+   "mana": 100,
+   "initialMana": 40
+  },
+  "ability_en": "Passive: At 70/70/95% Health, transform into Dragon Form. While transformed, gain 250/450/3000 max Health, 150/150/250% Attack Speed, and every 3rd attacks deals 100/150/3000 %i:scaleAP% bonus magic damage in a 1 hex area.\n\nActive: Gain ? %i:scaleHealth% %i:scaleAP% Shield for 4 seconds."
+ },
+ {
+  "key": "DA_Smeech19",
+  "name_en": "Smeech",
+  "name_zh": "史密奇",
+  "aliases": [],
+  "cost": 7,
+  "traits": [
+   "DA_Jazz19",
+   "DA_Mosher19"
+  ],
+  "unlockable": true,
+  "unlock_condition": [
+   "Unlock level: 9",
+   "Activate 9 or more non-unique traits."
+  ],
+  "stats": {
+   "hp": 1300,
+   "damage": null,
+   "armor": 65,
+   "magicResist": 65,
+   "attackSpeed": 0.9,
+   "range": null,
+   "critChance": null,
+   "critMultiplier": null,
+   "mana": 4,
+   "initialMana": 0
+  },
+  "ability_en": "Passive: Gain between 1/1/4 and 4/4/10 Beats per attack. Every 4 seconds, cast.\n\nActive: Gain 250/375/40000 %i:scaleAP% Shield for 3/3/10 seconds and deal 100/150/4000 %i:scaleAD% physical damage to all enemies within 2 hexes. Then strike the current target 4 times, each dealing 215/325/2600 %i:scaleAD% physical damage + 12/18/350 %i:scaleAD% per Beat.\n\nAfter unleashing 15 Beats, gain an emblem of a trait you don't have active and increase the number of Beats required.\n\n(Unleashed Beats: ?/15)"
+ },
+ {
+  "key": "DA_Sona19",
+  "name_en": "Sona",
+  "name_zh": "娑娜",
+  "aliases": [],
+  "cost": 7,
+  "traits": [
+   "DA_Sona19_UniqueTrait",
+   "DA_Collab19"
+  ],
+  "unlockable": true,
+  "unlock_condition": [
+   "Unlock level: 10",
+   "Collab champions are inspired 20 times during player combat."
+  ],
+  "stats": {
+   "hp": null,
+   "damage": null,
+   "armor": 50,
+   "magicResist": 50,
+   "attackSpeed": 0.8,
+   "range": 10,
+   "critChance": null,
+   "critMultiplier": null,
+   "mana": 240,
+   "initialMana": 0
+  },
+  "ability_en": "Passive: Cannot attack, instead every 3 seconds, gain ? Mana, deal 120/180/1000 %i:scaleAP% magic damage to the 3/3/10 nearest enemies, and 2/2/5 allies gain 40/65/9999 %i:scaleAP% Shield for 3/3/10 seconds. Sona is Unstoppable.\n\nActive: Unleash a sonic wave across the battlefield, dealing 1500/2400/9999999 %i:scaleAP% magic damage split between all enemies and Stunning them for 2/2/30 seconds. Allies gain 250/450/99999 %i:scaleAP% Shield split amongst allies for 5/5/10 seconds."
+ },
+ {
+  "key": "DA_Swain19",
+  "name_en": "Swain",
+  "name_zh": "斯维因",
+  "aliases": [],
+  "cost": 3,
+  "traits": [
+   "DA_DemonVision19",
+   "DA_Arcanist19",
+   "DA_Frontman19"
+  ],
+  "unlockable": false,
+  "unlock_condition": [],
+  "stats": {
+   "hp": 1100,
+   "damage": null,
+   "armor": 50,
+   "magicResist": 50,
+   "attackSpeed": 0.6,
+   "range": null,
+   "critChance": null,
+   "critMultiplier": null,
+   "mana": 120,
+   "initialMana": 70
+  },
+  "ability_en": "Enter Demon Form, gaining 220/275/400 %i:scaleAP% max Health and dealing 20/30/48 %i:scaleAP% magic damage to adjacent enemies every second. Subsequent casts heal 275/350/475 %i:scaleAP% and increase damage by 5/8/12 %i:scaleAP%."
+ },
+ {
+  "key": "DA_Syndra19",
+  "name_en": "Syndra",
+  "name_zh": "辛德拉",
+  "aliases": [],
+  "cost": 3,
+  "traits": [
+   "DA_OceanSong19",
+   "DA_Choreographer19"
+  ],
+  "unlockable": false,
+  "unlock_condition": [],
+  "stats": {
+   "hp": 650,
+   "damage": null,
+   "armor": 35,
+   "magicResist": 35,
+   "attackSpeed": 0.75,
+   "range": 4,
+   "critChance": null,
+   "critMultiplier": null,
+   "mana": 30,
+   "initialMana": 0
+  },
+  "ability_en": "Spike a volleyball at target, dealing 330/495/790 %i:scaleAP% magic damage. It bounces to an enemy behind them with the least items, dealing 110/165/265 %i:scaleAP% magic damage."
+ },
+ {
+  "key": "DA_Taliyah19",
+  "name_en": "Taliyah",
+  "name_zh": "塔莉垭",
+  "aliases": [],
+  "cost": 5,
+  "traits": [
+   "DA_OceanSong19",
+   "DA_Encore19"
+  ],
+  "unlockable": true,
+  "unlock_condition": [
+   "A champion of each cost starts in a Beach Pop hex."
+  ],
+  "stats": {
+   "hp": 950,
+   "damage": null,
+   "armor": 50,
+   "magicResist": 50,
+   "attackSpeed": 0.8,
+   "range": 4,
+   "critChance": null,
+   "critMultiplier": null,
+   "mana": 40,
+   "initialMana": 0
+  },
+  "ability_en": "Throw 3 rocks at the target, each dealing 200/300/2000 %i:scaleAP% magic damage.\n\nEvery 3/3/1rd cast, quickly reposition and surf in a line instead. Enemies hit take 160/240/2000 %i:scaleAP% + 3/4/50% %i:scaleAP% max Health magic damage and are briefly knocked up."
+ },
+ {
+  "key": "DA_Taric19",
+  "name_en": "Taric",
+  "name_zh": "塔里克",
+  "aliases": [],
+  "cost": 1,
+  "traits": [
+   "DA_OceanSong19",
+   "DA_Juggernaut19"
+  ],
+  "unlockable": false,
+  "unlock_condition": [],
+  "stats": {
+   "hp": 700,
+   "damage": null,
+   "armor": 40,
+   "magicResist": 40,
+   "attackSpeed": 0.65,
+   "range": null,
+   "critChance": null,
+   "critMultiplier": null,
+   "mana": 90,
+   "initialMana": 30
+  },
+  "ability_en": "Grant 275/350/500 %i:scaleAP% Shield to Taric and a nearby damaged ally for 4 seconds."
+ },
+ {
+  "key": "DA_Teemo19",
+  "name_en": "Teemo",
+  "name_zh": "提莫",
+  "aliases": [],
+  "cost": 5,
+  "traits": [
+   "DA_GlitterBomb19",
+   "DA_Teemo19_UniqueTrait"
+  ],
+  "unlockable": true,
+  "unlock_condition": [
+   "Collect 900 Hyperpop Hype."
+  ],
+  "stats": {
+   "hp": 900,
+   "damage": null,
+   "armor": 45,
+   "magicResist": 45,
+   "attackSpeed": 0.8,
+   "range": 4,
+   "critChance": null,
+   "critMultiplier": null,
+   "mana": 100,
+   "initialMana": 0
+  },
+  "ability_en": "Passive: Attacks apply Viral, dealing 85/130/1337 %i:scaleAP% magic damage over 15 seconds. Infected enemies become zombies on death, seeking out unaffected enemies and exploding, dealing 70/105/800 %i:scaleAP% damage to adjacent enemies and applying Viral.\n\nActive: Launch a mushroom that applies Viral to enemies in a 3 hex radius and deals 460/725/13337 %i:scaleAP% magic damage, reduced by 20% per hex away from the center."
+ },
+ {
+  "key": "DA_Thresh19",
+  "name_en": "Thresh",
+  "name_zh": "锤石",
+  "aliases": [],
+  "cost": 4,
+  "traits": [
+   "DA_Virtuosos19",
+   "DA_Frontman19"
+  ],
+  "unlockable": true,
+  "unlock_condition": [
+   "Enemies spend 275 seconds Captivated by Classical."
+  ],
+  "stats": {
+   "hp": 1200,
+   "damage": null,
+   "armor": 60,
+   "magicResist": 60,
+   "attackSpeed": 0.6,
+   "range": null,
+   "critChance": null,
+   "critMultiplier": null,
+   "mana": 100,
+   "initialMana": 40
+  },
+  "ability_en": "Passive: Every 6 seconds, Captivate the farthest enemy who is not already Captivated for 12 seconds.\n\nActive: Heal 300/400/2000 %i:scaleAP%. Then drain 80/100/1000 %i:scaleAP% max Health from up to 3 nearby enemies over 3 seconds. While draining, gain 15% Durability.\n\nCaptivated enemies grant bonuses to Classical champions."
+ },
+ {
+  "key": "DA_Tibbers19",
+  "name_en": "Tibbers",
+  "name_zh": "提伯斯",
+  "aliases": [],
+  "cost": 3,
+  "traits": [
+   "DA_IonicSpark19",
+   "DA_Bodyguard19"
+  ],
+  "unlockable": true,
+  "unlock_condition": [
+   "2-star Annie holding 1 item."
+  ],
+  "stats": {
+   "hp": null,
+   "damage": null,
+   "armor": 50,
+   "magicResist": 50,
+   "attackSpeed": 0.65,
+   "range": null,
+   "critChance": null,
+   "critMultiplier": null,
+   "mana": 100,
+   "initialMana": 40
+  },
+  "ability_en": "Passive: At 30% Health or when your strongest Annie dies, become enraged, gaining 300/500/800 max Health, 100% Attack Damage, and 200% Attack Speed that decays over 6 seconds.\n\nActive: Gain 550/650/800 %i:scaleAP% Shield for 4 seconds. If enraged, refresh the decaying Attack Speed."
+ },
+ {
+  "key": "DA_Tristana19",
+  "name_en": "Tristana",
+  "name_zh": "崔丝塔娜",
+  "aliases": [],
+  "cost": 2,
+  "traits": [
+   "DA_GlitterBomb19",
+   "DA_Hitmaker19"
+  ],
+  "unlockable": true,
+  "unlock_condition": [
+   "Get 5 kills with Hyperpop active."
+  ],
+  "stats": {
+   "hp": 550,
+   "damage": null,
+   "armor": 30,
+   "magicResist": 30,
+   "attackSpeed": 0.75,
+   "range": 4,
+   "critChance": null,
+   "critMultiplier": null,
+   "mana": 55,
+   "initialMana": 0
+  },
+  "ability_en": "Throw bombs at 3 nearby enemies and detonate them, each dealing 140/210/315 %i:scaleAD% %i:scaleAP% physical damage. The final blast deals 280/420/630 %i:scaleAD% %i:scaleAP% damage instead."
+ },
+ {
+  "key": "DA_TwistedFate19",
+  "name_en": "Twisted Fate",
+  "name_zh": "崔斯特",
+  "aliases": [],
+  "cost": 5,
+  "traits": [
+   "DA_TwistedFate19_UniqueTrait",
+   "DA_Trickshot19"
+  ],
+  "unlockable": false,
+  "unlock_condition": [],
+  "stats": {
+   "hp": 900,
+   "damage": null,
+   "armor": 45,
+   "magicResist": 45,
+   "attackSpeed": 0.8,
+   "range": 4,
+   "critChance": null,
+   "critMultiplier": null,
+   "mana": 50,
+   "initialMana": 0
+  },
+  "ability_en": "Passive: At Combat Start, draw a card for each champion in the shop. If your shop has refreshed this round, gain loot based on the cards drawn!\n\n? 1 or 2 of a Kind: 1/1/100 Gold\n? 3 of a Kind: Random champion\n? 4 of a Kind: Mystery Box\n? 5 of a Kind: Royale Mystery Box!\n\nActive: The next 5 attacks gain 100% Attack Speed and are replaced with cards that deal 100/150/2000 %i:scaleAP% magic damage to the target and 30/45/1000 %i:scaleAP% magic damage to 2 nearby enemies."
+ },
+ {
+  "key": "DA_Varus19",
+  "name_en": "Varus",
+  "name_zh": "韦鲁斯",
+  "aliases": [],
+  "cost": 1,
+  "traits": [
+   "DA_DemonVision19",
+   "DA_Encore19"
+  ],
+  "unlockable": false,
+  "unlock_condition": [],
+  "stats": {
+   "hp": 500,
+   "damage": null,
+   "armor": 25,
+   "magicResist": 25,
+   "attackSpeed": 0.7,
+   "range": 4,
+   "critChance": null,
+   "critMultiplier": null,
+   "mana": 70,
+   "initialMana": 30
+  },
+  "ability_en": "Fire a hail of arrows, dealing 275/415/660 %i:scaleAD% %i:scaleAP% physical damage to the target and 137.5/207.5/330 %i:scaleAD% %i:scaleAP% damage to adjacent enemies. 20% Slow them for 4 seconds.\n\nSlow: Reduce Attack Speed"
+ },
+ {
+  "key": "DA_Vayne19",
+  "name_en": "Vayne",
+  "name_zh": "薇恩",
+  "aliases": [],
+  "cost": 4,
+  "traits": [
+   "DA_DemonVision19",
+   "DA_Trickshot19"
+  ],
+  "unlockable": true,
+  "unlock_condition": [
+   "Unlock level: 7",
+   "5 unique star levels of Rock or Trickshot."
+  ],
+  "stats": {
+   "hp": 850,
+   "damage": null,
+   "armor": 40,
+   "magicResist": 40,
+   "attackSpeed": 0.8,
+   "range": 5,
+   "critChance": null,
+   "critMultiplier": null,
+   "mana": 50,
+   "initialMana": 0
+  },
+  "ability_en": "Passive: On cast or when hit, tumble and gain 50% %i:scaleAP% Durability for 2 seconds. (4 second cooldown)\n\nActive: Gain demonic power, enhancing the next 3 attacks to deal 175/265/2400 %i:scaleAD% physical damage + 1.5/2.5/20% of the target's max Health as true damage."
+ },
+ {
+  "key": "DA_Vi19",
+  "name_en": "Vi",
+  "name_zh": "蔚",
+  "aliases": [],
+  "cost": 5,
+  "traits": [
+   "DA_EDM19",
+   "DA_Juggernaut19"
+  ],
+  "unlockable": false,
+  "unlock_condition": [],
+  "stats": {
+   "hp": 1200,
+   "damage": null,
+   "armor": 65,
+   "magicResist": 65,
+   "attackSpeed": 0.9,
+   "range": null,
+   "critChance": null,
+   "critMultiplier": null,
+   "mana": 50,
+   "initialMana": 0
+  },
+  "ability_en": "Summon 2 giant hologram fists. Gain 300/400/500 %i:scaleAP% Shield for 2 seconds and grant 125/165/215 %i:scaleAP% Shield to 2/2/10 nearby allies. Slam the target 5/5/40 times, each dealing 130/200/1000 %i:scaleAD% physical damage to them and 35/55/400 %i:scaleAD% damage to all other enemies within 2 hexes.\n\n? EDM Upgrade: ? Slam one more time and heal 15% of damage dealt by this ability."
+ },
+ {
+  "key": "DA_Viego19",
+  "name_en": "Viego",
+  "name_zh": "佛耶戈",
+  "aliases": [],
+  "cost": 3,
+  "traits": [
+   "DA_Pentakill19",
+   "DA_Choreographer19",
+   "DA_Mosher19"
+  ],
+  "unlockable": false,
+  "unlock_condition": [],
+  "stats": {
+   "hp": 850,
+   "damage": null,
+   "armor": 55,
+   "magicResist": 55,
+   "attackSpeed": 0.8,
+   "range": null,
+   "critChance": null,
+   "critMultiplier": null,
+   "mana": 40,
+   "initialMana": 0
+  },
+  "ability_en": "Summon ? swords around the target. After a brief delay, impale them, dealing 31/47/74 %i:scaleAD% %i:scaleAP% physical damage per sword.\n\nEvery 8 takedowns, gain a permanent sword. (Current Takedowns: ?)"
+ },
+ {
+  "key": "DA_Vladimir19",
+  "name_en": "Vladimir",
+  "name_zh": "弗拉基米尔",
+  "aliases": [],
+  "cost": 5,
+  "traits": [
+   "DA_Virtuosos19",
+   "DA_Arcanist19"
+  ],
+  "unlockable": true,
+  "unlock_condition": [
+   "Unlock level: 8",
+   "Only 1 champion in the 2 front rows of the battlefield."
+  ],
+  "stats": {
+   "hp": 1150,
+   "damage": null,
+   "armor": 60,
+   "magicResist": 60,
+   "attackSpeed": 0.75,
+   "range": 2,
+   "critChance": null,
+   "critMultiplier": null,
+   "mana": 40,
+   "initialMana": 0
+  },
+  "ability_en": "Passive: Gain 30/30/100% Omnivamp. Debuffed enemies are Captivated.\n\nActive: Deal 120/180/999 %i:scaleAP% magic damage to the 3 nearest enemies and Captivate them for 3 seconds.\n\nEvery 5/5/1th cast, drop a chandelier on the board. It deals 400/640/9999 %i:scaleAP% magic damage to all enemies, reduced by 10% per hex they are away from the epicenter.\n\nDebuffs: Burn, Wound, Shred, Sunder, Mana Reave, Weaken, Slow, Vunerable"
+ },
+ {
+  "key": "DA_Wukong19",
+  "name_en": "Wukong",
+  "name_zh": "孙悟空",
+  "aliases": [],
+  "cost": 4,
+  "traits": [
+   "DA_Heavenscale19"
+  ],
+  "unlockable": true,
+  "unlock_condition": [
+   "Allies deal 25000 damage while fielding Xayah."
+  ],
+  "stats": {
+   "hp": 1350,
+   "damage": null,
+   "armor": 65,
+   "magicResist": 65,
+   "attackSpeed": 0.65,
+   "range": null,
+   "critChance": null,
+   "critMultiplier": null,
+   "mana": 100,
+   "initialMana": 40
+  },
+  "ability_en": "Heal 483/644.4/2349.92 %i:scaleHealth% %i:scaleAP% and send out 6 clones in a 2 Hex circle that quickly return. Clones steal 5 Armor and Magic Resist from enemies they pass through and deal 30/45/2500 %i:scaleAD% physical damage. When they return, Wukong gains the stolen defenses."
+ },
+ {
+  "key": "DA_Xayah19",
+  "name_en": "Xayah",
+  "name_zh": "霞",
+  "aliases": [],
+  "cost": 4,
+  "traits": [
+   "DA_Heavenscale19",
+   "DA_Hitmaker19"
+  ],
+  "unlockable": false,
+  "unlock_condition": [],
+  "stats": {
+   "hp": 850,
+   "damage": null,
+   "armor": 40,
+   "magicResist": 40,
+   "attackSpeed": 0.8,
+   "range": 4,
+   "critChance": null,
+   "critMultiplier": null,
+   "mana": 60,
+   "initialMana": 0
+  },
+  "ability_en": "Summon 30/30/60 feathers that strike the target, each dealing 25/38/166 %i:scaleAD% %i:scaleAP% physical damage and reducing Armor by 1."
+ },
+ {
+  "key": "DA_Yasuo19",
+  "name_en": "Yasuo",
+  "name_zh": "亚索",
+  "aliases": [],
+  "cost": 4,
+  "traits": [
+   "DA_TrueDamage19",
+   "DA_Mosher19"
+  ],
+  "unlockable": true,
+  "unlock_condition": [
+   "Unlock level: 7",
+   "6 unique star levels of True Damage or Slayer champions."
+  ],
+  "stats": {
+   "hp": 1100,
+   "damage": null,
+   "armor": 65,
+   "magicResist": 65,
+   "attackSpeed": 0.85,
+   "range": null,
+   "critChance": null,
+   "critMultiplier": null,
+   "mana": 30,
+   "initialMana": 0
+  },
+  "ability_en": "Dash and thrust forward, dealing 180/270/1400 %i:scaleAD% physical damage to enemies in a line.\n\nEvery 3rd cast, knock up the target and deal 400/600/2500 %i:scaleAD% physical damage. Then slam them down, dealing 210/315/2200 %i:scaleAD% %i:scaleAP% physical damage to enemies within 1/1/2 Hex."
+ },
+ {
+  "key": "DA_Yone19",
+  "name_en": "Yone",
+  "name_zh": "永恩",
+  "aliases": [],
+  "cost": 4,
+  "traits": [
+   "DA_Heartsteel19",
+   "DA_Mosher19"
+  ],
+  "unlockable": false,
+  "unlock_condition": [],
+  "stats": {
+   "hp": 1150,
+   "damage": null,
+   "armor": 70,
+   "magicResist": 70,
+   "attackSpeed": 0.85,
+   "range": null,
+   "critChance": null,
+   "critMultiplier": null,
+   "mana": 50,
+   "initialMana": 0
+  },
+  "ability_en": "Passive: This ability scales Attack Damage or Ability Power, whichever is higher. Attacks deal 55/82/123 %i:scaleAD% physical damage.\n\nActive: Rapidly strike the target and up to 2 nearby enemies 10/10/30 times, each dealing 42/63/350 %i:scaleAD% physical damage. After the assault, unleash a massive slash that deals 200/300/1500 %i:scaleAD% physical damage to target.\n\n? Heartsteel Upgrade: ? Casts strike 2 more times and ignore ? 25%? 25% of Armor."
+ },
+ {
+  "key": "DA_Yorick19",
+  "name_en": "Yorick",
+  "name_zh": "约里克",
+  "aliases": [],
+  "cost": 4,
+  "traits": [
+   "DA_Pentakill19",
+   "DA_Juggernaut19"
+  ],
+  "unlockable": false,
+  "unlock_condition": [],
+  "stats": {
+   "hp": 1300,
+   "damage": null,
+   "armor": 60,
+   "magicResist": 60,
+   "attackSpeed": 0.6,
+   "range": null,
+   "critChance": null,
+   "critMultiplier": null,
+   "mana": 100,
+   "initialMana": 50
+  },
+  "ability_en": "Play an epic solo, restoring 544/712/2337 %i:scaleHealth% %i:scaleAP% Health and creating a 2 Hex zone that deals 25/40/1250 %i:scaleAP% magic damage each second to enemies. The final note deals 100/150/2400 %i:scaleAP% damage to enemies within and 20% Slows them for 4 seconds.\n\nSlow: Reduce Attack Speed"
+ },
+ {
+  "key": "DA_Yunara19",
+  "name_en": "Yunara",
+  "name_zh": "芸阿娜",
+  "aliases": [],
+  "cost": 1,
+  "traits": [
+   "DA_IonicSpark19",
+   "DA_Swiftstriker19"
+  ],
+  "unlockable": false,
+  "unlock_condition": [],
+  "stats": {
+   "hp": 500,
+   "damage": null,
+   "armor": 25,
+   "magicResist": 25,
+   "attackSpeed": 0.7,
+   "range": 4,
+   "critChance": null,
+   "critMultiplier": null,
+   "mana": 80,
+   "initialMana": 50
+  },
+  "ability_en": "For the rest of combat, attacks fire an additional orb that deals 16/25/37 %i:scaleAD% %i:scaleAP% physical damage."
+ },
+ {
+  "key": "DA_Yuumi19",
+  "name_en": "Yuumi",
+  "name_zh": "悠米",
+  "aliases": [],
+  "cost": 4,
+  "traits": [
+   "DA_Illbeats19",
+   "DA_Encore19"
+  ],
+  "unlockable": false,
+  "unlock_condition": [],
+  "stats": {
+   "hp": 850,
+   "damage": null,
+   "armor": 40,
+   "magicResist": 40,
+   "attackSpeed": 0.8,
+   "range": 4,
+   "critChance": null,
+   "critMultiplier": null,
+   "mana": 20,
+   "initialMana": 0
+  },
+  "ability_en": "Throw a spinning disc that deals 195/295/1500 %i:scaleAP% magic damage and stacks on the target's head, reducing their Magic Resist by 1 every second.\n\nWhen they have 5 discs, the stack topples over, dealing 40% of the stacked discs' total damage to the target and another 40% split among 4 nearby enemies.\n\nIf an enemy dies with a disc, it passes to another enemy."
+ },
+ {
+  "key": "DA_Zac19",
+  "name_en": "Zac",
+  "name_zh": "扎克",
+  "aliases": [],
+  "cost": 4,
+  "traits": [
+   "DA_OceanSong19",
+   "DA_Juggernaut19"
+  ],
+  "unlockable": true,
+  "unlock_condition": [
+   "Unlock level: 7",
+   "5 unique Beach Pop or Juggernaut champions."
+  ],
+  "stats": {
+   "hp": 1300,
+   "damage": null,
+   "armor": 60,
+   "magicResist": 60,
+   "attackSpeed": 0.6,
+   "range": null,
+   "critChance": null,
+   "critMultiplier": null,
+   "mana": 110,
+   "initialMana": 60
+  },
+  "ability_en": "Charge up for 2/2/1 seconds, gaining 15/15/50% Durability and healing for 631/805.8/3005.44 %i:scaleAP% %i:scaleHealth%. Then leap and crash on the target, dealing 250/375/3500 %i:scaleAP% magic damage to adjacent enemies and briefly knocking them up."
+ },
+ {
+  "key": "DA_Zeri19",
+  "name_en": "Zeri",
+  "name_zh": "泽丽",
+  "aliases": [],
+  "cost": 5,
+  "traits": [
+   "DA_Zeri19_UniqueTrait",
+   "DA_Swiftstriker19"
+  ],
+  "unlockable": false,
+  "unlock_condition": [],
+  "stats": {
+   "hp": 900,
+   "damage": null,
+   "armor": 45,
+   "magicResist": 45,
+   "attackSpeed": 0.8,
+   "range": 4,
+   "critChance": null,
+   "critMultiplier": null,
+   "mana": 150,
+   "initialMana": 0
+  },
+  "ability_en": "Quickly dash around the arena, aiming 6 lasers at the current target. Lasers fire in rapid succession, each dealing 165/245/1500 %i:scaleAD% %i:scaleAP% physical damage to enemies hit and ignoring 40% of their Armor."
+ },
+ {
+  "key": "DA_Ziggs19",
+  "name_en": "Ziggs",
+  "name_zh": "吉格斯",
+  "aliases": [],
+  "cost": 1,
+  "traits": [
+   "DA_GlitterBomb19",
+   "DA_Arcanist19",
+   "DA_Swiftstriker19"
+  ],
+  "unlockable": false,
+  "unlock_condition": [],
+  "stats": {
+   "hp": 500,
+   "damage": null,
+   "armor": 25,
+   "magicResist": 25,
+   "attackSpeed": 0.7,
+   "range": 4,
+   "critChance": null,
+   "critMultiplier": null,
+   "mana": 50,
+   "initialMana": 0
+  },
+  "ability_en": "Passive: Attacks deal 40/60/90 %i:scaleAP% bonus magic damage.\n\nActive: Throw a bomb at the target that deals 155/235/355 %i:scaleAP% magic damage to them and 70/105/160 %i:scaleAP% magic damage to adjacent enemies."
+ },
+ {
+  "key": "DA_Zoe19",
+  "name_en": "Zoe",
+  "name_zh": "佐伊",
+  "aliases": [],
+  "cost": 1,
+  "traits": [
+   "DA_OceanSong19",
+   "DA_Arcanist19"
+  ],
+  "unlockable": false,
+  "unlock_condition": [],
+  "stats": {
+   "hp": 500,
+   "damage": null,
+   "armor": 25,
+   "magicResist": 25,
+   "attackSpeed": 0.7,
+   "range": 4,
+   "critChance": null,
+   "critMultiplier": null,
+   "mana": 90,
+   "initialMana": 15
+  },
+  "ability_en": "Fire a paddle ball backwards and redirect it towards the farthest enemy, dealing 470/705/1200 %i:scaleAP% magic damage to the first enemy hit. If they die, the ball ricochets, dealing excess damage to the next enemy hit."
+ }
+]

@@ -1,0 +1,2762 @@
+[
+ {
+  "key": "DA_18_FOURcing",
+  "name_en": "FOURcing",
+  "name_zh": "四之力",
+  "tier": "gold",
+  "description_en": "Gain a random 4-cost champion. For each item equipped to that champion, your team gains 100 health.",
+  "description_zh": "获得一个随机4费弈子。该弈子每携带1件装备，你的队伍获得100生命值。"
+ },
+ {
+  "key": "DA_18_WeightTheWorth",
+  "name_en": "Weight The Worth",
+  "name_zh": "等待得值",
+  "tier": "gold",
+  "description_en": "The first time you 3-star a champion, gain a copy of them each round for the rest of the game. 3-starring the same champion again grants additional copies. Gain a Lesser Champion Duplicator.",
+  "description_zh": "你首次将1个弈子升至3星时，在剩余游戏时间内的每回合都会获得1个其1星复制体。将与该弈子相同的弈子再次升至3星时，还会提供更多的1星复制体。获得1个【次级英雄复制器】。"
+ },
+ {
+  "key": "DA_19_AimHigh",
+  "name_en": "Aim High",
+  "name_zh": "志存高远",
+  "tier": "gold",
+  "description_en": "The first 2 times you purchase a unique unlockable 5-cost champion, gain a recommended item for them.",
+  "description_zh": "你接下来2次购买1个独特的可解锁5费弈子时，获得该弈子的1件推荐装备。"
+ },
+ {
+  "key": "DA_19_ArcanistCirclet",
+  "name_en": "Arcanist Circlet",
+  "name_zh": "法师之环",
+  "tier": "prismatic",
+  "description_en": "Gain an Arcanist Emblem, a Tear of the Goddess, and a Swain.",
+  "description_zh": "获得1个【法师纹章】、1个【女神之泪】和1个【斯维因】。"
+ },
+ {
+  "key": "DA_19_ArcanistCrown",
+  "name_en": "Arcanist Crown",
+  "name_zh": "法师之冕",
+  "tier": "prismatic",
+  "description_en": "Gain an Arcanist Emblem, a Jeweled Gauntlet, and a Swain.",
+  "description_zh": "获得1个【法师纹章】、1个【珠光护手】和1个【斯维因】。"
+ },
+ {
+  "key": "DA_19_ChoreographerCirclet",
+  "name_en": "Choreographer Circlet",
+  "name_zh": "编舞师之环",
+  "tier": "prismatic",
+  "description_en": "Gain a Choreographer Emblem, a Giant's Belt, and a Garen.",
+  "description_zh": "获得1个【编舞师纹章】、1个【巨人腰带】和1个【盖伦】。"
+ },
+ {
+  "key": "DA_19_ChoreographerCrown",
+  "name_en": "Choreographer Crown",
+  "name_zh": "编舞师之冕",
+  "tier": "prismatic",
+  "description_en": "Gain a Choreographer Emblem, an Adaptive Helm, and a Syndra.",
+  "description_zh": "获得1个【编舞师纹章】、1个【适应性头盔】和1个【辛德拉】。"
+ },
+ {
+  "key": "DA_19_DemonVisionCirclet",
+  "name_en": "Rock Circlet",
+  "name_zh": "摇滚恶魔之环",
+  "tier": "prismatic",
+  "description_en": "Gain a Rock Emblem, a Needlessly Large Rod, and a Swain.",
+  "description_zh": "获得1个【摇滚恶魔纹章】、1个【无用大棒】和1个【斯维因】。"
+ },
+ {
+  "key": "DA_19_DemonVisionCrown",
+  "name_en": "Rock Crown",
+  "name_zh": "摇滚恶魔之冕",
+  "tier": "prismatic",
+  "description_en": "Gain a Rock Emblem, a Hand Of Justice, and a Camille.",
+  "description_zh": "获得1个【摇滚恶魔纹章】、1个【正义之手】和1个【卡蜜尔】。"
+ },
+ {
+  "key": "DA_19_HeartsteelCirclet",
+  "name_en": "Heartsteel Circlet",
+  "name_zh": "心之钢之环",
+  "tier": "prismatic",
+  "description_en": "Gain a Heartsteel Emblem, a Sparring Gloves, and a K'Sante.",
+  "description_zh": "获得1个【心之钢纹章】、1个【拳套】和1个【奎桑提】。"
+ },
+ {
+  "key": "DA_19_HeartsteelCrown",
+  "name_en": "Heartsteel Crown",
+  "name_zh": "心之钢之冕",
+  "tier": "prismatic",
+  "description_en": "Gain a Heartsteel Emblem, a Steadfast Heart, and a K'Sante.",
+  "description_zh": "获得1个【心之钢纹章】、1个【坚定之心】和1个【奎桑提】。"
+ },
+ {
+  "key": "DA_19_HeartsteelPrismaticTour",
+  "name_en": "Heartsteel Prismatic Tour",
+  "name_zh": "棱彩巡演：心之钢",
+  "tier": "prismatic",
+  "description_en": "Gain the Heartsteel Prismatic Quest, 3 Heartsteel champions, a Lucky Item Chest, and 7 gold.\n\nHave Heartsteel allies deal damage, block damage, and heal health with 7 Heartsteel active!",
+  "description_zh": "获得【心之钢】棱彩任务、3个【心之钢】弈子、1个【幸运装备宝箱】和7金币。\n\n在【(7)心之钢】激活时，让【心之钢】友军造成伤害、格挡伤害和治疗生命值！"
+ },
+ {
+  "key": "DA_19_HeartsteelPrismaticTourPlus",
+  "name_en": "Heartsteel Prismatic Tour+",
+  "name_zh": "棱彩巡演：心之钢+",
+  "tier": "prismatic",
+  "description_en": "Gain the Heartsteel Prismatic Quest, 3 Heartsteel champions, 3 components, and 2 gold.\n\nHave Heartsteel allies deal damage, block damage, and heal health with 7 Heartsteel active!",
+  "description_zh": "获得【心之钢】棱彩任务、3个【心之钢】弈子、3件基础装备和2金币。\n\n在激活【(7)心之钢】的情况下，让【心之钢】友军造成伤害、格挡伤害和治疗生命值！"
+ },
+ {
+  "key": "DA_19_HitmakerCirclet",
+  "name_en": "Hitmaker Circlet",
+  "name_zh": "音乐制作人之环",
+  "tier": "prismatic",
+  "description_en": "Gain a Hitmaker Emblem, a B.F. Sword, and a Senna.",
+  "description_zh": "获得1个【音乐制作人纹章】、1个【暴风大剑】和1个【赛娜】。"
+ },
+ {
+  "key": "DA_19_HitmakerCrown",
+  "name_en": "Hitmaker Crown",
+  "name_zh": "音乐制作人之冕",
+  "tier": "prismatic",
+  "description_en": "Gain a Hitmaker Emblem, an Infinity Edge, and a Senna.",
+  "description_zh": "获得1个【音乐制作人纹章】、1个【无尽之刃】和1个【赛娜】。"
+ },
+ {
+  "key": "DA_19_IllBeatsCirclet",
+  "name_en": "Illbeats Circlet",
+  "name_zh": "大触打击乐之环",
+  "tier": "prismatic",
+  "description_en": "Gain an Illbeats Emblem, a Tear Of The Goddess, and a Draven.",
+  "description_zh": "获得1个【大触打击乐纹章】、1个【女神之泪】和1个【德莱文】。"
+ },
+ {
+  "key": "DA_19_IllBeatsCrown",
+  "name_en": "Illbeats Crown",
+  "name_zh": "大触打击乐之冕",
+  "tier": "prismatic",
+  "description_en": "Gain an Illbeats Emblem, a Spear of Shojin, and a Draven.",
+  "description_zh": "获得1个【大触打击乐纹章】、1个【朔极之矛】和1个【德莱文】。"
+ },
+ {
+  "key": "DA_19_IonicSparkCirclet",
+  "name_en": "Ionic Spark Circlet",
+  "name_zh": "离子火花之环",
+  "tier": "prismatic",
+  "description_en": "Gain an Ionic Spark Emblem, a Needlessly Large Rod, and a Briar.",
+  "description_zh": "获得1个【离子火花纹章】、1个【无用大棒】和1个【贝蕾亚】。"
+ },
+ {
+  "key": "DA_19_IonicSparkCrown",
+  "name_en": "Ionic Spark Crown",
+  "name_zh": "离子火花之冕",
+  "tier": "prismatic",
+  "description_en": "Gain an Ionic Spark Emblem, a Negatron Cloak, and an Elise.",
+  "description_zh": "获得1个【离子火花纹章】、1个【负极斗篷】和1个【伊莉丝】。"
+ },
+ {
+  "key": "DA_19_IonicSparkPrismaticTour",
+  "name_en": "Ionic Spark Prismatic Tour",
+  "name_zh": "棱彩巡演：离子火花",
+  "tier": "prismatic",
+  "description_en": "Gain the Ionic Spark Prismatic Quest, 3 Ionic Spark champions, a Lucky Item Chest, and 7 gold.\n\nWith 7 Ionic Spark active, collect album signatures over 10 rounds, then field 10 Ionic Spark!",
+  "description_zh": "获得【离子火花】棱彩任务、3个【离子火花】弈子、1个【幸运装备宝箱】和7金币。\n\n在激活【(7)离子火花】的情况下，在10个回合内收集专辑签名，然后登场【(10)离子火花】！"
+ },
+ {
+  "key": "DA_19_IonicSparkPrismaticTourPlus",
+  "name_en": "Ionic Spark Prismatic Tour+",
+  "name_zh": "棱彩巡演：离子火花+",
+  "tier": "prismatic",
+  "description_en": "Gain the Ionic Spark Prismatic Quest, 3 Ionic Spark champions, 2 components, and 10 gold.\n\nWith 7 Ionic Spark active, collect album signatures over 10 rounds, then field 10 Ionic Spark!",
+  "description_zh": "获得【离子火花】棱彩任务、3个【离子火花】弈子、2件基础装备和10金币。\n\n在激活【(7)离子火花】的情况下，在10个回合内收集专辑签名，然后登场【(10)离子火花】！"
+ },
+ {
+  "key": "DA_19_JazzCirclet",
+  "name_en": "Jazz Circlet",
+  "name_zh": "爵士乐之环",
+  "tier": "prismatic",
+  "description_en": "Gain a Jazz Emblem, a Recurve Bow, and a Bard.",
+  "description_zh": "获得1个【爵士乐纹章】、1个【反曲之弓】和1个【巴德】。"
+ },
+ {
+  "key": "DA_19_JazzCrown",
+  "name_en": "Jazz Crown",
+  "name_zh": "爵士乐之冕",
+  "tier": "prismatic",
+  "description_en": "Gain a Jazz Emblem, a Spirit Visage, and a Galio.",
+  "description_zh": "获得1个【爵士乐纹章】、1个【振奋盔甲】和1个【加里奥】。"
+ },
+ {
+  "key": "DA_19_KDACirclet",
+  "name_en": "K/DA Circlet",
+  "name_zh": "K/DA之环",
+  "tier": "prismatic",
+  "description_en": "Gain a K/DA Emblem, a Needlessly Large Rod, and a Kai'Sa.",
+  "description_zh": "获得1个【K/DA纹章】、1个【无用大棒】和1个【卡莎】。"
+ },
+ {
+  "key": "DA_19_KDACrown",
+  "name_en": "K/DA Crown",
+  "name_zh": "K/DA之冕",
+  "tier": "prismatic",
+  "description_en": "Gain a K/DA Emblem, a Needlessly Large Rod, and a Neeko.",
+  "description_zh": "获得1个【K/DA纹章】、1个【无用大棒】和1个【妮蔻】。"
+ },
+ {
+  "key": "DA_19_KDAPrismaticTour",
+  "name_en": "K/DA Prismatic Tour",
+  "name_zh": "棱彩巡演：K/DA",
+  "tier": "prismatic",
+  "description_en": "Gain the K/DA Prismatic Quest, 3 K/DA champions, 2 Tiny Duplicators, a Lesser Champion Duplicator, and 10 gold.\n\nReach 21 star levels of K/DA champions!",
+  "description_zh": "获得【K/DA】棱彩任务、3个【K/DA】弈子、2个【微型英雄复制器】、1个【次级英雄复制器】和10金币。\n\n【K/DA】的弈子总星级达到21！"
+ },
+ {
+  "key": "DA_19_KDAPrismaticTourPlus",
+  "name_en": "K/DA Prismatic Tour+",
+  "name_zh": "棱彩巡演：K/DA+",
+  "tier": "prismatic",
+  "description_en": "Gain the K/DA Prismatic Quest, 3 K/DA champions, 1 Tiny Duplicators, 1 Lesser Champion Duplicators, and 6 free rerolls.\n\nReach 21 star levels of K/DA champions!",
+  "description_zh": "获得【K/DA】棱彩任务、3个【K/DA】弈子、1个【微型英雄复制器】、1个【次级英雄复制器】和6次免费刷新。\n\n【K/DA】的弈子总星级达到21 ！"
+ },
+ {
+  "key": "DA_19_MosherCirclet",
+  "name_en": "Slayer Circlet",
+  "name_zh": "舞者之环",
+  "tier": "prismatic",
+  "description_en": "Gain a Slayer Emblem, a Chain Vest, and a Briar.",
+  "description_zh": "获得1个【舞者纹章】、1个【锁子甲】和1个【贝蕾亚】。"
+ },
+ {
+  "key": "DA_19_MosherCrown",
+  "name_en": "Slayer Crown",
+  "name_zh": "舞者之冕",
+  "tier": "prismatic",
+  "description_en": "Gain a Slayer Emblem, a Titan's Resolve, and a Camille.",
+  "description_zh": "获得1个【舞者纹章】、1个【泰坦的坚决】和1个【卡蜜尔】。"
+ },
+ {
+  "key": "DA_19_OceanSongCirclet",
+  "name_en": "Beach Pop Circlet",
+  "name_zh": "海之歌之环",
+  "tier": "prismatic",
+  "description_en": "Gain a Beach Pop Emblem, a Sparring Gloves, and a Syndra.",
+  "description_zh": "获得1个【海之歌纹章】、1个【拳套】和1个【辛德拉】。"
+ },
+ {
+  "key": "DA_19_OceanSongCrown",
+  "name_en": "Beach Pop Crown",
+  "name_zh": "海之歌之冕",
+  "tier": "prismatic",
+  "description_en": "Gain a Beach Pop Emblem, a Blue Buff, and a Syndra.",
+  "description_zh": "获得1个【海之歌纹章】、1个【蓝霸符】和1个【辛德拉】。"
+ },
+ {
+  "key": "DA_19_PentakillCirclet",
+  "name_en": "Pentakill Circlet",
+  "name_zh": "五杀乐队之环",
+  "tier": "prismatic",
+  "description_en": "Gain a Pentakill Emblem, a Negatron Cloak, and a Viego.",
+  "description_zh": "获得1个【五杀乐队纹章】、1个【负极斗篷】和1个【佛耶戈】。"
+ },
+ {
+  "key": "DA_19_PentakillCrown",
+  "name_en": "Pentakill Crown",
+  "name_zh": "五杀乐队之冕",
+  "tier": "prismatic",
+  "description_en": "Gain a Pentakill Emblem, a Recurve Bow, and a Gnar.",
+  "description_zh": "获得1个【五杀乐队纹章】、1个【反曲之弓】和1个【纳尔】。"
+ },
+ {
+  "key": "DA_19_PentakillPrismaticTour",
+  "name_en": "Pentakill Prismatic Tour",
+  "name_zh": "棱彩巡演：五杀乐队",
+  "tier": "prismatic",
+  "description_en": "Gain the Pentakill Prismatic Quest, 3 Pentakill champions, a Lucky Item Chest, and 7 gold.\n\nWith 7 Pentakill active, have the Lightbringer get kills and reach level 10!",
+  "description_zh": "获得【五杀乐队】棱彩任务、3个【五杀乐队】弈子、1个【幸运装备宝箱】和7金币。\n\n在激活【(7)五杀乐队】的情况下，让【光明使者】拿到多杀并到达10级！"
+ },
+ {
+  "key": "DA_19_PentakillPrismaticTourPlus",
+  "name_en": "Pentakill Prismatic Tour+",
+  "name_zh": "棱彩巡演：五杀乐队+",
+  "tier": "prismatic",
+  "description_en": "Gain the Pentakill Prismatic Quest, 3 Pentakill champions, 2 components, and 10 gold.\n\nWith 7 Pentakill active, have the Lightbringer get kills and reach level 10!",
+  "description_zh": "获得【五杀乐队】棱彩任务、3个【五杀乐队】弈子、2件基础装备和10金币。\n\n在激活【(7)五杀乐队】的情况下，让【光明使者】拿到多杀并到达10级！"
+ },
+ {
+  "key": "DA_19_PyramidScheme",
+  "name_en": "Pyramid Scheme",
+  "name_zh": "金字塔骗局",
+  "tier": "prismatic",
+  "description_en": "After fighting a player who isn't in the Pyramid Scheme, steal 3 gold from them and give them a weaker copy of this augment.\n\nRound Start: Gain 1 gold per player in the Scheme, or 10 gold if all players are in the Scheme",
+  "description_zh": "与尚未加入金字塔骗局的玩家战斗后，从他们身上偷取3金币，并给予他们该强化符文的弱化版本。\n\n回合开始时：每有1个加入金字塔骗局的玩家，就会获得1金币；如果所有玩家都已加入金字塔骗局，则获得10金币"
+ },
+ {
+  "key": "DA_19_RareCollection",
+  "name_en": "Rare Collection",
+  "name_zh": "稀有珍藏",
+  "tier": "gold",
+  "description_en": "Your team gains 40 Health and 3% Attack Speed per unique unlockable champion fielded.",
+  "description_zh": "你的棋盘上每有1个不同的可解锁弈子，你的队伍就会获得40生命值和3%攻击速度。"
+ },
+ {
+  "key": "DA_19_RenegadeCirclet",
+  "name_en": "Renegade Circlet",
+  "name_zh": "非主流之环",
+  "tier": "prismatic",
+  "description_en": "Gain a Renegade Emblem, a Sparring Gloves, and a 2-star Qiyana.",
+  "description_zh": "获得1个【非主流纹章】、1个【拳套】和1个2星【奇亚娜】。"
+ },
+ {
+  "key": "DA_19_RenegadeCrown",
+  "name_en": "Renegade Crown",
+  "name_zh": "非主流之冕",
+  "tier": "prismatic",
+  "description_en": "Gain a Renegade Emblem, a Hand of Justice, and a Qiyana.",
+  "description_zh": "获得1个【非主流纹章】、1个【正义之手】和1个【奇亚娜】。"
+ },
+ {
+  "key": "DA_19_SwiftstrikerCirclet",
+  "name_en": "Swiftstriker Circlet",
+  "name_zh": "迅击鼓手之环",
+  "tier": "prismatic",
+  "description_en": "Gain a Swiftstriker Emblem, a Recurve Bow, and a Bard.",
+  "description_zh": "获得1个【迅击鼓手纹章】、1个【反曲之弓】和1个【巴德】。"
+ },
+ {
+  "key": "DA_19_SwiftstrikerCrown",
+  "name_en": "Swiftstriker Crown",
+  "name_zh": "迅击鼓手之冕",
+  "tier": "prismatic",
+  "description_en": "Gain a Swiftstriker Emblem, a Rabadon's Deathcap, and a Bard.",
+  "description_zh": "获得1个【迅击鼓手纹章】、1个【灭世者的死亡之帽】和1个【巴德】。"
+ },
+ {
+  "key": "DA_19_TrueDamageCirclet",
+  "name_en": "True Damage Circlet",
+  "name_zh": "真实伤害之环",
+  "tier": "prismatic",
+  "description_en": "Gain a True Damage Emblem, a Giant's Belt, and an Ekko.",
+  "description_zh": "获得1个【真实伤害纹章】、1个【巨人腰带】和1个【艾克】。"
+ },
+ {
+  "key": "DA_19_TrueDamageCrown",
+  "name_en": "True Damage Crown",
+  "name_zh": "真实伤害之冕",
+  "tier": "prismatic",
+  "description_en": "Gain a True Damage Emblem, an Infinity Edge, and a Senna.",
+  "description_zh": "获得1个【真实伤害纹章】、1个【无尽之刃】和1个【赛娜】。"
+ },
+ {
+  "key": "DA_19_TrueDamagePrismaticTour",
+  "name_en": "True Damage Prismatic Tour",
+  "name_zh": "棱彩巡演：真实伤害",
+  "tier": "prismatic",
+  "description_en": "Gain the True Damage Prismatic Quest, 3 True Damage champions, 3 components, and 2 gold.\n\nHit the right sequence of wins and losses with 5 True Damage active!",
+  "description_zh": "获得【真实伤害】棱彩任务、3个【真实伤害】弈子、3件基础装备和2金币。\n\n在激活【(5)真实伤害】的情况下，完成正确的胜负序列！"
+ },
+ {
+  "key": "DA_19_VirtuososCirclet",
+  "name_en": "Classical Circlet",
+  "name_zh": "古典乐之环",
+  "tier": "prismatic",
+  "description_en": "Gain a Classical Emblem, a Tear of the Goddess, and a 2-star Renata.",
+  "description_zh": "获得1个【古典乐纹章】、1个【女神之泪】和1个2星【烈娜塔】。"
+ },
+ {
+  "key": "DA_19_VirtuososCrown",
+  "name_en": "Classical Crown",
+  "name_zh": "古典乐之冕",
+  "tier": "prismatic",
+  "description_en": "Gain a Classical Emblem, a Gargoyle Stoneplate, and a Nasus.",
+  "description_zh": "获得1个【古典乐纹章】、1个【石像鬼石板甲】和1个【内瑟斯】。"
+ },
+ {
+  "key": "DA_AdvancedLoan",
+  "name_en": "Advanced Loan",
+  "name_zh": "高级贷款",
+  "tier": "gold",
+  "description_en": "Gain 24 Gold. Your next augment is one tier lower.",
+  "description_zh": "获得24金币。你的下一个强化符文阶位降低一级。"
+ },
+ {
+  "key": "DA_AdvancedLoanPlus",
+  "name_en": "Advanced Loan+",
+  "name_zh": "高级贷款+",
+  "tier": "gold",
+  "description_en": "Gain 33 Gold. Your next augment is one tier lower.",
+  "description_zh": "获得33金币。你的下一个强化符文阶位降低一阶。"
+ },
+ {
+  "key": "DA_AllThatShimmers",
+  "name_en": "All That Shimmers",
+  "name_zh": "闪若金鳞",
+  "tier": "gold",
+  "description_en": "Choose a gold-generating Artifact. Gain a Magnetic Remover.",
+  "description_zh": "选择一个生成金币的神器。获得1个【装备拆卸器】。"
+ },
+ {
+  "key": "DA_AllThatShimmers+",
+  "name_en": "All That Shimmers+",
+  "name_zh": "闪若金鳞+",
+  "tier": "gold",
+  "description_en": "Choose a gold-generating Artifact. Gain a Magnetic Remover and 4 gold.",
+  "description_zh": "选择一个生成金币的神器。获得1个【装备拆卸器】和4金币。"
+ },
+ {
+  "key": "DA_Annie19_HeroAugment",
+  "name_en": "Tibbers! I Can't See the Stage",
+  "name_zh": "举高点，提伯斯！我看不到舞台",
+  "tier": "gold",
+  "description_en": "Gain an Annie and unlock Tibbers. Your strongest Annie becomes a Magic Caster that leaps onto your strongest Tibbers at the start of combat.",
+  "description_zh": "获得1个【安妮】并解锁【提伯斯】。你最强大的那个【安妮】成为一个魔法术师，在战斗开始时会跳到你最强大的那个【提伯斯】身上。"
+ },
+ {
+  "key": "DA_ArcaneViktory",
+  "name_en": "Arcane Viktor-y",
+  "name_zh": "双城赢家",
+  "tier": "gold",
+  "description_en": "After 8 seconds of combat, stun the enemy team for 1.5 seconds. Repeat this after 18 seconds of combat.\n\nTFT Macao Open, 2024",
+  "description_zh": "在战斗开始8秒后，晕眩所有敌方弈子1.5秒。在战斗18秒后，重复该效果。\n\n2024云顶之弈澳门公开赛"
+ },
+ {
+  "key": "DA_ArmedAndGenerous",
+  "name_en": "Armed and Generous",
+  "name_zh": "悬枪济世",
+  "tier": "gold",
+  "description_en": "Gain a Hextech Gunblade. Your Gunblades' ally heal is now granted to a second target at 75% effectiveness.",
+  "description_zh": "获得1个【海克斯科技枪刃】。你的【海克斯科技枪刃】现在治疗友军时会以75%效能治疗第二个目标。"
+ },
+ {
+  "key": "DA_ArmorStand",
+  "name_en": "Armor Stand",
+  "name_zh": "盔甲架",
+  "tier": "gold",
+  "description_en": "Gain a Training Dummy with a Thief's Gloves. It always rolls Tank items.",
+  "description_zh": "获得1个【训练假人】，其携带着1个总能刷新出坦克装备的【窃贼手套】。"
+ },
+ {
+  "key": "DA_Ascension",
+  "name_en": "Ascension",
+  "name_zh": "飞升",
+  "tier": "gold",
+  "description_en": "After 12 seconds of combat, your units gain 35% Damage Amp.",
+  "description_zh": "在战斗开始12秒后，你的弈子们会获得35%伤害增幅。"
+ },
+ {
+  "key": "DA_Augment19_Heartsteel_BigSolo",
+  "name_en": "Big Solo",
+  "name_zh": "一枝独秀",
+  "tier": "gold",
+  "description_en": "Your Heartsteel Biases gain 150% more of all active Heartsteel bonuses. Gain a Sett, a Kayn, and an Ezreal.",
+  "description_zh": "你【心之钢】的【本命】额外获得150%所有已激活的【心之钢】加成。提供1个【瑟提】、1个【凯隐】和1个【伊泽瑞尔】。"
+ },
+ {
+  "key": "DA_Augment19_Heartsteel_SmallSquad",
+  "name_en": "Small Squad",
+  "name_zh": "小分队",
+  "tier": "gold",
+  "description_en": "When you field 3 or fewer Heartsteel champions, increase their bonuses by 125%. Gain a Sett and an Ezreal.",
+  "description_zh": "当你登场3个或更少的【心之钢】弈子时，将其加成提升125%。获得1个【瑟提】和1个【伊泽瑞尔】。"
+ },
+ {
+  "key": "DA_Augment19_Manager_ManagementTrack",
+  "name_en": "Management Track",
+  "name_zh": "生涯规划",
+  "tier": "prismatic",
+  "description_en": "Gain a Manager Emblem and a Leona. When champions gain bonuses from Manager there is a 50% chance to gain 1 gold.\n\nAfter collecting 35 gold from the Manager trait, gain a Dr. Mundo and a Warmog's Armor.",
+  "description_zh": "获得1个【经纪人纹章】和1个【蕾欧娜】。每当弈子从【经纪人】处获得加成时，你都有50%几率获得1金币。\n\n从【经纪人】羁绊中收集到35金币后，获得1个【蒙多医生】和1个【狂徒铠甲】。"
+ },
+ {
+  "key": "DA_Augment19_Manager_ManagementTrackPlus",
+  "name_en": "Management Track+",
+  "name_zh": "生涯规划+",
+  "tier": "prismatic",
+  "description_en": "Gain a Manager Emblem and a Leona. When champions gain bonuses from Manager there is a 50% chance to gain 1 gold.\n\nAfter collecting 25 gold from the Manager trait, gain a Dr. Mundo and a Warmog's Armor.",
+  "description_zh": "获得1个【经纪人纹章】和1个【蕾欧娜】。每当弈子从【经纪人】处获得加成时，你都有50%几率获得1金币。\n\n从【经纪人】羁绊中收集到25金币后，获得1个【蒙多医生】和1个【狂徒铠甲】。"
+ },
+ {
+  "key": "DA_Augment19_Manager_StakeholderMeeting",
+  "name_en": "Stakeholder Management",
+  "name_zh": "股东大会",
+  "tier": "gold",
+  "description_en": "Gain 2 additional Manager hexes. Managers placed in Manager hexes gain 10% max Health and an additional 50% of hex bonuses. In 4 rounds gain a Leona and 2 Prodigy champions.",
+  "description_zh": "获得2个额外的【经纪人格】。位于【经纪人格】内的【经纪人】获得10%最大生命值和额外的50%格子加成。在4个回合后，获得1个【蕾欧娜】和2个【天才】弈子。"
+ },
+ {
+  "key": "DA_Augment19_Manager_StakeholderMeetingLate",
+  "name_en": "Stakeholder Management+",
+  "name_zh": "股东大会+",
+  "tier": "gold",
+  "description_en": "Gain 2 additional Manager hexes. Managers placed in Manager hexes gain 10% max Health and an additional 50% of hex bonuses. Gain a Leona and 2 Prodigy champions.",
+  "description_zh": "获得2个额外的【经纪人格】。位于【经纪人格】内的【经纪人】获得10%最大生命值和额外的50%格子加成。获得1个【蕾欧娜】和2个【天才】弈子。"
+ },
+ {
+  "key": "DA_AugmentedPower",
+  "name_en": "Augmented Power",
+  "name_zh": "强化之能量",
+  "tier": "silver",
+  "description_en": "Your next augment is one tier higher.",
+  "description_zh": "你的下一个强化符文级别提高一级。"
+ },
+ {
+  "key": "DA_BacklineBlueprint",
+  "name_en": "Backline Blueprint",
+  "name_zh": "后排蓝图",
+  "tier": "gold",
+  "description_en": "Gain a 3-cost non-Tank champion and an Emblem that matches their class.",
+  "description_zh": "获得一名3费非坦克弈子，以及一个与其最后列出羁绊相匹配的纹章。"
+ },
+ {
+  "key": "DA_BackupBows",
+  "name_en": "Backup Bows",
+  "name_zh": "战时补给：反曲之弓",
+  "tier": "silver",
+  "description_en": "Gain a Recurve Bow. After your champions attack 1000 times, get 2 more.",
+  "description_zh": "获得1个【反曲之弓】。在你的弈子们攻击1000次后，额外获得2个。"
+ },
+ {
+  "key": "DA_BandOfThieves",
+  "name_en": "Band of Thieves",
+  "name_zh": "窃贼帮派",
+  "tier": "silver",
+  "description_en": "Gain 1 Thief's Gloves.",
+  "description_zh": "获得1个【窃贼手套】。"
+ },
+ {
+  "key": "DA_BandOfThievesII",
+  "name_en": "Band of Thieves II",
+  "name_zh": "窃贼帮派 II",
+  "tier": "prismatic",
+  "description_en": "Gain 2 Thief's Gloves. After 5 player combats, gain another.",
+  "description_zh": "获得2个【窃贼手套】。在5场玩家对战回合后，获得另一个。"
+ },
+ {
+  "key": "DA_BandOfThievesIIPlus",
+  "name_en": "Band of Thieves II+",
+  "name_zh": "窃贼帮派 II+",
+  "tier": "prismatic",
+  "description_en": "Gain 2 Thief's Gloves. After 5 player combats, gain another.",
+  "description_zh": "获得2个【窃贼手套】。在5场玩家对战回合后，获得另一个。"
+ },
+ {
+  "key": "DA_BandOfThievesIIPlusPlus",
+  "name_en": "Band of Thieves II++",
+  "name_zh": "窃贼帮派 II++",
+  "tier": "prismatic",
+  "description_en": "Gain 2 Thief's Gloves. After 3 player combats, gain another.",
+  "description_zh": "获得2个【窃贼手套】。在3场玩家对战回合后，获得另一个。"
+ },
+ {
+  "key": "DA_BaronsLair",
+  "name_en": "Baron's Lair",
+  "name_zh": "男爵幻域",
+  "tier": "prismatic",
+  "description_en": "Gain a random Tank item. After 8 seconds of combat, your team gains 4% bonus Attack Damage and Ability Power every second for the rest of combat.\n\nTFT Paris Open, 2025",
+  "description_zh": "获得1件随机【坦克】装备。在战斗开始8秒后，你的队伍每秒获得4%额外物理加成和法术加成，持续至战斗结束。\n\n2025云顶之弈巴黎公开赛"
+ },
+ {
+  "key": "DA_BattleOfTheBands",
+  "name_en": "Battle of the Bands",
+  "name_zh": "乐队之战",
+  "tier": "gold",
+  "description_en": "If you have 2 or more active Bands, your team gains 18% Attack Damage and Ability Power.",
+  "description_zh": "如果你拥有2及以上的已激活乐队，你的队伍获得18%物理加成和法术加成。"
+ },
+ {
+  "key": "DA_BeltOverflow",
+  "name_en": "Belt Overflow",
+  "name_zh": "腰带溢流",
+  "tier": "prismatic",
+  "description_en": "Gain 4 Giant's Belts. Your Giant's Belts grant +85 bonus Health.",
+  "description_zh": "获得4个【巨人腰带】。你的【巨人腰带】提供+85额外生命值。"
+ },
+ {
+  "key": "DA_BeltSmith1",
+  "name_en": "Beltsmith",
+  "name_zh": "带之工匠",
+  "tier": "silver",
+  "description_en": "Gain 1 random completed item that builds from Giant's Belt.",
+  "description_zh": "获得1件由【巨人腰带】合成的随机成装。"
+ },
+ {
+  "key": "DA_BeltSmith2",
+  "name_en": "Beltsmith II",
+  "name_zh": "带之工匠 II",
+  "tier": "gold",
+  "description_en": "Gain 1 random completed item that builds from Giant's Belt now and another in 1 round.",
+  "description_zh": "立刻获得1件由【巨人腰带】合成的随机成装，并在1个回合后再获得1件。"
+ },
+ {
+  "key": "DA_BirthdayPresent",
+  "name_en": "Birthday Present",
+  "name_zh": "生日礼物",
+  "tier": "prismatic",
+  "description_en": "Gain a 2-star champion and 1 gold each time you level up. The champion's cost tier is your level minus 4 (max: 5-cost).",
+  "description_zh": "在你每次升级时获得1个2星弈子和1金币。这个弈子的费用位阶是你的等级减4(最大值：5费)。"
+ },
+ {
+  "key": "DA_BirthdayReunion",
+  "name_en": "Birthday Reunion",
+  "name_zh": "生日聚会",
+  "tier": "gold",
+  "description_en": "Gain a random 2-star 2-cost champion. At Level 6, gain a random item component. At Level 9, gain a random 2-star 5-cost champion.\n\nInkborn Fables Tactician's Crown, 2024",
+  "description_zh": "获得1个随机2星2费弈子。在6级时，获得1件随机基础装备。在9级时，获得1个随机2星5费弈子。\n\n2024【画中灵】全球总决赛"
+ },
+ {
+  "key": "DA_BodyguardTraining",
+  "name_en": "Bodyguard Training",
+  "name_zh": "利落保镖",
+  "tier": "gold",
+  "description_en": "Allies gain 15 Armor and Magic Resist, increased by 2 per player level.\n\nGizmos & Gadgets Championship, 2022",
+  "description_zh": "己方弈子们获得15护甲和魔抗，该加成会提升2x玩家等级。\n\n2022【双城之战】全球总决赛"
+ },
+ {
+  "key": "DA_BonusGift",
+  "name_en": "Bonus Gifts",
+  "name_zh": "意外之礼",
+  "tier": "gold",
+  "description_en": "Whenever you open a loot orb, you have a 35% chance to gain a gray loot orb. Gain 1 gray loot orbs.",
+  "description_zh": "每当你开启1个战利品法球时，你有35%几率获得1个灰色战利品法球。获得1个灰色战利品法球。"
+ },
+ {
+  "key": "DA_BonusGiftPlus",
+  "name_en": "Bonus Gifts+",
+  "name_zh": "意外之礼+",
+  "tier": "gold",
+  "description_en": "Whenever you open a loot orb, you have a 35% chance to gain a gray loot orb. Gain 2 gray loot orbs.",
+  "description_zh": "每当你开启1个战利品法球时，你有35%几率获得1个灰色战利品法球。获得2个灰色战利品法球。"
+ },
+ {
+  "key": "DA_BoosterBox",
+  "name_en": "Booster Box",
+  "name_zh": "强化宝盒",
+  "tier": "prismatic",
+  "description_en": "Now and at the start of the next 2 stages, gain a pack of champions. (At least one holographic guaranteed!)",
+  "description_zh": "立刻以及接下来的2个阶段开始时，获得一组弈子。(保证至少一个全息弈子！)"
+ },
+ {
+  "key": "DA_BoosterPack",
+  "name_en": "Booster Pack",
+  "name_zh": "扩展包",
+  "tier": "gold",
+  "description_en": "Gain 12 gold of random champions. (At least one 3-cost guaranteed!)",
+  "description_zh": "获得价值12金币的随机弈子。（保证至少一个3费弈子！）"
+ },
+ {
+  "key": "DA_BoosterPackPlus",
+  "name_en": "Booster Pack+",
+  "name_zh": "扩展包+",
+  "tier": "gold",
+  "description_en": "Gain 18 gold of random champions. (At least one 4-cost guaranteed!)",
+  "description_zh": "获得价值18金币的随机弈子。（保证至少一个4费弈子！）"
+ },
+ {
+  "key": "DA_BoosterPackPlusPlus",
+  "name_en": "Booster Pack++",
+  "name_zh": "扩展包++",
+  "tier": "gold",
+  "description_en": "Gain 26 gold of random champions. (At least one 5-cost guaranteed!)",
+  "description_zh": "获得价值26金币的随机弈子。（保证至少一个5费弈子！）"
+ },
+ {
+  "key": "DA_BoxingLessons",
+  "name_en": "Boxing Lessons",
+  "name_zh": "拳击课程",
+  "tier": "silver",
+  "description_en": "Your team gains 30 Health for each ally that starts combat in the front row.",
+  "description_zh": "战斗开始时，前排每有1个友军，你的队伍获得30生命值。"
+ },
+ {
+  "key": "DA_BranchingOut",
+  "name_en": "Branching Out",
+  "name_zh": "节外生枝",
+  "tier": "silver",
+  "description_en": "Gain a random Emblem.",
+  "description_zh": "获得1个随机纹章。"
+ },
+ {
+  "key": "DA_BranchingOutPlus",
+  "name_en": "Branching Out+",
+  "name_zh": "节外生枝+",
+  "tier": "silver",
+  "description_en": "Gain a random Emblem and a Reforger.",
+  "description_zh": "获得1个随机纹章和1个【装备重铸器】。"
+ },
+ {
+  "key": "DA_BuildABud",
+  "name_en": "Build A Bud",
+  "name_zh": "来个好伙计",
+  "tier": "prismatic",
+  "description_en": "Gain a random 3-star 1-cost champion. Gain 9 gold.",
+  "description_zh": "获得1个随机3星1费英雄。获得9金币。"
+ },
+ {
+  "key": "DA_BundleOShroomsGold",
+  "name_en": "Bundle o' Shrooms II",
+  "name_zh": "蘑菇大礼包 II",
+  "tier": "gold",
+  "description_en": "Gain 11 mushrooms, which each grant either 1 reroll, 2 XP, or 3 Tactician Health.\n\nMushrooms have a small chance to be HUGE and grant double loot.",
+  "description_zh": "获得11个蘑菇，每个蘑菇提供其中一项奖励：1次刷新、2经验值或3玩家生命值。\n\n蘑菇有小概率变成巨型蘑菇，提供双倍战利品。"
+ },
+ {
+  "key": "DA_BundleOShroomsSilver",
+  "name_en": "Bundle o' Shrooms",
+  "name_zh": "蘑菇大礼包",
+  "tier": "silver",
+  "description_en": "Gain 6 mushrooms, which each grant either 1 reroll, 2 XP, or 3 Tactician Health.\n\nMushrooms have a small chance to be HUGE and grant double loot.",
+  "description_zh": "获得6个蘑菇，每个蘑菇提供其中一项奖励：1次刷新、2经验值或3玩家生命值。\n\n蘑菇有小概率变成巨型蘑菇，提供双倍战利品。"
+ },
+ {
+  "key": "DA_BuriedTreasuresIII",
+  "name_en": "Buried Treasures III",
+  "name_zh": "珍藏财宝 III",
+  "tier": "prismatic",
+  "description_en": "Gain a random item component now and at the start of the next 6 rounds.",
+  "description_zh": "立刻以及接下来的6个回合开始时，获得1件随机基础装备。"
+ },
+ {
+  "key": "DA_CalculatedLoss",
+  "name_en": "Calculated Loss",
+  "name_zh": "存心失利",
+  "tier": "gold",
+  "description_en": "After losing your combat, gain 2 gold and a free Shop reroll.",
+  "description_zh": "在你输掉战斗之后，获得2金币和1次免费的商店刷新。"
+ },
+ {
+  "key": "DA_CallToChaos",
+  "name_en": "Call To Chaos",
+  "name_zh": "混沌召唤",
+  "tier": "prismatic",
+  "description_en": "Gain a powerful and random reward.",
+  "description_zh": "获得1个强大的随机奖励。"
+ },
+ {
+  "key": "DA_CalledShot",
+  "name_en": "Called Shot",
+  "name_zh": "进攻宣告",
+  "tier": "silver",
+  "description_en": "Set your win streak to +4. Gain 4 gold.",
+  "description_zh": "将你的连胜数设为+4。获得4金币。"
+ },
+ {
+  "key": "DA_CapitalGainsI",
+  "name_en": "Capital Gains",
+  "name_zh": "资本利得",
+  "tier": "silver",
+  "description_en": "Store gold equal to the interest you earn. On 3-3, gain gold equal to 100% of the stored gold. Gain 1 gold now.",
+  "description_zh": "储存相当于你获得利息的金币。在3-3回合，获得相当于你100%已储存金币的金币。立刻获得1金币。"
+ },
+ {
+  "key": "DA_CapitalGainsII",
+  "name_en": "Capital Gains II",
+  "name_zh": "资本利得 II",
+  "tier": "gold",
+  "description_en": "Store gold equal to the interest you earn. On 3-3, gain gold equal to 125% of the stored gold. Gain 3 gold now.",
+  "description_zh": "储存相当于你获得利息的金币。在3-3回合，获得相当于你125%已储存金币的金币。立刻获得3金币。"
+ },
+ {
+  "key": "DA_CaretakersAlly",
+  "name_en": "Caretaker's Ally",
+  "name_zh": "游神的盟友",
+  "tier": "silver",
+  "description_en": "Gain a random 2-cost champion now. Gain the same one again every time you level up.",
+  "description_zh": "立即获得1个随机2费弈子。在你每次升级时，再次获得1个相同弈子。"
+ },
+ {
+  "key": "DA_CaretakersFavor",
+  "name_en": "Caretaker's Favor",
+  "name_zh": "游神的眷顾",
+  "tier": "gold",
+  "description_en": "Gain a component anvil when you reach level 5, 6, 7, and 8.\n\nComponent anvils offer 4 choices.",
+  "description_zh": "在你到达5、6、7和8级时，获得1个【基础装备锻造器】。\n\n【基础装备锻造器】提供4个选项。"
+ },
+ {
+  "key": "DA_CarveAPath",
+  "name_en": "Carve a Path",
+  "name_zh": "战时补给：暴风大剑",
+  "tier": "silver",
+  "description_en": "Gain a B.F. Sword. After your champions deal 65000 physical damage, gain 2 more.",
+  "description_zh": "获得1个【暴风大剑】。在你的弈子们造成65000物理伤害后，额外获得2个。"
+ },
+ {
+  "key": "DA_CasterApprentice",
+  "name_en": "Caster Apprentice",
+  "name_zh": "法师学徒",
+  "tier": "silver",
+  "description_en": "Gain a Tear Of The Goddess. After 3 player combats, gain a Needlessly Large Rod.",
+  "description_zh": "获得1个【女神之泪】。在3个玩家对战回合后，获得1个【无用大棒】。"
+ },
+ {
+  "key": "DA_CelestialBlessingI",
+  "name_en": "Celestial Blessing",
+  "name_zh": "星界赐福",
+  "tier": "silver",
+  "description_en": "Your team gains 12% Omnivamp. Excess healing is converted to a shield up to 200 Health.",
+  "description_zh": "你的队伍获得12%全能吸血。溢出的治疗量会转化为护盾，最高可达到200护盾值。"
+ },
+ {
+  "key": "DA_CelestialBlessingII",
+  "name_en": "Celestial Blessing II",
+  "name_zh": "星界赐福 II",
+  "tier": "gold",
+  "description_en": "Your team gains 18% Omnivamp. Excess healing is converted to a shield up to 400 Health.",
+  "description_zh": "你的队伍获得18%全能吸血。溢出的治疗量会转化为护盾，最高可达到400护盾值。"
+ },
+ {
+  "key": "DA_CelestialBlessingIII",
+  "name_en": "Celestial Blessing III",
+  "name_zh": "星界赐福 III",
+  "tier": "prismatic",
+  "description_en": "Your team gains 25% Omnivamp. Excess healing is converted to a shield up to 1000 Health.",
+  "description_zh": "你的队伍获得25%全能吸血。溢出的治疗量会转化为护盾，最高可达到1000护盾值。"
+ },
+ {
+  "key": "DA_ChaliceOfPowerAugment",
+  "name_en": "Chalice of Power",
+  "name_zh": "能量圣杯",
+  "tier": "gold",
+  "description_en": "Gain a Chalice of Power, an item which grants 25% Ability Power and 1 Mana Regen to the holder and allies within 2 hexes in the same row.",
+  "description_zh": "获得1个【能量圣杯】，该装备能提供25%法术加成和1法力回复给携带者和同一排2格内的友军。"
+ },
+ {
+  "key": "DA_ChampDelivery",
+  "name_en": "Champ Delivery",
+  "name_zh": "弈子配送",
+  "tier": "silver",
+  "description_en": "Gain 3 2-cost champions. After 6 rounds, gain 3 more.",
+  "description_zh": "获得3个2费弈子。在6个回合后，再获得3个。"
+ },
+ {
+  "key": "DA_ChampDeliveryPlus",
+  "name_en": "Champ Delivery+",
+  "name_zh": "弈子配送+",
+  "tier": "silver",
+  "description_en": "Gain 3 3-cost champions. After 6 rounds, gain 3 more.",
+  "description_zh": "获得3个3费弈子。在6个回合后，再获得3个。"
+ },
+ {
+  "key": "DA_ChampDeliveryPlusPlus",
+  "name_en": "Champ Delivery++",
+  "name_zh": "弈子配送++",
+  "tier": "silver",
+  "description_en": "Gain 3 4-cost champions. After 6 rounds, gain 3 more.",
+  "description_zh": "获得3个4费弈子。在6个回合后，再获得3个。"
+ },
+ {
+  "key": "DA_ChampionAirdrop",
+  "name_en": "Champion Airdrop",
+  "name_zh": "弈子空投",
+  "tier": "gold",
+  "description_en": "Gain 3 2-cost champions now and 3 more after 5 rounds. After each airdrop, increase the round delay and the number of champions by 1.",
+  "description_zh": "立刻获得3个2费弈子，并在5个回合后再获得3个。每次空投后，下次空投需等待的回合数和提供的弈子数量都会增加1。"
+ },
+ {
+  "key": "DA_CheatCode",
+  "name_en": "Cheat Code",
+  "name_zh": "作弊码",
+  "tier": "silver",
+  "description_en": "Now and at the start of each stage, get a new cheat code. The first time you perform that exact sequence of actions, gain a reward.",
+  "description_zh": "立刻以及每阶段开始时，获得1条新的“作弊码”。当你完成“作弊码”规定的动作序列时，获得1个奖励(每条“作弊码”仅限1次)。"
+ },
+ {
+  "key": "DA_CheatCodeGold",
+  "name_en": "Cheat Code II",
+  "name_zh": "作弊码 II",
+  "tier": "gold",
+  "description_en": "Now and at the start of each stage, get a new cheat code. The first time you perform that exact sequence of actions, gain a reward.",
+  "description_zh": "立刻以及每阶段开始时，获得1条新的“作弊码”。当你完成“作弊码”规定的动作序列时，获得1个奖励(每条“作弊码”仅限1次)。"
+ },
+ {
+  "key": "DA_CheatCodePrismatic",
+  "name_en": "Cheat Code III",
+  "name_zh": "作弊码 III",
+  "tier": "prismatic",
+  "description_en": "Now and at the start of each stage, get a new cheat code. The first time you perform that exact sequence of actions, gain a reward.",
+  "description_zh": "立刻以及每阶段开始时，获得1条新的“作弊码”。当你完成“作弊码”规定的动作序列时，获得1个奖励(每条“作弊码”仅限1次)。"
+ },
+ {
+  "key": "DA_Choreographer19_DanceParty",
+  "name_en": "Dance Party",
+  "name_zh": "舞蹈派对",
+  "tier": "gold",
+  "description_en": "When you win combat, each surviving champion has a 5% chance to drop 1 gold. The chance increases by 15% for each Choreographer you're fielding. Gain 2 Choreographers.",
+  "description_zh": "当你赢得战斗时，每有1个存活的弈子，就会有5%几率掉落1金币。每登场1个【编舞师】，该几率还会再提升15%。获得2个【编舞师】。"
+ },
+ {
+  "key": "DA_Classical19_CombatAugment",
+  "name_en": "Immortalized in Theater",
+  "name_zh": "在剧院中永生",
+  "tier": "gold",
+  "description_en": "The first 3 allies to die each combat become statues. When the statues die, they Captivate adjacent enemies for 4 seconds. Gain a Katarina and a Renata Glasc.",
+  "description_zh": "最先阵亡的3名友军会变为雕像。当雕像阵亡时，其会使邻格的敌人陷入【沉醉】4秒。获得1个【卡特琳娜】和1个【烈娜塔·戈拉斯克】。"
+ },
+ {
+  "key": "DA_ClearMind",
+  "name_en": "Clear Mind",
+  "name_zh": "清晰头脑",
+  "tier": "gold",
+  "description_en": "If there are no champions on your bench at the end of player combat, gain 3 XP.",
+  "description_zh": "如果在一个玩家对战回合结束时你的备战席没有任何弈子，则获得3经验。"
+ },
+ {
+  "key": "DA_Cloning",
+  "name_en": "Cloning",
+  "name_zh": "克隆",
+  "tier": "prismatic",
+  "description_en": "After each player combat, gain a copy of a random champion on your board.\n\nIf you have fewer than 3 unique champions, you may instead gain gold.",
+  "description_zh": "每场玩家对战后，获得1个在你棋盘上随机弈子的复制体。\n\n如果你不同的弈子少于3个，你会转而获得金币。"
+ },
+ {
+  "key": "DA_ClutteredMind",
+  "name_en": "Cluttered Mind",
+  "name_zh": "纷乱头脑",
+  "tier": "gold",
+  "description_en": "Gain 4 1-cost champions now. If your bench is full at the end of player combat, gain 3 XP.",
+  "description_zh": "立即获得4个1费弈子。如果玩家对战回合结束时你的备战席已满，提供3经验。"
+ },
+ {
+  "key": "DA_CognitiveOverload",
+  "name_en": "Cognitive Overload",
+  "name_zh": "认知过载",
+  "tier": "gold",
+  "description_en": "Gain 7 gold, 1 2-star 1-cost champion, 1 2-cost champion, 2 3-cost champions, 1 XP, and 1 Shop reroll.",
+  "description_zh": "获得7金币、1个2星1费弈子、1个2费弈子、2个3费弈子、1经验值以及1次商店刷新。"
+ },
+ {
+  "key": "DA_ComebackStory",
+  "name_en": "Comeback Story",
+  "name_zh": "绝境反击",
+  "tier": "prismatic",
+  "description_en": "Your team gains 4 Health and 0.4% Attack Speed per missing player Health.",
+  "description_zh": "每损失1玩家生命值，你的队伍获得4生命值和0.4%攻击速度。"
+ },
+ {
+  "key": "DA_CommerceCore",
+  "name_en": "Commerce Core",
+  "name_zh": "贸易中心",
+  "tier": "prismatic",
+  "description_en": "Gain 16 free Shop rerolls now and 3 every round for the rest of the game.",
+  "description_zh": "立刻获得16次免费商店刷新，并在剩余游戏时间内每回合获得3次免费商店刷新。"
+ },
+ {
+  "key": "DA_ComponentQuest",
+  "name_en": "Component Quest",
+  "name_zh": "基础装备大冒险",
+  "tier": "prismatic",
+  "description_en": "Gain a random component and 1 gold. The next 7 times you win a player combat, gain a different random component. Afterwards, gain 1 gold.",
+  "description_zh": "获得1件随机基础装备和1金币。下7次你赢得玩家对战回合时，获得1件不同的随机基础装备。在此之后，获得1金币。"
+ },
+ {
+  "key": "DA_ConstructACompanion",
+  "name_en": "Construct a Companion",
+  "name_zh": "挑个好伙计！",
+  "tier": "gold",
+  "description_en": "The next 1-cost champion you buy is 3-star. Gain 2 gold.",
+  "description_zh": "你购买的下个1费弈子变为3星。获得2金币。"
+ },
+ {
+  "key": "DA_CookingPot",
+  "name_en": "Cooking Pot",
+  "name_zh": "金色炊具",
+  "tier": "gold",
+  "description_en": "At the start of each round, all allies holding a Frying Pan or Spatula item grant the nearest champion 70 permanent Health. Gain a Frying Pan.",
+  "description_zh": "在每回合开始时，所有携带【金锅锅】或【金铲铲】系装备的友军都会为相距最近的弈子提供70永久生命值。获得1个【金锅锅】。"
+ },
+ {
+  "key": "DA_Corrosion",
+  "name_en": "Corrosion",
+  "name_zh": "腐蚀",
+  "tier": "silver",
+  "description_en": "Enemies in the first two rows lose 3 Armor and Magic Resist every 2 seconds.",
+  "description_zh": "前两排的敌人每2秒损失3护甲和魔抗。"
+ },
+ {
+  "key": "DA_CraftedCrafting",
+  "name_en": "Crafted Crafting",
+  "name_zh": "精心打造",
+  "tier": "silver",
+  "description_en": "Whenever you craft a completed item, gain 2 rerolls.",
+  "description_zh": "每当你打造一件成装时，获得2次刷新。"
+ },
+ {
+  "key": "DA_CritQuintessence",
+  "name_en": "Crit Rune",
+  "name_zh": "暴击符文",
+  "tier": "silver",
+  "description_en": "Gain 8 gold. Your team gains 1% Critical Strike Chance.",
+  "description_zh": "获得8金币。你的队伍获得1%暴击几率。"
+ },
+ {
+  "key": "DA_CritQuintessencePlus",
+  "name_en": "Crit Rune+",
+  "name_zh": "暴击符文+",
+  "tier": "silver",
+  "description_en": "Gain 14 gold. Your team gains 1% Critical Strike Chance.",
+  "description_zh": "获得14金币。你的队伍获得1%暴击几率。"
+ },
+ {
+  "key": "DA_CryMeARiver",
+  "name_en": "Cry Me A River",
+  "name_zh": "泪流成河",
+  "tier": "gold",
+  "description_en": "Gain a Tear of the Goddess. Your team gains 1 Mana Regen. After 12 seconds in combat, increase this to 3.",
+  "description_zh": "获得1个【女神之泪】。你的队伍获得1法力回复。对战开始12秒后，该数值提升至3。"
+ },
+ {
+  "key": "DA_CursedCrown",
+  "name_en": "Cursed Crown",
+  "name_zh": "诅咒冠冕",
+  "tier": "prismatic",
+  "description_en": "Gain +2 max team size, but you take double player damage when you lose a player combat.",
+  "description_zh": "获得+2最大队伍规模，但你在输掉一场玩家对战回合后会承受2倍的玩家伤害。"
+ },
+ {
+  "key": "DA_CyberneticImplants_Gold",
+  "name_en": "Cybernetic Implants",
+  "name_zh": "源计划植入",
+  "tier": "gold",
+  "description_en": "Your champions holding an item gain 100 Health and 15% Attack Damage. Gain a B.F. Sword.",
+  "description_zh": "你的弈子们只要携带了1件装备，就会获得100生命值和15%物理加成。获得1个【暴风大剑】。"
+ },
+ {
+  "key": "DA_CyberneticUplink_Gold",
+  "name_en": "Cybernetic Uplink",
+  "name_zh": "源计划上行链路",
+  "tier": "gold",
+  "description_en": "Your champions holding an item gain 100 Health and 2 Mana Regen. Gain a Tear of the Goddess.",
+  "description_zh": "你的弈子们只要携带了1件装备，就会获得100生命值和2法力回复。获得1个【女神之泪】。"
+ },
+ {
+  "key": "DA_DangerousDuet",
+  "name_en": "Strange Duet",
+  "name_zh": "奇异二重奏",
+  "tier": "silver",
+  "description_en": "Allies that start combat isolated in pairs gain 3% Durability and 5% Damage Amp.",
+  "description_zh": "战斗开始时，你独立成对的友军获得3%伤害减免和5%伤害增幅。"
+ },
+ {
+  "key": "DA_DangerousDuetII",
+  "name_en": "Strange Duet II",
+  "name_zh": "奇异二重奏 II",
+  "tier": "gold",
+  "description_en": "Allies that start combat isolated in pairs gain 5% Durability and 8% Damage Amp.",
+  "description_zh": "战斗开始时，你独立成对的友军获得5%伤害减免和8%伤害增幅。"
+ },
+ {
+  "key": "DA_DangerousDuetIII",
+  "name_en": "Strange Duet III",
+  "name_zh": "奇异二重奏 III",
+  "tier": "prismatic",
+  "description_en": "Allies that start combat isolated in pairs gain 8% Durability and 14% Damage Amp.",
+  "description_zh": "战斗开始时，你独立成对的友军获得8%伤害减免和14%伤害增幅。"
+ },
+ {
+  "key": "DA_DeadlierBlades",
+  "name_en": "Deadlier Blades",
+  "name_zh": "更要命的战刃",
+  "tier": "prismatic",
+  "description_en": "Gain a Deathblade. Deathblades permanently gain 1% Attack Damage whenever their holders score a takedown.",
+  "description_zh": "获得1个【死亡之刃】。【死亡之刃】的携带者每参与击杀一次，【死亡之刃】就会永久获得1%物理加成。"
+ },
+ {
+  "key": "DA_DeadlierCaps",
+  "name_en": "Deadlier Caps",
+  "name_zh": "更要命的帽子",
+  "tier": "prismatic",
+  "description_en": "Gain a Rabadon's Deathcap. Rabadon's Deathcaps grant 1 Mana Regen and permanently gain 1% Ability Power whenever their holders score a takedown.",
+  "description_zh": "获得1个【灭世者的死亡之帽】。【灭世者的死亡之帽】提供1法力回复，并且它的携带者每参与1次击杀，它就会永久获得1%法术加成。"
+ },
+ {
+  "key": "DA_DemonVision19_Deathbringer",
+  "name_en": "Deathbringer",
+  "name_zh": "寄灭绝于偶像",
+  "tier": "gold",
+  "description_en": "Every 2 takedowns by Rock champions or the Infernal Idol permanently grants him 15 Health and 2% Attack Damage and Ability Power. Gain a Varus, an Olaf, and a Camille.",
+  "description_zh": "【摇滚恶魔】弈子或【地狱偶像】每参与2次击杀，就会为【地狱偶像】永久提供15生命值、2%物理加成和法术加成。获得1个【韦鲁斯】、1个【奥拉夫】和1个【卡蜜尔】。"
+ },
+ {
+  "key": "DA_DemonVision19_RockAllNite",
+  "name_en": "Rock All Nite",
+  "name_zh": "彻夜摇滚",
+  "tier": "gold",
+  "description_en": "Rock champions gain 10% Attack Damage and Ability Power. Every 2 seconds the Infernal Idol lives, they gain 1% more. Gain a Varus, an Olaf, and a Camille.",
+  "description_zh": "【摇滚恶魔】弈子获得10%物理加成和法术加成。【地狱偶像】每存活2秒，他们还会再获得1%该加成。获得1个【韦鲁斯】、1个【奥拉夫】和1个【卡蜜尔】。"
+ },
+ {
+  "key": "DA_DoubleTrouble",
+  "name_en": "Double Trouble",
+  "name_zh": "好事成双",
+  "tier": "gold",
+  "description_en": "When you field exactly 2 copies of a champion, they both gain 30% Attack Damage and Ability Power and 30 Armor, and Magic Resist. When you 3-star, gain a 2-star copy.",
+  "description_zh": "如果你恰好登场了相同英雄的2个弈子，那么他们都会获得30%物理加成和法术加成、30护甲和魔法抗性。当你将弈子升至3星时，获得该英雄的1个2星弈子。"
+ },
+ {
+  "key": "DA_Dummify",
+  "name_en": "Dummify",
+  "name_zh": "假人化",
+  "tier": "silver",
+  "description_en": "Lose all champions on your board and bench. Gain a Training Dummy with 60% of their combined health. The dummy gains 1150 Health per stage. Gain a random non-tank 2-star 2 cost champion.",
+  "description_zh": "失去你棋盘上和备战席的所有弈子。获得1个【训练假人】，其生命值为失去的所有弈子总生命值的60%。【训练假人】每阶段获得1150生命值。获得1个随机【非坦克】2星2费弈子。"
+ },
+ {
+  "key": "DA_DuoQueue",
+  "name_en": "Duo Queue",
+  "name_zh": "双排",
+  "tier": "gold",
+  "description_en": "Gain 2 random 5-cost champions and 2 copies of a random component.",
+  "description_zh": "获得2个随机5费弈子和2件相同的随机基础装备。"
+ },
+ {
+  "key": "DA_DuplicatorDeal",
+  "name_en": "Duplicator Deal",
+  "name_zh": "盗宗逆徒",
+  "tier": "prismatic",
+  "description_en": "Gain 3 Champion Duplicators. You can no longer 3-star champions.",
+  "description_zh": "获得3个【英雄复制器】。但你不能再将弈子升至3星。"
+ },
+ {
+  "key": "DA_EarlyLearnings",
+  "name_en": "Early Learnings",
+  "name_zh": "宝宝学院",
+  "tier": "gold",
+  "description_en": "Your team gains 3% Attack Damage & Ability Power. This increases by 1% after each player combat. 1-cost champions gain double.",
+  "description_zh": "你的队伍获得3%物理加成和法术加成。在每场玩家对战回合结束后，该加成提升1%。1费弈子们获得双倍该加成。"
+ },
+ {
+  "key": "DA_ElectrochargeI",
+  "name_en": "Electrocharge",
+  "name_zh": "电火花",
+  "tier": "silver",
+  "description_en": "Every 4 attacks an ally takes, they deal 25-80 (based on current Stage) magic damage to nearby enemies (1 second cooldown).",
+  "description_zh": "友军每受到4次攻击，会对附近的敌人造成25-80的(基于当前阶段)魔法伤害(1秒冷却)。"
+ },
+ {
+  "key": "DA_ElectrochargeII",
+  "name_en": "Electrocharge II",
+  "name_zh": "电火花 II",
+  "tier": "gold",
+  "description_en": "Every 4 attacks an ally takes, they deal 55-110 (based on current Stage) magic damage to nearby enemies (1 second cooldown).",
+  "description_zh": "友军每受到4次攻击，就会对附近的敌人造成55-110(基于当前阶段)魔法伤害(1秒冷却)。"
+ },
+ {
+  "key": "DA_Elise19_HeroAugment",
+  "name_en": "Bite Marks",
+  "name_zh": "齿痕",
+  "tier": "silver",
+  "description_en": "Gain an Elise. Your strongest Elise becomes a Magic Assassin with a bite that she recasts on low Health enemies on kill.",
+  "description_zh": "获得1个【伊莉丝】。你最强大的那个【伊莉丝】成为一个魔法刺客，且可以噬咬敌人1次。她在获得击杀后，可以再次噬咬低生命值的敌人。"
+ },
+ {
+  "key": "DA_EpicRolldown",
+  "name_en": "Epic Rolldown",
+  "name_zh": "8级D干的传说",
+  "tier": "gold",
+  "description_en": "When you reach Level 8, gain 20 Shop rerolls.\n\nRuneterra Reforged Championship, 2023",
+  "description_zh": "在你到达8级时，获得20次商店刷新。\n\n2023【符文大陆传说】全球总决赛"
+ },
+ {
+  "key": "DA_Epoch",
+  "name_en": "Epoch",
+  "name_zh": "新纪元",
+  "tier": "gold",
+  "description_en": "Now, and at the start of every stage, gain 4 XP and 2 free rerolls.",
+  "description_zh": "立刻以及每阶段开始时，获得4经验值和2次免费刷新。"
+ },
+ {
+  "key": "DA_EpochPlus",
+  "name_en": "Epoch+",
+  "name_zh": "新纪元+",
+  "tier": "gold",
+  "description_en": "Now, and at the start of every stage, gain 8 XP and 2 free rerolls.",
+  "description_zh": "立刻以及每阶段开始时，获得8经验值和2次免费刷新。"
+ },
+ {
+  "key": "DA_ExclusiveCustomization",
+  "name_en": "Exclusive Customization",
+  "name_zh": "专属定制",
+  "tier": "gold",
+  "description_en": "Gain a Lucky Item Chest, a Magnetic Remover and 7 gold.",
+  "description_zh": "获得1个【幸运装备宝箱】和1个【装备拆卸器】和7金币。"
+ },
+ {
+  "key": "DA_ExpectedUnexpectedness",
+  "name_en": "Expected Unexpectedness",
+  "name_zh": "意料之中的意外",
+  "tier": "prismatic",
+  "description_en": "Now and at the start of the next 2 stages, roll 3 dice. Gain various rewards based on their total.",
+  "description_zh": "现在以及下2个阶段开始时，投掷3个骰子。根据总点数获得各种奖励。"
+ },
+ {
+  "key": "DA_Expedition",
+  "name_en": "Expedition",
+  "name_zh": "远征",
+  "tier": "silver",
+  "description_en": "At the start of every round, lose the champion in the rightmost bench slot. After losing 33 gold of champions in this way, gain a powerful reward. Gain a 3-cost champion now.",
+  "description_zh": "每回合开始时，失去备战席最右侧栏位的弈子。当你通过这种方式失去的弈子总价值达到33金币时，获得1个强力奖励。立刻获得1个3费弈子。"
+ },
+ {
+  "key": "DA_ExtraBuckles",
+  "name_en": "Extra Buckles",
+  "name_zh": "战时补给：巨人腰带",
+  "tier": "silver",
+  "description_en": "Gain a Giant's Belt. After your champions take 75000 damage, get 2 more.",
+  "description_zh": "获得1个【巨人腰带】。在你的弈子们承受75000伤害后，额外获得2个。"
+ },
+ {
+  "key": "DA_FeelingLucky",
+  "name_en": "Feeling Lucky",
+  "name_zh": "手气不错",
+  "tier": "silver",
+  "description_en": "Gain 12 gold, then flip a coin. If heads, gain 4 more gold.",
+  "description_zh": "获得12金币，然后抛掷1枚硬币。如果硬币正面朝上，额外获得4金币。"
+ },
+ {
+  "key": "DA_FeelingLuckyPlus",
+  "name_en": "Feeling Lucky+",
+  "name_zh": "手气不错+",
+  "tier": "silver",
+  "description_en": "Gain 18 gold, then flip a coin. If heads, gain 6 more gold.",
+  "description_zh": "获得18金币，然后抛掷1枚硬币。如果硬币正面朝上，额外获得6金币。"
+ },
+ {
+  "key": "DA_FighterApprentice",
+  "name_en": "Fighter Apprentice",
+  "name_zh": "战士学徒",
+  "tier": "silver",
+  "description_en": "Gain Sparring Gloves. After 3 player combats, gain a Chain Vest.",
+  "description_zh": "获得【拳套】。在3个玩家对战回合后，获得1个【锁子甲】。"
+ },
+ {
+  "key": "DA_FighterFlight",
+  "name_en": "Fighter Flight",
+  "name_zh": "战斗机编队",
+  "tier": "silver",
+  "description_en": "Your Fighters and Assassins move faster and gain 10% Attack Speed. These bonuses are doubled while below 50% Health.",
+  "description_zh": "你的战士和刺客移动得更快，并获得10%攻击速度。当生命值低于50%时，这些加成翻倍。"
+ },
+ {
+  "key": "DA_FighterFlightII",
+  "name_en": "Fighter Flight II",
+  "name_zh": "战斗机编队 II",
+  "tier": "gold",
+  "description_en": "Your Fighters and Assassins move faster and gain 18% Attack Speed. These bonuses are doubled while below 50% Health.",
+  "description_zh": "你的战士和刺客移动得更快，并获得18%攻击速度。当生命值低于50%时，这些加成翻倍。"
+ },
+ {
+  "key": "DA_FindYourCenter",
+  "name_en": "Find Your Center",
+  "name_zh": "C位的觉悟",
+  "tier": "silver",
+  "description_en": "Your champion that starts combat in the center of the front row gains 15% Damage Amp and 25% max Health.",
+  "description_zh": "在战斗开始时处在前排中心的那个己方弈子获得15%伤害增幅和25%最大生命值。"
+ },
+ {
+  "key": "DA_Flexible",
+  "name_en": "Flexible",
+  "name_zh": "灵活",
+  "tier": "prismatic",
+  "description_en": "Gain 1 random Emblem. At the start of every Stage, gain a random Emblem. Your team gains 18 Health for each Emblem they are holding.",
+  "description_zh": "获得1个随机纹章。在每个阶段开始时，获得1个随机纹章。你的队伍每携带一个纹章，就会获得18生命值。"
+ },
+ {
+  "key": "DA_FlowingTears",
+  "name_en": "Flowing Tears",
+  "name_zh": "战时补给：女神之泪",
+  "tier": "silver",
+  "description_en": "Gain a Tear of the Goddess. After your champions spend 7000 Mana, gain 2 more.",
+  "description_zh": "获得1个【女神之泪】。在你的弈子们消耗7000法力值后，额外获得2个。"
+ },
+ {
+  "key": "DA_FocusedFire",
+  "name_en": "Focused Fire",
+  "name_zh": "集中火力",
+  "tier": "silver",
+  "description_en": "Your team gains 10% Attack Damage. Every 5 seconds, they gain 4% more.",
+  "description_zh": "你的队伍获得10%物理加成。每5秒，他们额外获得4%。"
+ },
+ {
+  "key": "DA_ForgeAFriend",
+  "name_en": "Forge A Friend",
+  "name_zh": "锻造挚友",
+  "tier": "silver",
+  "description_en": "The next 1-cost champion you buy is 3-star. Gain 5 gold.",
+  "description_zh": "你购买的下个1费弈子变为3星。获得5金币。"
+ },
+ {
+  "key": "DA_ForgedInStrength",
+  "name_en": "Forged In Strength",
+  "name_zh": "神力天铸",
+  "tier": "prismatic",
+  "description_en": "Gain 1 random Artifact. When you drop below 35 Health, gain 1 more random Artifact, 1 random completed item, and 3 random components.\n\nRemix Rumble Championship, 2023",
+  "description_zh": "获得1件随机神器。当你降至35生命值时，额外获得1件随机神器、1件随机成装，以及3件随机基础装备。\n\n2023【强音争霸】全球总决赛"
+ },
+ {
+  "key": "DA_FourFourTime",
+  "name_en": "4/4 Time",
+  "name_zh": "四分之四拍",
+  "tier": "silver",
+  "description_en": "Gain 4 gold, 4 player Health, and 4 rerolls now, and a random 4-cost champion in 4 rounds.",
+  "description_zh": "立刻获得4金币、4玩家生命值和4次刷新，并在4个回合后获得1个随机4费弈子。"
+ },
+ {
+  "key": "DA_FrontlineFoundation",
+  "name_en": "Frontline Foundation",
+  "name_zh": "前线地基",
+  "tier": "gold",
+  "description_en": "Gain a 2-star 1-cost Tank champion and an Emblem that matches their class.",
+  "description_zh": "获得1个2星1费坦克弈子，以及一个与其职业相匹配的纹章。"
+ },
+ {
+  "key": "DA_FutureFocused",
+  "name_en": "Future Focused",
+  "name_zh": "高瞻远瞩",
+  "tier": "silver",
+  "description_en": "Your Tactician loses 20 Health, but after 5 player combats, gain 3 4-cost champions and 5 gold.",
+  "description_zh": "你失去20玩家生命值，但在5个玩家对战回合后，获得3个4费弈子和5金币。"
+ },
+ {
+  "key": "DA_GainGold",
+  "name_en": "Gain 21 Gold",
+  "name_zh": "获得21金币",
+  "tier": "gold",
+  "description_en": "Gain 21 gold.",
+  "description_zh": "获得21金币。"
+ },
+ {
+  "key": "DA_GainGoldPlus",
+  "name_en": "Gain 28 Gold",
+  "name_zh": "获得28金币",
+  "tier": "gold",
+  "description_en": "Gain 28 gold.",
+  "description_zh": "获得28金币。"
+ },
+ {
+  "key": "DA_KnowledgeDownloadII",
+  "name_en": "Knowledge Download II",
+  "name_zh": "知识下载 II",
+  "tier": "gold",
+  "description_en": "Gain 30 XP.",
+  "description_zh": "获得30经验值。"
+ },
+ {
+  "key": "DA_GiantAndMighty",
+  "name_en": "Giant and Mighty",
+  "name_zh": "大而有力",
+  "tier": "prismatic",
+  "description_en": "Your team becomes large, gaining 225 Health and 10% max Health.",
+  "description_zh": "己方队伍体型变大，获得225生命值和10%最大生命值。"
+ },
+ {
+  "key": "DA_GildedSteel",
+  "name_en": "Gilded Steel",
+  "name_zh": "镀金钢铁",
+  "tier": "gold",
+  "description_en": "Gain two 5-cost champions. If you field at least one 5-cost champion, your 1 to 4-cost champions gain 8% Durability.\n\nK.O. Coliseum Tactician's Crown, 2025",
+  "description_zh": "获得2个5费弈子。如果你登场了至少一个5费弈子，你的1至4费弈子们获得8%伤害减免。\n\n2025【天下无双格斗大赛】全球总决赛"
+ },
+ {
+  "key": "DA_GlassCannon_Gold",
+  "name_en": "Glass Cannon II",
+  "name_zh": "玻璃大炮 II",
+  "tier": "gold",
+  "description_en": "Allies that start combat in the back row begin combat at 80% Health but gain 25% Damage Amp.",
+  "description_zh": "在后排开始战斗的弈子，在战斗开始时的生命值为80%，但会获得25%伤害增幅。"
+ },
+ {
+  "key": "DA_GlassCannon_Silver",
+  "name_en": "Glass Cannon",
+  "name_zh": "玻璃大炮",
+  "tier": "silver",
+  "description_en": "Allies that start combat in the back row begin combat at 80% Health but gain 16% Damage Amp.",
+  "description_zh": "在后排开始战斗的弈子，在战斗开始时的生命值为80%，但会获得16%伤害增幅。"
+ },
+ {
+  "key": "DA_Glitterbomb19_RerollExe",
+  "name_en": "reroll.exe",
+  "name_zh": "刷新.exe",
+  "tier": "gold",
+  "description_en": "At the start of every stage, including this one, gain 2 free rerolls, plus 1 for every 250 Hyperpop Hype you have. Gain a 2-star Ziggs.",
+  "description_zh": "每阶段开始时(以及当前阶段)，获得2次免费刷新，你每拥有250来自【高能流行】的【热度】，还会再获得1次。获得1个2星【吉格斯】。"
+ },
+ {
+  "key": "DA_GoldDestiny",
+  "name_en": "Gold Destiny",
+  "name_zh": "黄金命运",
+  "tier": "gold",
+  "description_en": "Gain a random Gold Augment and 3 gold.",
+  "description_zh": "获得1个随机黄金阶强化符文和3金币。"
+ },
+ {
+  "key": "DA_GoldDestinyPlus",
+  "name_en": "Gold Destiny+",
+  "name_zh": "黄金命运+",
+  "tier": "gold",
+  "description_en": "Gain a random Gold Augment and 5 gold.",
+  "description_zh": "获得1个随机黄金阶强化符文和5金币。"
+ },
+ {
+  "key": "DA_GoldenEgg",
+  "name_en": "The Golden Egg",
+  "name_zh": "金蛋",
+  "tier": "prismatic",
+  "description_en": "Gain a golden egg that hatches in 11 rounds for a huge amount of loot. Winning player combat speeds up the hatch timer by an extra round.",
+  "description_zh": "获得1个大金蛋，需要11个回合来孵化，在孵化时提供大量战利品。赢得玩家对战回合会使孵化倒计时加快1个额外回合。"
+ },
+ {
+  "key": "DA_GoldenGamble",
+  "name_en": "Golden Gamble",
+  "name_zh": "黄金赌约",
+  "tier": "prismatic",
+  "description_en": "Gain 2 gold and flip a coin. If heads, gain a Radiant Lucky Item Chest. If tails, gain 2 Completed Item anvils.",
+  "description_zh": "获得2金币，并抛掷1枚硬币。如果硬币正面朝上，获得1个【光明版幸运装备宝箱】。如果硬币反面朝上，获得2个【成装锻造器】。"
+ },
+ {
+  "key": "DA_GoldenGamblePlus",
+  "name_en": "Golden Gamble+",
+  "name_zh": "黄金赌约+",
+  "tier": "prismatic",
+  "description_en": "Gain 3 gold and flip a coin. If heads, gain a Radiant Lucky Item Chest. If tails, gain 2 Completed Item anvils.",
+  "description_zh": "获得3金币，并抛掷1枚硬币。如果硬币正面朝上，获得1个【光明版幸运装备宝箱】。如果硬币反面朝上，获得2个【成装锻造器】。"
+ },
+ {
+  "key": "DA_GoldenGamblePlusPlus",
+  "name_en": "Golden Gamble++",
+  "name_zh": "黄金赌约++",
+  "tier": "prismatic",
+  "description_en": "Gain 6 gold and flip a coin. If heads, gain a Radiant Lucky Item Chest. If tails, gain 2 Completed Item anvils.",
+  "description_zh": "获得6金币，并抛掷1枚硬币。如果硬币正面朝上，获得1个【光明版幸运装备宝箱】。如果硬币反面朝上，获得2个【成装锻造器】。"
+ },
+ {
+  "key": "DA_GoodFOURtune",
+  "name_en": "Good FOURtune",
+  "name_zh": "四喜临门",
+  "tier": "gold",
+  "description_en": "Open a shop of 2-star 4-cost champions. You can only buy 1. Gain 16 gold.",
+  "description_zh": "开启一个由2星4费弈子组成的商店。你只能购买其中一个。获得16金币。"
+ },
+ {
+  "key": "DA_GoodForSomethingI",
+  "name_en": "Good For Something",
+  "name_zh": "有用之材",
+  "tier": "silver",
+  "description_en": "Champions that aren't holding items have a 45% chance to drop 1 gold on death.",
+  "description_zh": "未携带装备的弈子们在阵亡时有45%几率掉落1金币。"
+ },
+ {
+  "key": "DA_GroupHugI",
+  "name_en": "Group Hug",
+  "name_zh": "拥抱",
+  "tier": "silver",
+  "description_en": "Combat start: Allies grant other adjacent allies 7 Armor and Magic Resist. This effect stacks.",
+  "description_zh": "战斗开始时：友军为其他邻格友军提供7护甲和魔法抗性。此效果可叠加。"
+ },
+ {
+  "key": "DA_GroupHugII",
+  "name_en": "Group Hug II",
+  "name_zh": "拥抱 II",
+  "tier": "gold",
+  "description_en": "Combat start: Allies grant other adjacent allies 10 Armor and Magic Resist. This effect stacks.",
+  "description_zh": "战斗开始时：友军为其他邻格友军提供10护甲和魔法抗性。此效果可叠加。"
+ },
+ {
+  "key": "DA_HardBargain",
+  "name_en": "Hard Bargain",
+  "name_zh": "砍价高手",
+  "tier": "gold",
+  "description_en": "You cannot choose your Carousel rewards. Gain an additional 6 player health and 8 gold each carousel round.\nWhen you do not pick a Carousel Reward, you are given an unpicked champion and the item it carries.",
+  "description_zh": "你无法选择你的选秀奖励。每次选秀回合获得额外的6玩家生命值和8金币。\n若你没有选择选秀奖励，你会获得一个未被选择的弈子和其携带的装备。"
+ },
+ {
+  "key": "DA_HealingOrbsI",
+  "name_en": "Healing Orbs",
+  "name_zh": "治疗法球",
+  "tier": "silver",
+  "description_en": "When an enemy dies, a nearby ally is healed for 250 Health.",
+  "description_zh": "当1名敌人阵亡时，1名附近的友军治疗250生命值。"
+ },
+ {
+  "key": "DA_HealingOrbsII",
+  "name_en": "Healing Orbs II",
+  "name_zh": "治疗法球 II",
+  "tier": "gold",
+  "description_en": "When an enemy dies, a nearby ally is healed for 575 Health.",
+  "description_zh": "当1名敌人阵亡时，1名附近的友军治疗575生命值。"
+ },
+ {
+  "key": "DA_HeartOfSteel",
+  "name_en": "Heart of Steel",
+  "name_zh": "心之钢",
+  "tier": "gold",
+  "description_en": "Gain a Steadfast Heart. Every 10 seconds of combat its holder survives, Steadfast Heart gains additional 18 permanent max Health.",
+  "description_zh": "获得1个【坚定之心】。【坚定之心】的携带者每存活10秒，【坚定之心】就会额外获得18永久最大生命值。"
+ },
+ {
+  "key": "DA_Heavenscale19_TheImmortalJourney",
+  "name_en": "The Immortal Journey",
+  "name_zh": "我欲成仙",
+  "tier": "prismatic",
+  "description_en": "Gain a Xayah, a Spear of Shojin and 10 gold.",
+  "description_zh": "获得1个【霞】、1个【朔极之矛】和10金币。"
+ },
+ {
+  "key": "DA_HedgeFund",
+  "name_en": "Hedge Fund",
+  "name_zh": "对冲基金",
+  "tier": "prismatic",
+  "description_en": "Gain 22 gold. Your max interest is increased to 10.",
+  "description_zh": "获得22金币。你的最大利息提升至10金币。"
+ },
+ {
+  "key": "DA_HeroicGrabBag",
+  "name_en": "Heroic Grab Bag",
+  "name_zh": "英勇福袋",
+  "tier": "gold",
+  "description_en": "Gain 2 Lesser Champion Duplicators. Gain 6 gold.",
+  "description_zh": "获得2个【次级英雄复制器】。获得6金币。"
+ },
+ {
+  "key": "DA_HeroicGrabBagPlus",
+  "name_en": "Heroic Grab Bag+",
+  "name_zh": "英勇福袋+",
+  "tier": "gold",
+  "description_en": "Gain 2 Lesser Champion Duplicators. Gain 8 gold.",
+  "description_zh": "获得2个【次级英雄复制器】。获得8金币。"
+ },
+ {
+  "key": "DA_HeroicGrabBagPlusPlus",
+  "name_en": "Heroic Grab Bag++",
+  "name_zh": "英勇福袋++",
+  "tier": "gold",
+  "description_en": "Gain 2 Lesser Champion Duplicators. Gain 14 gold.",
+  "description_zh": "获得2个【次级英雄复制器】。获得14金币。"
+ },
+ {
+  "key": "DA_HoldTheLine",
+  "name_en": "Hold the Line",
+  "name_zh": "坚守防线",
+  "tier": "prismatic",
+  "description_en": "Allies  in your back 2 rows gain 11% Ability Power and 11% Attack Damage for each ally that starts combat in your front row.",
+  "description_zh": "战斗开始时，你的前排每有1名友军，后2排的友军就会获得11%法术加成和11%物理加成。"
+ },
+ {
+  "key": "DA_Hustler",
+  "name_en": "Hustler",
+  "name_zh": "花到上头",
+  "tier": "gold",
+  "description_en": "You no longer gain interest but gain 3 gold at the start of every player combat round. Gain 3 gold now.\n\nInterest is extra gold you gain per 10g saved.",
+  "description_zh": "你不再获得利息，但会在每个玩家对战回合开始时获得3金币。立刻获得3金币。\n\n利息是你每储存 10金币时获得的额外金币。"
+ },
+ {
+  "key": "DA_InfinityProtection",
+  "name_en": "Infinity Protection",
+  "name_zh": "三相庇护",
+  "tier": "gold",
+  "description_en": "Gain 5 gold now. On Stage 3-7, gain an Infinity Force. Infinity Force gives allies in the same row a 15% Health shield.\n\nMonsters Attack Championship, 2023",
+  "description_zh": "立刻获得5金币。在3-7回合，获得1个【三相之力】。【三相之力】为同一排的友军提供相当于15%生命值的护盾值。\n\n2023【怪兽来袭】全球总决赛"
+ },
+ {
+  "key": "DA_InvestedPlus",
+  "name_en": "Invested+",
+  "name_zh": "投资+",
+  "tier": "prismatic",
+  "description_en": "Gain 26 gold. At the start of each round, gain 1 Shop reroll for every 10 gold above 50 (max 80 gold).",
+  "description_zh": "获得26金币。在每个回合开始时，超过50金币后，每拥有10金币就会获得1次商店刷新(最多80金币)。"
+ },
+ {
+  "key": "DA_InvestedPlusPlus",
+  "name_en": "Invested++",
+  "name_zh": "投资++",
+  "tier": "prismatic",
+  "description_en": "Gain 45 gold. At the start of each round, gain 1 Shop reroll for every 10 gold above 50 (max 80 gold).",
+  "description_zh": "获得45金币。在每个回合开始时，超过50金币后，每拥有10金币就会获得1次商店刷新(最多80金币)。"
+ },
+ {
+  "key": "DA_InvestmentStrategy",
+  "name_en": "Investment Strategy II",
+  "name_zh": "投资策略 II",
+  "tier": "prismatic",
+  "description_en": "Your champions gain 10 permanent max health per interest you earn. Your max interest is increased by 2. Gain 6 gold now.",
+  "description_zh": "你每获得1利息，你的弈子们获得10永久最大生命值。你的最大利息增加2。立刻获得6金币。"
+ },
+ {
+  "key": "DA_InvestmentStrategyI",
+  "name_en": "Investment Strategy",
+  "name_zh": "投资策略",
+  "tier": "gold",
+  "description_en": "Your champions gain 8 permanent max health per interest you earn. Gain 3 gold now.",
+  "description_zh": "你每获得1利息，你的弈子们获得8永久最大生命值。立刻获得3金币。"
+ },
+ {
+  "key": "DA_IonicSpark19_ForeverBurningBrighter",
+  "name_en": "Forever Burning Brighter",
+  "name_zh": "各绽异彩，光芒万丈",
+  "tier": "gold",
+  "description_en": "Your Ionic Spark champions gain 5% Attack Damage and Ability Power, increased permanently by 1% for every 50 gifts given by fans. Gain an Elise, a Yunara, and an Annie.",
+  "description_zh": "你的【离子火花】弈子获得5%物理加成和法术加成，每收到粉丝们赠送的50份【礼物】，该加成就会永久提升1%。获得1个【伊莉丝】、1个【芸阿娜】和1个【安妮】。"
+ },
+ {
+  "key": "DA_IonicSpark19_LightUpTheSky",
+  "name_en": "Light up the Sky",
+  "name_zh": "夜空正被点亮",
+  "tier": "gold",
+  "description_en": "Every 3 seconds, the 3 highest Health enemies take 5% max Health magic damage + 1% for every Ionic Spark champion you have fielded. Gain an Elise, a Yunara, and an Annie.",
+  "description_zh": "每3秒，生命值最高的3个敌人会受到相当于5%最大生命值的魔法伤害。你每登场1个【离子火花】弈子，该伤害还会再提升1%。获得1个【伊莉丝】、1个【芸阿娜】和1个【安妮】。"
+ },
+ {
+  "key": "DA_IonicSpark19_OurHeartsAligned",
+  "name_en": "Our Hearts Aligned",
+  "name_zh": "声浪高涨，心跳合拍",
+  "tier": "gold",
+  "description_en": "Every time Ionic Spark champions collectively spend 650 Mana, they all gain a 10% max Health Shield for 6 seconds. Gain an Elise, a Yunara, and an Annie.",
+  "description_zh": "【离子火花】弈子每合计消耗650法力值，所有【离子火花】弈子就会获得持续6秒的相当于10%最大生命值的护盾值。获得1个【伊莉丝】、1个【芸阿娜】和1个【安妮】。"
+ },
+ {
+  "key": "DA_IronAssets",
+  "name_en": "Iron Assets",
+  "name_zh": "黑铁资产",
+  "tier": "silver",
+  "description_en": "Gain a component anvil and 3 gold.",
+  "description_zh": "获得1个【基础装备锻造器】和3金币。"
+ },
+ {
+  "key": "DA_ItemGrabBag",
+  "name_en": "Item Grab Bag",
+  "name_zh": "装备百宝袋",
+  "tier": "silver",
+  "description_en": "Gain 1 random completed item.",
+  "description_zh": "提供1件随机成装。"
+ },
+ {
+  "key": "DA_ItsMeBaby",
+  "name_en": "It's Me, Baby",
+  "name_zh": "是我，宝贝！",
+  "tier": "gold",
+  "description_en": "Gain a championship hex in the bottom right corner. The champion in it gains 15% Damage Amp and 15% Attack Speed, and drops 1 gold every 5 takedowns.\n\nLore & Legends Tactician's Crown, 2026",
+  "description_zh": "棋盘的右下角出现1个【冠军格】。在其中的弈子获得15%伤害增幅和15%攻击速度，并且其每参与5次击杀就会掉落1金币。\n\n2026【英雄联盟传奇】全球总决赛"
+ },
+ {
+  "key": "DA_Jazz19_DigOnThis",
+  "name_en": "Dig on This",
+  "name_zh": "洗耳恭听",
+  "tier": "gold",
+  "description_en": "Your Jazz champions gain 150% increased Health and Damage Amp from the Jazz trait. Gain a Lucian and a Galio.",
+  "description_zh": "你的【爵士乐】弈子从【爵士乐】羁绊中获得的生命值和伤害增幅提升150%。获得1个【卢锡安】和1个【加里奥】。"
+ },
+ {
+  "key": "DA_KDA19_RunningWild",
+  "name_en": "Running Wild",
+  "name_zh": "叫嚣着狂乱的极致",
+  "tier": "gold",
+  "description_en": "At Combat Start, your 2 strongest K/DA champions without 3 items get a temporary recommended item and 30 Health. Gain a Neeko and a Lillia.",
+  "description_zh": "战斗开始时，你最强大的2个且身上的装备件数未达到3的【K/DA】弈子获得1件临时的推荐装备和30生命值。获得1个【妮蔻】和1个【莉莉娅】。"
+ },
+ {
+  "key": "DA_KDA19_StarPower",
+  "name_en": "Star Power",
+  "name_zh": "巨星能量",
+  "tier": "gold",
+  "description_en": "When you 2-star a K/DA champion, gain a free K/DA champion. Gain a Lillia and a Neeko.",
+  "description_zh": "当你将1个【K/DA】弈子升至2星时，免费获得1个【K/DA】弈子。获得1个【莉莉娅】和1个【妮蔻】。"
+ },
+ {
+  "key": "DA_Kennen19_HeroAugment",
+  "name_en": "He's Electric",
+  "name_zh": "他是电 他是光",
+  "tier": "silver",
+  "description_en": "Gain a Kennen. Your strongest Kennen becomes a Magic Assassin who permanently adds True Damage to his Ability on kills.",
+  "description_zh": "获得1个【凯南】。你最强大的那个【凯南】成为一个魔法刺客。他在获得击杀后，会永久增加其技能的真实伤害。"
+ },
+ {
+  "key": "DA_KickStart",
+  "name_en": "Kick Start",
+  "name_zh": "博弈开启",
+  "tier": "silver",
+  "description_en": "Gain a random 2-star 2-cost champion and 1 gold.",
+  "description_zh": "获得1个随机2星2费弈子和1金币。"
+ },
+ {
+  "key": "DA_Kingslayer",
+  "name_en": "Kingslayer",
+  "name_zh": "弑君突刺",
+  "tier": "silver",
+  "description_en": "After winning player combat, gain 1 gold. If they had more health than you, gain 6 Gold instead. Gain 1 gold.",
+  "description_zh": "在赢下玩家对战回合后，获得1金币。如果这位玩家之前的生命值多于你的生命值，则转而获得6金币。获得1金币。"
+ },
+ {
+  "key": "DA_KnowledgeDownload",
+  "name_en": "Knowledge Download",
+  "name_zh": "知识下载",
+  "tier": "silver",
+  "description_en": "Gain 20 XP.",
+  "description_zh": "获得20经验值。"
+ },
+ {
+  "key": "DA_LateGameScaling",
+  "name_en": "Late Game Scaling",
+  "name_zh": "后期收益",
+  "tier": "gold",
+  "description_en": "Gain 2 XP at the start of player combat rounds. Your 5-cost champions gain 12% Health and 12% Attack Speed.\n\nCyber City Tactician's Crown, 2025",
+  "description_zh": "每个玩家战斗回合开始时，获得2经验值。你的5费弈子获得12%生命值和12%攻击速度。\n\n2025【赛博之城】全球总决赛"
+ },
+ {
+  "key": "DA_LateGameSpecialist",
+  "name_en": "Late Game Specialist",
+  "name_zh": "后期专家",
+  "tier": "silver",
+  "description_en": "When you reach Level 9, gain 27 gold.",
+  "description_zh": "在你到达9级时，提供27金币。"
+ },
+ {
+  "key": "DA_LatentForge",
+  "name_en": "Latent Forge",
+  "name_zh": "休眠锻炉",
+  "tier": "silver",
+  "description_en": "After 8 player combats, gain an Artifact Anvil.",
+  "description_zh": "在8场玩家对战后，获得1个【神器锻造器】。"
+ },
+ {
+  "key": "DA_LegionOfThrees",
+  "name_en": "Legion Of Threes",
+  "name_zh": "三幻神",
+  "tier": "gold",
+  "description_en": "Gain a random Emblem. Your 3-cost champions and all allies equipped with an Emblem gain 150 Health and 12% Attack Speed.\n\nReckoning Championship, 2021",
+  "description_zh": "获得1个随机纹章。你的3费弈子们和携带着纹章的友军获得150生命值和12%攻击速度。\n\n2021【光明与黑暗】全球总决赛"
+ },
+ {
+  "key": "DA_LevelUp",
+  "name_en": "Level Up!",
+  "name_zh": "升级咯！",
+  "tier": "prismatic",
+  "description_en": "When you buy XP, gain an additional 2. Gain 10 immediately.",
+  "description_zh": "在你购买经验值时，获得额外2经验值。立刻获得10经验值。"
+ },
+ {
+  "key": "DA_Lillia19_HeroAugment",
+  "name_en": "Dancin' n' Prancin'",
+  "name_zh": "我又蹦又唱",
+  "tier": "silver",
+  "description_en": "Gain a Lillia. Your strongest Lillia becomes a Magic Fighter that prances around the board and deals stacking magic damage over time.",
+  "description_zh": "获得1个【莉莉娅】。你最强大的那个【莉莉娅】成为一个魔法战士，围绕着棋盘蹦蹦跳跳，并造成可叠加的持续魔法伤害。"
+ },
+ {
+  "key": "DA_LivingForge",
+  "name_en": "Living Forge",
+  "name_zh": "活体锻炉",
+  "tier": "prismatic",
+  "description_en": "Gain an Artifact Anvil now and after every 10 player combats.",
+  "description_zh": "立刻以及每10场玩家对战回合后，获得1个【神器锻造器】。"
+ },
+ {
+  "key": "DA_LuckyGloves",
+  "name_en": "Lucky Gloves",
+  "name_zh": "幸运手套",
+  "tier": "prismatic",
+  "description_en": "Thief's Gloves will always give your champions ideal items. Gain 2 Sparring Gloves and 4 gold.",
+  "description_zh": "【窃贼手套】总会为你的弈子们提供理想的装备。获得2个【拳套】和4金币。"
+ },
+ {
+  "key": "DA_LuckyGlovesPlus",
+  "name_en": "Lucky Gloves+",
+  "name_zh": "幸运手套+",
+  "tier": "prismatic",
+  "description_en": "Thief's Gloves will always give your champions ideal items. Gain 2 Sparring Gloves now, then another after 4 player combats.",
+  "description_zh": "【窃贼手套】总会为你的弈子们提供理想的装备。立刻获得2个【拳套】，然后在4场玩家对战后获得另一个。"
+ },
+ {
+  "key": "DA_LuxurySubscription",
+  "name_en": "Luxury Subscription",
+  "name_zh": "奢侈品订购",
+  "tier": "prismatic",
+  "description_en": "Gain a package containing a 5-cost champion, a 2-star 1-cost champion, and 5 gold.\n\nAt the start of the next 2 stages, gain the package again.",
+  "description_zh": "获得1个包裹，包含1个5费弈子、1个2星1费弈子和5金币。\n\n在接下来的2个阶段开始时，再次获得该包裹。"
+ },
+ {
+  "key": "DA_MadScience",
+  "name_en": "Mad Science",
+  "name_zh": "科学狂人",
+  "tier": "prismatic",
+  "description_en": "Each ally randomly becomes huge or tiny.\n\nHuge units gain 12% max Health and 20% Attack Damage and Ability Power. Tiny units gain 11% Durability and 20% Attack Speed",
+  "description_zh": "每名友军会随机变得更大或更小。\n\n变大的单位获得12%最大生命值、20%物理加成和法术加成。变小的单位获得11%伤害减免和20%攻击速度"
+ },
+ {
+  "key": "DA_MagicRoll",
+  "name_en": "Magic Roll",
+  "name_zh": "魔法投掷",
+  "tier": "gold",
+  "description_en": "Roll 3 dice. Gain rewards based on their total.",
+  "description_zh": "投掷3个骰子，基于总点数获得奖励。"
+ },
+ {
+  "key": "DA_MakeshiftArmorI",
+  "name_en": "Makeshift Armor",
+  "name_zh": "应急护甲",
+  "tier": "silver",
+  "description_en": "Champions without items equipped gain 30 Armor and Magic Resist.",
+  "description_zh": "没有携带任何装备的弈子们获得30护甲和魔法抗性。"
+ },
+ {
+  "key": "DA_MakeshiftArmorII",
+  "name_en": "Makeshift Armor II",
+  "name_zh": "应急护甲 II",
+  "tier": "gold",
+  "description_en": "Champions without items equipped gain 50 Armor and Magic Resist.",
+  "description_zh": "没有携带任何装备的弈子们获得50护甲和魔法抗性。"
+ },
+ {
+  "key": "DA_MarksmanApprentice",
+  "name_en": "Marksman Apprentice",
+  "name_zh": "射手学徒",
+  "tier": "silver",
+  "description_en": "Gain a Recurve Bow. After 3 player combats, gain a B.F. Sword.",
+  "description_zh": "获得1个【反曲之弓】。在3个玩家对战回合后，获得1个【暴风大剑】。"
+ },
+ {
+  "key": "DA_MaxBuild",
+  "name_en": "Max Build",
+  "name_zh": "顶尖构筑",
+  "tier": "gold",
+  "description_en": "Gain 10 free Shop rerolls. When you reach level 9, gain 3 free Shop rerolls and a Champion Duplicator.\n\nGalaxies Championship, 2020",
+  "description_zh": "获得10次免费商店刷新。当你到达9级时，获得3次免费商店刷新和1个【英雄复制器】。\n\n2020【银河战争】全球总决赛"
+ },
+ {
+  "key": "DA_Min_Max",
+  "name_en": "Min-Max",
+  "name_zh": "可大可小",
+  "tier": "prismatic",
+  "description_en": "Gain a Golden Item Remover, 4 random components, and 4 gold.",
+  "description_zh": "获得1个【金制拆卸器】、4件随机基础装备和4金币。"
+ },
+ {
+  "key": "DA_MissedConnections",
+  "name_en": "Missed Connections",
+  "name_zh": "别再错过",
+  "tier": "silver",
+  "description_en": "Gain a copy of each 1-cost champion.",
+  "description_zh": "获得每个1费弈子各1个。"
+ },
+ {
+  "key": "DA_MoneyHungryPlus",
+  "name_en": "Money Hungry+",
+  "name_zh": "贪财+",
+  "tier": "gold",
+  "description_en": "Gain 13 gold now, then 7 gold at the start of every stage. Picking up gold makes your Tactician larger.",
+  "description_zh": "立刻获得13金币，然后在每个阶段开始时获得7金币。拾取金币会令你的小小英雄变大。"
+ },
+ {
+  "key": "DA_MoneyHungry_NotBroken",
+  "name_en": "Money Hungry",
+  "name_zh": "贪财",
+  "tier": "gold",
+  "description_en": "Gain 7 gold now, then 7 gold at the start of every stage. Picking up gold makes your Tactician larger.",
+  "description_zh": "立刻获得7金币，然后在每个阶段开始时获得7金币。拾取金币会令你的小小英雄变大。"
+ },
+ {
+  "key": "DA_MoneyMonsoon",
+  "name_en": "Money Monsoon",
+  "name_zh": "摇钱树",
+  "tier": "prismatic",
+  "description_en": "Gain 7 gold now and every round for the rest of the game.",
+  "description_zh": "立刻并在剩余游戏时间内每回合获得7金币。"
+ },
+ {
+  "key": "DA_NestingAnvils",
+  "name_en": "Nesting Anvils",
+  "name_zh": "锻造器套娃",
+  "tier": "prismatic",
+  "description_en": "Gain an Artifact Anvil. After you open it, gain a Component Anvil. After you open that, gain 6 gold.",
+  "description_zh": "获得1个【神器锻造器】。在你开启它之后，获得1个【基础装备锻造器】。开启这个【基础装备锻造器】后，又获得6金币。"
+ },
+ {
+  "key": "DA_NestingAnvilsPlus",
+  "name_en": "Nesting Anvils+",
+  "name_zh": "锻造器套娃+",
+  "tier": "prismatic",
+  "description_en": "Gain an Artifact Anvil. After you open it, gain a Component Anvil. After you open that, gain 8 gold.",
+  "description_zh": "获得1个【神器锻造器】。在你开启它之后，获得1个【基础装备锻造器】。开启这个【基础装备锻造器】后，又获得8金币。"
+ },
+ {
+  "key": "DA_NoScoutNoPivot",
+  "name_en": "NO SCOUT NO PIVOT",
+  "name_zh": "不侦察，不变阵",
+  "tier": "gold",
+  "description_en": "Champions that fight in player combat cannot be benched or sold. Your champions gain 1% Health, and 1% Attack Damage and Ability Power after player combat.",
+  "description_zh": "在玩家对战回合登场参战后，弈子无法再回到备战席或出售。在玩家对战回合后，你的弈子们获得1%生命值、1%物理加成和法术加成。"
+ },
+ {
+  "key": "DA_Oceansong19_EconAugment",
+  "name_en": "Unearthed Treasure",
+  "name_zh": "赶海",
+  "tier": "prismatic",
+  "description_en": "After player combat, each unique Beach Pop champion empowered by a Beach Pop instrument has a chance to uncover some loot! Gain a Taric, a Zoe, and a Renekton.",
+  "description_zh": "在每场玩家对战后，被【海之歌】乐器强化的每个不同的【海之歌】弈子都有几率发掘一些战利品！获得1个【塔里克】、1个【佐伊】和1个【雷克顿】。"
+ },
+ {
+  "key": "DA_Olaf19_HeroAugment",
+  "name_en": "Axe Crescendo",
+  "name_zh": "狂斧渐强音",
+  "tier": "silver",
+  "description_en": "Gain an Olaf. Your strongest Olaf becomes a ranged Attack Marksman with a single target Ability that gets stronger with each cast.",
+  "description_zh": "获得1个【奥拉夫】。你最强大的那个【奥拉夫】成为一个远程物理射手。他的技能现在是单体目标技能，每次施放都会使该技能变得更强。"
+ },
+ {
+  "key": "DA_Omelas",
+  "name_en": "Sacrificial Dummy",
+  "name_zh": "假人祭品",
+  "tier": "gold",
+  "description_en": "Gain a Training Dummy with 60% Durability. While it lives, all damage your champions would take is redirected to the dummy.",
+  "description_zh": "获得1个拥有60%伤害减免的【训练假人】。在它存活时，你的弈子受到的所有伤害都会转移给该假人。"
+ },
+ {
+  "key": "DA_OneBuffTwoBuff",
+  "name_en": "One Buff Two Buff",
+  "name_zh": "1个霸符，2个霸符",
+  "tier": "prismatic",
+  "description_en": "Gain a Red Buff, a Blue Buff, and a Champion Duplicator.",
+  "description_zh": "获得1个【红霸符】、1个【蓝霸符】和1个【英雄复制器】。"
+ },
+ {
+  "key": "DA_OneTwoFive",
+  "name_en": "One, Two, Five!",
+  "name_zh": "一，二，五！",
+  "tier": "silver",
+  "description_en": "Gain 1 random component, 2 gold, and 1 random 5-cost champion.",
+  "description_zh": "获得1件随机基础装备、2金币和1个随机5费弈子。"
+ },
+ {
+  "key": "DA_OneTwosThree",
+  "name_en": "One Twos Three",
+  "name_zh": "一二二三",
+  "tier": "silver",
+  "description_en": "Gain 2 1-cost champions, 2 2-cost champions, and 1 3-cost champion.",
+  "description_zh": "获得2个1费弈子、2个2费弈子和1个3费弈子。"
+ },
+ {
+  "key": "DA_PandorasBench",
+  "name_en": "Pandora's Bench",
+  "name_zh": "潘朵拉的备战席",
+  "tier": "silver",
+  "description_en": "At the start of every round, champions on the 3 rightmost bench slots transform into random champions of the same cost. Gain 1 gold.",
+  "description_zh": "在每个回合开始时，处在备战席最右侧3个栏位的弈子变为随机的同费用弈子。获得1金币。"
+ },
+ {
+  "key": "DA_PandorasBox",
+  "name_en": "Pandora's Box",
+  "name_zh": "潘朵拉的盒子",
+  "tier": "prismatic",
+  "description_en": "Champions on your board permanently transform into random champions 1 cost tier higher (max 5). Then reforge all of your items, gain a random gold augment, and gain a random completed item.",
+  "description_zh": "你棋盘上的弈子永久变形为1个比自身高1费的随机弈子(最高5费)。然后重铸你的所有装备，获得1个随机黄金阶强化符文，并获得1件随机成装。"
+ },
+ {
+  "key": "DA_PandorasItemsI",
+  "name_en": "Pandora's Items",
+  "name_zh": "潘朵拉的装备",
+  "tier": "silver",
+  "description_en": "Round start: items on your bench are randomized.\n\nGain 1 random component.",
+  "description_zh": "回合开始时：你备战席上的装备会随机变化。\n\n获得1件随机基础装备。"
+ },
+ {
+  "key": "DA_PandorasItemsIII",
+  "name_en": "Pandora's Items III",
+  "name_zh": "潘朵拉的装备 III",
+  "tier": "prismatic",
+  "description_en": "Round start: items on your bench are randomized.\n\nGain 1 Radiant item.",
+  "description_zh": "回合开始时：你备战席上的装备会随机变化。\n\n获得1件光明武器。"
+ },
+ {
+  "key": "DA_PandorasItemsIIPlus",
+  "name_en": "Pandora's Items II+",
+  "name_zh": "潘朵拉的装备 II+",
+  "tier": "gold",
+  "description_en": "Round start: items on your bench are randomized.\n\nGain 2 random components and 4 gold.",
+  "description_zh": "回合开始时：你备战席上的装备会随机变化。\n\n获得2件随机基础装备和4金币。"
+ },
+ {
+  "key": "DA_PartialAscension",
+  "name_en": "Partial Ascension",
+  "name_zh": "部分飞升",
+  "tier": "silver",
+  "description_en": "After 12 seconds of combat, your units gain 20% Damage Amp.",
+  "description_zh": "在战斗开始12秒后，你的弈子们会获得20%伤害增幅。"
+ },
+ {
+  "key": "DA_PatienceIsAVirtue",
+  "name_en": "Patience Is A Virtue",
+  "name_zh": "耐心是一种美德",
+  "tier": "silver",
+  "description_en": "Gain 5 rerolls now. Each round, gain 1 free reroll if you did not buy a champion last round.",
+  "description_zh": "立刻获得5次刷新。每回合，如果你在上一回合未购买任何弈子，则会获得1次免费刷新。"
+ },
+ {
+  "key": "DA_PatientStudy",
+  "name_en": "Patient Study",
+  "name_zh": "耐心学习",
+  "tier": "gold",
+  "description_en": "After player combat, gain 2 XP if you won or 3 XP if you lost.",
+  "description_zh": "在与玩家的战斗后，如果你赢了则获得2经验，如果你输了则获得3经验。"
+ },
+ {
+  "key": "DA_Pentakill19_GatheringStorm",
+  "name_en": "Gathering Storm",
+  "name_zh": "风暴聚集",
+  "tier": "gold",
+  "description_en": "Your Pentakill champions gain 8 Health permanently every time the Pentakill trait executes an enemy. Gain an Olaf, a Gnar, and a Karthus.",
+  "description_zh": "每次通过【五杀乐队】羁绊处决1个敌人时，你的【五杀乐队】弈子都会永久获得8生命值。获得1个【奥拉夫】、1个【纳尔】和1个【卡尔萨斯】。"
+ },
+ {
+  "key": "DA_Pilfer",
+  "name_en": "Pilfer",
+  "name_zh": "挖角",
+  "tier": "gold",
+  "description_en": "Each round, gain a 1-star copy of the first champion you killed last combat. The first time you gain 21 gold worth of champions in this way, gain a Thief's Gloves.",
+  "description_zh": "每回合，获得你在上场战斗中首先击杀的那个弈子的1个1星复制体。当你通过这种方式获得的弈子总价值达到21金币时，获得1个【窃贼手套】。"
+ },
+ {
+  "key": "DA_Pinata",
+  "name_en": "Piñata",
+  "name_zh": "皮纳塔",
+  "tier": "gold",
+  "description_en": "Gain a Training Dummy with 3 Giant's Belts. Your training dummies drop 1 gold for every 700 damage they take.",
+  "description_zh": "获得1个携带着3个【巨人腰带】的【训练假人】。你的【训练假人】每受到700伤害，就会掉落1金币。"
+ },
+ {
+  "key": "DA_PlotArmor",
+  "name_en": "Plot Armor",
+  "name_zh": "应急护盾",
+  "tier": "gold",
+  "description_en": "Your team gains 10 Armor and Magic Resist. After falling below 50% Health, increase this to 40 for the rest of combat.",
+  "description_zh": "你的队伍获得10护甲和魔法抗性。在生命值降至50%以下时，这个加成提升至40，持续至战斗结束。"
+ },
+ {
+  "key": "DA_PortableForge",
+  "name_en": "Portable Forge",
+  "name_zh": "便携锻炉",
+  "tier": "gold",
+  "description_en": "Choose 1 of 4 Artifacts. Artifacts are more powerful items with a unique effect.",
+  "description_zh": "在4件神器中选择1件。神器是可以提供独特效果的强力装备。"
+ },
+ {
+  "key": "DA_PrismaticDestiny",
+  "name_en": "Prismatic Destiny",
+  "name_zh": "棱彩命运",
+  "tier": "prismatic",
+  "description_en": "Gain a random Prismatic Augment and 2 gold.",
+  "description_zh": "获得1个随机的棱彩阶强化符文和2金币。"
+ },
+ {
+  "key": "DA_PrismaticDestinyPlus",
+  "name_en": "Prismatic Destiny+",
+  "name_zh": "棱彩命运+",
+  "tier": "prismatic",
+  "description_en": "Gain a random Prismatic Augment and 7 gold.",
+  "description_zh": "获得1个随机的棱彩阶强化符文和7金币。"
+ },
+ {
+  "key": "DA_PrismaticTicket",
+  "name_en": "Prismatic Ticket",
+  "name_zh": "棱彩门票",
+  "tier": "prismatic",
+  "description_en": "Each time your shop is rerolled you have a 45% chance to gain a free reroll.",
+  "description_zh": "每次商店刷新时，你都有45%几率获得1次免费刷新。"
+ },
+ {
+  "key": "DA_PromisedProtection",
+  "name_en": "Promised Protection",
+  "name_zh": "承诺之护",
+  "tier": "gold",
+  "description_en": "Gain a Protector's Vow. Protector's Vow grants its holder 20% additional Mana from all sources and 175 max Health.",
+  "description_zh": "获得1个【圣盾使的誓约】。【圣盾使的誓约】为其携带者提供自所有来源的20%额外法力值和175最大生命值。"
+ },
+ {
+  "key": "DA_QuickStreaks",
+  "name_en": "Quick Streaks",
+  "name_zh": "连败连胜才能连鸡",
+  "tier": "silver",
+  "description_en": "You gain twice as much progress towards win and loss streaks. Gain 2 gold.",
+  "description_zh": "你现在赢得或输掉对战后，增加的连胜或连败数翻倍。获得2金币。"
+ },
+ {
+  "key": "DA_RadiantRascal",
+  "name_en": "Radiant Rascal",
+  "name_zh": "光明无赖",
+  "tier": "prismatic",
+  "description_en": "Gain a Radiant Thief's Gloves item. This equips 2 random Radiant items every round.",
+  "description_zh": "获得1个【光明版窃贼手套】。其能为携带者每回合随机配备2件光明武器。"
+ },
+ {
+  "key": "DA_RadiantRelic",
+  "name_en": "Radiant Relics",
+  "name_zh": "光明圣物",
+  "tier": "prismatic",
+  "description_en": "Choose 1 of 5 Radiant Items. Gain a Magnetic Remover.",
+  "description_zh": "从5件光明武器中选择1件。获得1个【装备拆卸器】。"
+ },
+ {
+  "key": "DA_RanduinsOmenAugment",
+  "name_en": "Randuin's Omen",
+  "name_zh": "兰顿之兆",
+  "tier": "gold",
+  "description_en": "Gain a Randuin's Omen, an item which grants 33 Armor and Magic Resist to the holder and allies within 1 hex.",
+  "description_zh": "获得1个【兰顿之兆】，该装备能提供33护甲和魔法抗性给携带者和1格内的友军。"
+ },
+ {
+  "key": "DA_Recombobulator",
+  "name_en": "Recombobulator",
+  "name_zh": "变形重组器",
+  "tier": "silver",
+  "description_en": "Champions on your board permanently transform into random champions 1 cost tier higher (max 5). Gain 2 Magnetic Removers and 3 free rerolls.",
+  "description_zh": "你棋盘上的弈子们永久变形为1个比自身高1费的随机弈子(最高5费)。获得2个【装备拆卸器】和3次免费刷新。"
+ },
+ {
+  "key": "DA_Renegade19_HighRolling",
+  "name_en": "High Rolling",
+  "name_zh": "丶掷骰犭王人灬",
+  "tier": "gold",
+  "description_en": "Renegade kills have a chance to drop loot, scaling with Critical Strike Chance. The value of the loot given can also critically strike, granting even more loot. Gain a Qiyana.",
+  "description_zh": "【非主流】击杀敌人时有几率掉落战利品，且该几率会基于暴击几率提升。战利品的价值也可以触发暴击，从而提供更多的奖励。获得1个【奇亚娜】。"
+ },
+ {
+  "key": "DA_Renekton19_HeroAugment",
+  "name_en": "Lifeguard on Duty",
+  "name_zh": "救生员值班中",
+  "tier": "gold",
+  "description_en": "Gain a Renekton. Your strongest Renekton becomes an Attack Fighter who starts combat sunbathing, diving into action when an ally is in danger.",
+  "description_zh": "获得1个【雷克顿】。你最强大的那个【雷克顿】成为一个物理战士。他在战斗开始时会惬意地晒着日光浴，但当1名友军陷入危险时会跳入战场。"
+ },
+ {
+  "key": "DA_Replication",
+  "name_en": "Replication",
+  "name_zh": "反响",
+  "tier": "gold",
+  "description_en": "Choose 1 of 3 components. For the next 2 rounds, gain a copy of that component.",
+  "description_zh": "在3件基础装备中选择1件。在接下来的2回合，获得1件该基础装备。"
+ },
+ {
+  "key": "DA_ReunionShowI",
+  "name_en": "Reunion Show",
+  "name_zh": "重聚演出",
+  "tier": "silver",
+  "description_en": "Gain 10 gold of champions that all share a trait.",
+  "description_zh": "获得总价值10金币且拥有同一羁绊的弈子。"
+ },
+ {
+  "key": "DA_ReunionShowII",
+  "name_en": "Reunion Show II",
+  "name_zh": "重聚演出 II",
+  "tier": "gold",
+  "description_en": "Gain 16 gold of champions that all share a trait.",
+  "description_zh": "获得总价值16金币且拥有同一羁绊的弈子。"
+ },
+ {
+  "key": "DA_RollingForDays",
+  "name_en": "Rolling For Days",
+  "name_zh": "D个痛快！",
+  "tier": "silver",
+  "description_en": "Gain 10 free Shop rerolls.",
+  "description_zh": "获得10次免费商店刷新。"
+ },
+ {
+  "key": "DA_Royalties",
+  "name_en": "Royalties",
+  "name_zh": "版税",
+  "tier": "prismatic",
+  "description_en": "Gain a Tactician’s Crown and 2 gold. Every round for the rest of the game, gain 2 gold.",
+  "description_zh": "获得1个【金铲铲冠冕】和2金币。在剩余游戏时间内，每回合获得2金币。"
+ },
+ {
+  "key": "DA_SalvageBin",
+  "name_en": "Salvage Bin",
+  "name_zh": "打捞桶",
+  "tier": "gold",
+  "description_en": "Gain 1 random completed item now, and 1 component after 8 player combats. Selling champions breaks completed items into components (excluding Tactician's items and Emblems).",
+  "description_zh": "立刻获得1件随机成装，并在8个玩家对战回合之后提供1个基础装备。出售弈子会将其携带的成装拆分成基础装备(冠冕系装备和纹章除外)。"
+ },
+ {
+  "key": "DA_SalvageBinPlus",
+  "name_en": "Salvage Bin+",
+  "name_zh": "打捞桶+",
+  "tier": "gold",
+  "description_en": "Gain 1 random completed item now, and 1 component after 4 player combats. Selling champions breaks completed items into components (excluding Tactician's items and Emblems).",
+  "description_zh": "立刻获得1件随机成装，并在4个玩家对战回合后提供1个基础装备。出售弈子会将其携带的成装拆分成基础装备(冠冕系装备和纹章除外)。"
+ },
+ {
+  "key": "DA_SeraphimsStaff",
+  "name_en": "Seraphim's Staff",
+  "name_zh": "炽天使之拥",
+  "tier": "gold",
+  "description_en": "Gain an Archangel's Staff. Archangel's Staff grants 2 additional Mana Regen if its holder has 110% or more Ability Power.",
+  "description_zh": "获得1个【大天使之杖】。如果【大天使之杖】的携带者拥有110%或以上的法术加成，那么【大天使之杖】还会为其额外提供2法力回复。"
+ },
+ {
+  "key": "DA_Sett19_HeroAugment",
+  "name_en": "Punch Line",
+  "name_zh": "爆梗重拳",
+  "tier": "silver",
+  "description_en": "Gain a Sett. Your strongest Sett becomes an Attack Fighter with a punch that can execute enemies, making them fly away.",
+  "description_zh": "获得1个【瑟提】。你最强大的那个【瑟提】成为一个物理战士。他现在可以出拳处决敌人，并将其揍飞。"
+ },
+ {
+  "key": "DA_ShimmerscaleEssence",
+  "name_en": "Shimmerscale Essence",
+  "name_zh": "金鳞精萃",
+  "tier": "prismatic",
+  "description_en": "Gain a Gambler's Blade. After 6 player combats, gain a Mogul's Mail.",
+  "description_zh": "获得1个【投机者之刃】。在6场玩家对战回合后，获得1个【大亨之铠】。"
+ },
+ {
+  "key": "DA_ShoppingSpree",
+  "name_en": "Shopping Spree",
+  "name_zh": "大买特买",
+  "tier": "prismatic",
+  "description_en": "When you level up, gain a number of Shop refreshes equal to your level +1. Gain 7 gold.",
+  "description_zh": "在你升级时，获得相当于你等级数+1的商店刷新次数。获得7金币。"
+ },
+ {
+  "key": "DA_SilverDestiny",
+  "name_en": "Silver Destiny",
+  "name_zh": "白银命运",
+  "tier": "silver",
+  "description_en": "Gain a random Silver Augment and 2 gold.",
+  "description_zh": "获得1个随机白银阶强化符文和2金币。"
+ },
+ {
+  "key": "DA_SilverDestinyPlus",
+  "name_en": "Silver Destiny+",
+  "name_zh": "白银命运+",
+  "tier": "silver",
+  "description_en": "Gain a random Silver Augment and 4 gold.",
+  "description_zh": "获得1个随机白银阶强化符文和4金币。"
+ },
+ {
+  "key": "DA_SilverDestinyPlusPlus",
+  "name_en": "Silver Destiny++",
+  "name_zh": "白银命运++",
+  "tier": "silver",
+  "description_en": "Gain a random Silver Augment and 7 gold.",
+  "description_zh": "获得1个随机白银阶强化符文和7金币。"
+ },
+ {
+  "key": "DA_SilverSpoon",
+  "name_en": "Silver Spoon",
+  "name_zh": "银汤匙",
+  "tier": "silver",
+  "description_en": "Gain 10 XP.",
+  "description_zh": "获得10经验值。"
+ },
+ {
+  "key": "DA_Slammin",
+  "name_en": "Slammin'",
+  "name_zh": "物尽其用",
+  "tier": "gold",
+  "description_en": "Gain 3 gold. After each player combat, if there are no items on your bench (other than consumables), gain 2 XP.",
+  "description_zh": "获得3金币。在每场玩家对战回合结束时，如果你的备战席没有任何装备(消耗品除外)，获得2经验值。"
+ },
+ {
+  "key": "DA_SlamminPlus",
+  "name_en": "Slammin'+",
+  "name_zh": "物尽其用+",
+  "tier": "gold",
+  "description_en": "Gain 4 gold and 10 XP now. After each player combat, if there are no items on your bench (other than consumables), gain 2 XP.",
+  "description_zh": "立刻获得4金币和10经验值。在每场玩家对战回合结束时，如果你的备战席没有任何装备(消耗品除外)，获得2经验值。"
+ },
+ {
+  "key": "DA_SliceOfLife",
+  "name_en": "Slice of Life",
+  "name_zh": "人生切片",
+  "tier": "silver",
+  "description_en": "Twice per stage, gain a random champion. Its cost increases by Stage. This effect ends after receiving 1 5-cost champion.",
+  "description_zh": "每个阶段两次，获得一个随机弈子。它的费用会在每个阶段提升。这个效果会在收到1个5费弈子后结束。"
+ },
+ {
+  "key": "DA_SlightlyMagicRoll",
+  "name_en": "Slightly Magic Roll",
+  "name_zh": "轻量魔法投掷",
+  "tier": "silver",
+  "description_en": "Roll a die. Gain rewards based on the number rolled.",
+  "description_zh": "投掷一个骰子。基于投出的点数获得奖励。"
+ },
+ {
+  "key": "DA_SmallGrabBag",
+  "name_en": "Small Grab Bag",
+  "name_zh": "小小福袋",
+  "tier": "silver",
+  "description_en": "Gain 2 random item components.",
+  "description_zh": "提供2件随机基础装备。"
+ },
+ {
+  "key": "DA_SoloLeveling",
+  "name_en": "Solo Leveling",
+  "name_zh": "独自升级",
+  "tier": "gold",
+  "description_en": "For the next 5 combats, your team size is 1, but the champion you field has massively increased stats. Gain 1 XP for every kill they get. Afterwards, gain 2 item components.",
+  "description_zh": "在接下来的5个战斗回合，你的小队规模为1，但你登场的那个弈子拥有巨幅提升过的各属性。该弈子的每次击杀都会使你获得1经验值。在此之后，获得2件基础装备。"
+ },
+ {
+  "key": "DA_SoloPlate",
+  "name_en": "Solo Plate",
+  "name_zh": "单身板甲",
+  "tier": "gold",
+  "description_en": "Gain a Gargoyle Stoneplate. Allies holding Gargoyle Stoneplate gain 17% max Health if they start combat alone in their row.",
+  "description_zh": "获得1个【石像鬼石板甲】。如果己方弈子在战斗开始时是所在排的唯一弈子并携带了【石像鬼石板甲】，该弈子获得17%最大生命值。"
+ },
+ {
+  "key": "DA_SoulAwakening",
+  "name_en": "Soul Awakening",
+  "name_zh": "灵魂唤醒",
+  "tier": "prismatic",
+  "description_en": "Combat start: Your team gains 1.5% Attack Damage and Ability Power per second for 10 seconds. At max stacks, deal 10% bonus true damage.",
+  "description_zh": "战斗开始时：你的队伍每秒获得1.5%物理加成和法术加成，持续10秒。在最大层数时，造成10%额外真实伤害。"
+ },
+ {
+  "key": "DA_SpeedyDoubleKill",
+  "name_en": "Speedy Double Kill",
+  "name_zh": "一波带走俩",
+  "tier": "gold",
+  "description_en": "Gain a Guinsoo's Rageblade. When 2 players are eliminated, gain 40 gold.\n\nFates Championship, 2021",
+  "description_zh": "获得1个【鬼索的狂暴之刃】。当2名玩家淘汰后，获得40金币。\n\n2021【命运之轮】全球总决赛"
+ },
+ {
+  "key": "DA_SpiritOfRedemption",
+  "name_en": "Spirit Of Redemption",
+  "name_zh": "救赎盔甲",
+  "tier": "gold",
+  "description_en": "Gain a Spirit Visage. Every 5 seconds, Spirit Visage heals allies within 1 hex for 8% of their missing Health.",
+  "description_zh": "获得1个【振奋盔甲】。每5秒，【振奋盔甲】会为1格内的友军治疗8%已损失生命值。"
+ },
+ {
+  "key": "DA_SpreadingRoots",
+  "name_en": "Spreading Roots",
+  "name_zh": "蔓延之根",
+  "tier": "gold",
+  "description_en": "Gain a random Emblems. After 3 combats, gain another.",
+  "description_zh": "获得1个随机纹章。在3场玩家对战回合后，获得另一个。"
+ },
+ {
+  "key": "DA_SpreadingRootsPlus",
+  "name_en": "Spreading Roots+",
+  "name_zh": "蔓延之根+",
+  "tier": "gold",
+  "description_en": "Gain 2 random Emblems and 2 gold.",
+  "description_zh": "获得2个随机纹章和2金币。"
+ },
+ {
+  "key": "DA_StaffSmith1",
+  "name_en": "Staffsmith",
+  "name_zh": "杖之工匠",
+  "tier": "silver",
+  "description_en": "Gain 1 random completed item that builds from Needlessly Large Rod.",
+  "description_zh": "获得1件由【无用大棒】合成的随机成装。"
+ },
+ {
+  "key": "DA_Staffsmith",
+  "name_en": "Staffsmith II",
+  "name_zh": "杖之工匠 II",
+  "tier": "gold",
+  "description_en": "Gain 1 random completed item that builds from Needlessly Large Rod now and another in 1 round.",
+  "description_zh": "立刻获得1件由【无用大棒】合成的随机成装，并在1个回合后再获得1件。"
+ },
+ {
+  "key": "DA_StarOfTheShow",
+  "name_en": "Star of the Show",
+  "name_zh": "大明星",
+  "tier": "prismatic",
+  "description_en": "Gain a 2-star 1-cost non-Tank champion and an Emblem for one of their traits. On Stage 3-1, gain 6 more copies of that champion.",
+  "description_zh": "获得1个2星1费非坦克弈子和1个该弈子某一羁绊的纹章。在3-1回合，额外获得6个该弈子的1星复制体。"
+ },
+ {
+  "key": "DA_StatsOnStats",
+  "name_en": "Stats On Stats",
+  "name_zh": "属性叠属性",
+  "tier": "silver",
+  "description_en": "Now and after every 5 rounds, gain 2 stat boosting consumables.",
+  "description_zh": "立刻以及每过5个回合，获得2个提升属性的消耗品。"
+ },
+ {
+  "key": "DA_StatsOnStatsII",
+  "name_en": "Stats On Stats II",
+  "name_zh": "属性叠属性 II",
+  "tier": "gold",
+  "description_en": "Now and after every 5 rounds, gain 3 stat boosting consumables.",
+  "description_zh": "立刻以及每过5个回合，获得3个提升属性的消耗品。"
+ },
+ {
+  "key": "DA_Steamroll",
+  "name_en": "Keeping Tempo",
+  "name_zh": "跟上节奏",
+  "tier": "silver",
+  "description_en": "After winning player combat, gain a free Shop reroll.",
+  "description_zh": "在赢得玩家对战后，获得1次免费商店刷新。"
+ },
+ {
+  "key": "DA_SubmitToThePit",
+  "name_en": "Submit to the Pit",
+  "name_zh": "冲进舞池",
+  "tier": "gold",
+  "description_en": "Your and your opponent’s front 2 rows are The Pit. Allies gain 3% Attack Damage and Ability Power for every second they are in The Pit.",
+  "description_zh": "你和你的对手的前2排变为舞池。友军每在舞池中停留1秒，就会获得3%物理加成和法术加成。"
+ },
+ {
+  "key": "DA_SweetTreats",
+  "name_en": "Sweet Treats",
+  "name_zh": "甜点",
+  "tier": "prismatic",
+  "description_en": "Gain an Artifact anvil. Your team gains 16 Health for each item equipped on champions.",
+  "description_zh": "获得1个【神器锻造器】。你的弈子每携带1件装备，你的队伍就会获得16生命值。"
+ },
+ {
+  "key": "DA_Swiftstriker19_DeathByAThousandCuts",
+  "name_en": "Death by a Thousand Cuts",
+  "name_zh": "千刀万剐",
+  "tier": "gold",
+  "description_en": "After 250 and 1000 Swiftstriker attacks, gain a Completed Item Anvil and 12 Gold. Gain a Ziggs and a Yunara.",
+  "description_zh": "在【迅击鼓手】攻击250次和1000次后，都会获得1个【成装锻造器】和12金币。获得1个【吉格斯】和1个【芸阿娜】。"
+ },
+ {
+  "key": "DA_SwordOverflow",
+  "name_en": "Sword Overflow",
+  "name_zh": "大剑溢流",
+  "tier": "prismatic",
+  "description_en": "Gain 4 BF Swords. Your BF Swords grant +4% Attack Speed.",
+  "description_zh": "获得4个【暴风大剑】。你的【暴风大剑】提供+4%攻击速度。"
+ },
+ {
+  "key": "DA_SwordSmith1",
+  "name_en": "Swordsmith",
+  "name_zh": "剑之工匠",
+  "tier": "silver",
+  "description_en": "Gain 1 random completed item that builds from B.F. Sword.",
+  "description_zh": "获得1件由【暴风大剑】合成的随机成装。"
+ },
+ {
+  "key": "DA_Swordsmith",
+  "name_en": "Swordsmith II",
+  "name_zh": "剑之工匠 II",
+  "tier": "gold",
+  "description_en": "Gain 1 random completed item that builds from B.F. Sword now and another in 1 round.",
+  "description_zh": "立刻获得1件由【暴风大剑】合成的随机成装，并在1个回合后再获得1件。"
+ },
+ {
+  "key": "DA_TacticiansKitchen",
+  "name_en": "Tactician's Kitchen",
+  "name_zh": "锅铲厨房",
+  "tier": "prismatic",
+  "description_en": "Gain a random Emblem. After 3 rounds, gain a Tactician's Cape.",
+  "description_zh": "获得1个随机纹章。在3个回合后，获得1个【金锅铲冠冕】。"
+ },
+ {
+  "key": "DA_TankApprentice",
+  "name_en": "Tank Apprentice",
+  "name_zh": "坦克学徒",
+  "tier": "silver",
+  "description_en": "Gain a Giant's Belt. After 3 player combats, gain a Negatron Cloak.",
+  "description_zh": "获得1个【巨人腰带】。在3个玩家对战回合后，获得1个【负极斗篷】。"
+ },
+ {
+  "key": "DA_TeamBuilding",
+  "name_en": "Team Building",
+  "name_zh": "团队建设",
+  "tier": "silver",
+  "description_en": "Gain a Lesser Champion Duplicator. Gain another after 5 player combats.\n\nThis item allows you to copy a 3-cost or less champion.",
+  "description_zh": "获得1个【次级英雄复制器】。在5个玩家对战回合后获得另一个。\n\n这个物品允许你能复制一个3费或以下的弈子。"
+ },
+ {
+  "key": "DA_ThatsThatEspresso",
+  "name_en": "Espresso",
+  "name_zh": "浓缩咖啡",
+  "tier": "gold",
+  "description_en": "Gain a Recurve Bow. Your team gains 10% Attack Speed. After 12 seconds of combat, increase this to 30%.",
+  "description_zh": "获得1个【反曲之弓】。你的队伍获得10%攻击速度。战斗开始12秒后，该加成提升至30%。"
+ },
+ {
+  "key": "DA_TheDrop",
+  "name_en": "The Drop",
+  "name_zh": "Drop",
+  "tier": "silver",
+  "description_en": "After 12 seconds of combat, your team heals 12% max Health and enemies take 8% max Health true damage.",
+  "description_zh": "战斗开始12秒后，你的队伍治疗12%最大生命值，并且敌人受到相当于8%最大生命值的真实伤害。"
+ },
+ {
+  "key": "DA_TheDropGold",
+  "name_en": "The Drop II",
+  "name_zh": "Drop II",
+  "tier": "gold",
+  "description_en": "After 12 seconds of combat, your team heals 16% max Health and enemies take 12% max Health true damage.",
+  "description_zh": "战斗开始12秒后，你的队伍治疗16%最大生命值，并且敌人受到相当于12%最大生命值的真实伤害。"
+ },
+ {
+  "key": "DA_TheGoldenDragon",
+  "name_en": "The Golden Dragon",
+  "name_zh": "金霖龙",
+  "tier": "gold",
+  "description_en": "Gain a Mogul's Mail. Champions holding Mogul's Mail take up +1 team slot but gain 600 Health and 15% Durability.\n\nMogul's Mail gives gold as well as combat power.\nDragonlands Championship, 2022",
+  "description_zh": "获得1个【大亨之铠】。携带【大亨之铠】的弈子们占用+1个弈子栏位，但获得600生命值和15%伤害减免。\n\n【大亨之铠】提供金币，以及战斗力。\n2022【巨龙之境】全球总决赛"
+ },
+ {
+  "key": "DA_TheTower",
+  "name_en": "The Tower",
+  "name_zh": "高塔",
+  "tier": "silver",
+  "description_en": "Gain a giant Training Dummy. Every 4 seconds, it zaps the 3 nearest enemies dealing 5% max Health true damage.",
+  "description_zh": "获得1个巨大的【训练假人】。每4秒，电击距离最近的3名敌人，造成5%最大生命值真实伤害。"
+ },
+ {
+  "key": "DA_TheTraitTree",
+  "name_en": "The Trait Tree",
+  "name_zh": "羁绊树",
+  "tier": "prismatic",
+  "description_en": "Gain 3 random Emblems and 2 gold.",
+  "description_zh": "获得3个随机纹章和2金币。"
+ },
+ {
+  "key": "DA_TheTraitTreePlus",
+  "name_en": "The Trait Tree+",
+  "name_zh": "羁绊树+",
+  "tier": "prismatic",
+  "description_en": "Gain 3 random Emblems, a Reforger, and 4 gold.",
+  "description_zh": "获得3个随机纹章、1个【装备重铸器】和4金币。"
+ },
+ {
+  "key": "DA_ThreeFourTime",
+  "name_en": "3/4 Time",
+  "name_zh": "四分之三拍",
+  "tier": "silver",
+  "description_en": "Gain 3 gold, 3 player Health, and 3 rerolls now, and a random 3-cost champion in 4 rounds.",
+  "description_zh": "立刻获得3金币、3玩家生命值和3次刷新，并在4个回合后获得1个随机3费弈子。"
+ },
+ {
+  "key": "DA_ThreeStepsAhead",
+  "name_en": "Three Steps Ahead",
+  "name_zh": "武者之心，灭而后生",
+  "tier": "prismatic",
+  "description_en": "The next 3 times you lose a player combat, gain a 5-cost champion and 2 components.\n\nSpace Gods Tactician's Crown, 2026",
+  "description_zh": "你下3次输掉玩家对战时，每次都会获得1个5费弈子和2件基础装备。\n\n2026【星神】全球总决赛"
+ },
+ {
+  "key": "DA_TimeSkip",
+  "name_en": "Time Skip",
+  "name_zh": "时间跳跃",
+  "tier": "gold",
+  "description_en": "Disable your Shop for the next 3 rounds. Then gain 32 XP.",
+  "description_zh": "在接下来的3个回合中禁用你的商店。然后获得32经验值。"
+ },
+ {
+  "key": "DA_TonsOfStatsI",
+  "name_en": "Tons of Stats!",
+  "name_zh": "成吨的属性",
+  "tier": "gold",
+  "description_en": "Your team gains 44 Health, 4% Attack Damage, 4% Ability Power, 4 Armor, 4 Magic Resist, 4% Attack Speed, and 4 Mana.",
+  "description_zh": "你的队伍获得44生命值、4%物理加成、4%法术加成、4护甲、4魔法抗性、4%攻击速度和4法力值。"
+ },
+ {
+  "key": "DA_TonsOfStatsII",
+  "name_en": "TONS of Stats!",
+  "name_zh": "成吨的属性！",
+  "tier": "prismatic",
+  "description_en": "Your team gains 88 Health, 8% Attack Damage, 8% Ability Power, 8 Armor, 8 Magic Resist, 8% Attack Speed, and 8 Mana.",
+  "description_zh": "你的队伍获得88生命值、8%物理加成、8%法术加成、8护甲、8魔法抗性、8%攻击速度和8法力值。"
+ },
+ {
+  "key": "DA_TradeSector",
+  "name_en": "Trade Sector",
+  "name_zh": "DD街区",
+  "tier": "gold",
+  "description_en": "Gain a Shop reroll every round. Gain 2 gold.",
+  "description_zh": "每回合获得1次商店刷新。获得2金币。"
+ },
+ {
+  "key": "DA_TradeSectorPlus",
+  "name_en": "Trade Sector+",
+  "name_zh": "DD街区+",
+  "tier": "gold",
+  "description_en": "Gain a Shop reroll every round. Gain 8 gold.",
+  "description_zh": "每回合获得1次商店刷新。获得8金币。"
+ },
+ {
+  "key": "DA_TraitLadder",
+  "name_en": "Trait Ladder",
+  "name_zh": "羁绊天梯",
+  "tier": "prismatic",
+  "description_en": "Gain a random emblem. After fielding 2 non-unique traits in a player combat, gain a reward. Then increase the number of traits needed and the size of the reward.",
+  "description_zh": "获得1个随机纹章。在1场玩家对战回合中登场2个非单人羁绊后，获得1个奖励。此后提高获得奖励所需的羁绊数，以及奖励的大小。"
+ },
+ {
+  "key": "DA_TrueDamage19_PainIntoPassion",
+  "name_en": "Pain into Passion",
+  "name_zh": "化痛苦为激情",
+  "tier": "prismatic",
+  "description_en": "On the A-Side, True Damage champions gain 1% Attack Speed and 10 Health for every 30 Bling collected. On the B-Side, gain 3 Gold after losing combat.\n\nGain a Kennen, a Qiyana, and a Senna.",
+  "description_zh": "处于A面时，你每收集30【珠光贵气】，【真实伤害】弈子就会获得1%攻击速度和10生命值。处于B面时，输掉战斗后获得3金币。\n\n获得1个【凯南】、1个【奇亚娜】和1个【赛娜】。"
+ },
+ {
+  "key": "DA_TwinGuardians",
+  "name_en": "Twin Guardians",
+  "name_zh": "双子守护神",
+  "tier": "silver",
+  "description_en": "If you have exactly 2 allies in your first row, grant them 100 Health, 35 Armor, and 35 Magic Resist.",
+  "description_zh": "如果你的第一排有且只有2个弈子，为他们提供100生命值、35护甲和35魔抗。"
+ },
+ {
+  "key": "DA_URF",
+  "name_en": "U.R.F",
+  "name_zh": "厨神阿福",
+  "tier": "gold",
+  "description_en": "Gain a Spatula. Spatula and Frying Pan items gain 20% Attack Speed and 3 Mana Regen.",
+  "description_zh": "获得1个【金铲铲】。【金铲铲】和【金锅锅】系装备获得20%攻击速度和3法力回复。"
+ },
+ {
+  "key": "DA_UpwardMobility",
+  "name_en": "Upward Mobility",
+  "name_zh": "上进心",
+  "tier": "prismatic",
+  "description_en": "Buying XP costs 1 less. Gain 2 Health and 2 Shop rerolls whenever you level up.",
+  "description_zh": "购买经验值的费用减少1。每当你升级时，获得2生命值和2次商店刷新。"
+ },
+ {
+  "key": "DA_UrfsGrabBag",
+  "name_en": "Urf's Grab Bag",
+  "name_zh": "阿福的百宝袋",
+  "tier": "prismatic",
+  "description_en": "Gain 1 Spatula, 3 random components, and 5 gold.",
+  "description_zh": "获得1个【金铲铲】、3件随机基础装备和5金币。"
+ },
+ {
+  "key": "DA_VIPAccess",
+  "name_en": "Blind Box",
+  "name_zh": "盲盒",
+  "tier": "silver",
+  "description_en": "Gain a random Gold Augment, but lose 5 gold.",
+  "description_zh": "获得1个随机黄金阶强化符文，但会失去5金币。"
+ },
+ {
+  "key": "DA_VIPAccessII",
+  "name_en": "Blind Box II",
+  "name_zh": "盲盒 II",
+  "tier": "gold",
+  "description_en": "Gain a random Prismatic Augment, but lose 8 gold.",
+  "description_zh": "获得1个随机棱彩阶强化符文，但会失去8金币。"
+ },
+ {
+  "key": "DA_VIPAccessIIPlus",
+  "name_en": "Blind Box II",
+  "name_zh": "盲盒 II",
+  "tier": "gold",
+  "description_en": "Gain a random Prismatic Augment, but lose 12 gold.",
+  "description_zh": "获得1个随机棱彩阶强化符文，但会失去12金币。"
+ },
+ {
+  "key": "DA_VIPAccessPlus",
+  "name_en": "Blind Box",
+  "name_zh": "盲盒",
+  "tier": "silver",
+  "description_en": "Gain a random Gold Augment, but lose 8 gold.",
+  "description_zh": "获得1个随机黄金阶强化符文，但会失去8金币。"
+ },
+ {
+  "key": "DA_VIPAccessPlusPlus",
+  "name_en": "Blind Box",
+  "name_zh": "盲盒",
+  "tier": "silver",
+  "description_en": "Gain a random Gold Augment, but lose 14 gold.",
+  "description_zh": "获得1个随机黄金阶强化符文，但会失去14金币。"
+ },
+ {
+  "key": "DA_VerticalityI",
+  "name_en": "Verticality",
+  "name_zh": "纵深",
+  "tier": "silver",
+  "description_en": "Champions gain 1% Attack Damage, 1% Ability Power, 1.5 Armor, and 1.5 Magic Resist for each ally that shares a trait with them.",
+  "description_zh": "每有1名拥有相同羁绊的友军，这些弈子们就会获得1%物理加成、1%法术加成、1.5护甲和1.5魔法抗性。"
+ },
+ {
+  "key": "DA_VerticalityII",
+  "name_en": "Verticality II",
+  "name_zh": "纵深 II",
+  "tier": "gold",
+  "description_en": "Champions gain 2% Attack Damage, 2% Ability Power, 2 Armor, and 2 Magic Resist for each ally that shares a trait with them.",
+  "description_zh": "每有1名拥有相同羁绊的友军，这些弈子们就会获得2%物理加成、2%法术加成、2护甲和2魔法抗性。"
+ },
+ {
+  "key": "DA_VerticalityIII",
+  "name_en": "Verticality III",
+  "name_zh": "纵深 III",
+  "tier": "prismatic",
+  "description_en": "Champions gain 3.5% Attack Damage, 3.5% Ability Power, 3 Armor, and 3 Magic Resist for each ally that shares a trait with them.",
+  "description_zh": "每有1名拥有相同羁绊的友军，这些弈子们就会获得3.5%物理加成、3.5%法术加成、3护甲和3魔法抗性。"
+ },
+ {
+  "key": "DA_WandOverflow",
+  "name_en": "Wand Overflow",
+  "name_zh": "法杖溢流",
+  "tier": "prismatic",
+  "description_en": "Gain 4 Needlessly Large Rods. Your Needlessly Large Rods grant +5% Attack Speed.",
+  "description_zh": "获得4个【无用大棒】。你的【无用大棒】提供+5%攻击速度。"
+ },
+ {
+  "key": "DA_Warpath",
+  "name_en": "Warpath",
+  "name_zh": "征战之路",
+  "tier": "gold",
+  "description_en": "Gain a 2-star 2-cost champion. After dealing 80 player damage, gain a chest of high cost champions and items.",
+  "description_zh": "获得1个2星2费弈子。在造成80玩家伤害后，获得1个装有高费弈子们和装备的宝箱。"
+ },
+ {
+  "key": "DA_WeStickTogether",
+  "name_en": "We Stick Together",
+  "name_zh": "水乳交融",
+  "tier": "prismatic",
+  "description_en": "Gain an Emblem of a random trait and a completed item anvil. Allies with that trait gain 25% Attack Speed.\n\nInto The Arcane Tactician's Crown, 2025",
+  "description_zh": "获得1个随机羁绊的纹章和1个【成装锻造器】。拥有该羁绊的友军获得25%攻击速度。\n\n2025【双城之战2】全球总决赛"
+ },
+ {
+  "key": "DA_WorldTour",
+  "name_en": "World Tour",
+  "name_zh": "世界巡演",
+  "tier": "silver",
+  "description_en": "After every 7 player combats, gain a completed item anvil.",
+  "description_zh": "每过7场玩家对战，获得1个【成装锻造器】。"
+ },
+ {
+  "key": "DA_WorththeWait",
+  "name_en": "Worth the Wait",
+  "name_zh": "值得等待",
+  "tier": "gold",
+  "description_en": "Gain a random 1-cost champion. Gain another copy of them at the start of each round for the rest of the game.",
+  "description_zh": "获得1个随机1费弈子。每回合开始时都会获得该弈子的又一个1星复制体，持续至本局游戏结束。"
+ },
+ {
+  "key": "DA_WorththeWaitII",
+  "name_en": "Worth the Wait II",
+  "name_zh": "值得等待 II",
+  "tier": "prismatic",
+  "description_en": "Gain 2 copies of a random 2-cost champion. Gain another copy of them at the start of each round for the rest of the game.",
+  "description_zh": "获得2个相同的随机2费弈子。每回合开始时都会获得该弈子的另一个1星副本，持续至本局游戏结束。"
+ },
+ {
+  "key": "DA_WovenMagic",
+  "name_en": "Woven Magic",
+  "name_zh": "纺织魔法",
+  "tier": "gold",
+  "description_en": "Gain a random item component. Every 2200 Mana spent by your champions, grants an additional component (max: 0/3).",
+  "description_zh": "获得1件随机基础装备。你的弈子们每消耗2200法力值，就会提供1件额外基础装备(最大：0/3)。"
+ },
+ {
+  "key": "DA_YoungAndWildAndFree",
+  "name_en": "Young and Wild and Free",
+  "name_zh": "不拘一格",
+  "tier": "silver",
+  "description_en": "You can always move freely on Carousel rounds. Gain 5 gold.",
+  "description_zh": "选秀环节期间，你可自由移动。获得5金币。"
+ },
+ {
+  "key": "DA_ZZRotAugment",
+  "name_en": "Zz'Rot Portal",
+  "name_zh": "兹若特传送门",
+  "tier": "gold",
+  "description_en": "Gain a Zz'Rot Portal, an item which summons a large Voidspawn.",
+  "description_zh": "获得1个【兹若特传送门】，该装备能召唤1个大型虚灵。"
+ },
+ {
+  "key": "DA_ZekesHeraldAugment",
+  "name_en": "Zeke's Herald",
+  "name_zh": "基克的先驱",
+  "tier": "gold",
+  "description_en": "Gain a Zeke's Herald, an item which grants 33% Attack Speed to the holder and allies within 2 hexes in the same row.",
+  "description_zh": "获得1个【基克的先驱】，该装备能提供33%攻击速度给携带者和同一排2格内的友军。"
+ }
+]

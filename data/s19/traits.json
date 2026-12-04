@@ -1,0 +1,908 @@
+[
+ {
+  "key": "DA_Akali_TrueDamage19_UniqueTrait",
+  "name_en": "Freestyle",
+  "name_zh": "说唱女王",
+  "category": "unique",
+  "unique": true,
+  "breakpoints": [],
+  "champions": [
+   "DA_Akali_TrueDamage19"
+  ],
+  "description_en": "Akali gains a different passive on each side of the True Damage record. A-Side prints gold. B-Side restores player health.",
+  "description_zh": "【阿卡丽】在【真实伤害】唱片的每一面都会获得不同的被动技能。A面会产出金币。B面会回复玩家生命值。"
+ },
+ {
+  "key": "DA_Alistar19_UniqueTrait",
+  "name_en": "Country",
+  "name_zh": "乡村音乐",
+  "category": "unique",
+  "unique": true,
+  "breakpoints": [],
+  "champions": [
+   "DA_Alistar19"
+  ],
+  "description_en": "Combat start: If your strongest Alistar has over 450 bonus Health, he gains 15% Durability.\n\nCurrent: ? Bonus %i:scaleHealth%",
+  "description_zh": "乡村音乐，即美国山歌(不是)，起源于美国南部的一种当代流行音乐。战斗开始时：如果你最强大的那个【阿利斯塔】拥有超过450额外生命值，则他获得15%伤害减免。\n\n当前：?额外 %i:scaleHealth%"
+ },
+ {
+  "key": "DA_Amumu19_UniqueTrait",
+  "name_en": "Emo",
+  "name_zh": "EMO",
+  "category": "unique",
+  "unique": true,
+  "breakpoints": [],
+  "champions": [
+   "DA_Amumu19"
+  ],
+  "description_en": "Amumu gains 25/40/55 Armor and Magic Resist if he starts combat with no adjacent allies.",
+  "description_zh": "EMO，即情绪摇滚，一种摇滚乐风格。战斗开始时，如果【阿木木】周围格内没有友军，他就会获得25/40/55护甲和魔法抗性。"
+ },
+ {
+  "key": "DA_Arcanist19",
+  "name_en": "Arcanist",
+  "name_zh": "法师",
+  "category": "class",
+  "unique": false,
+  "breakpoints": [
+   2,
+   4,
+   6
+  ],
+  "champions": [
+   "DA_Annie19",
+   "DA_Karthus19",
+   "DA_Mel19",
+   "DA_Swain19",
+   "DA_Vladimir19",
+   "DA_Ziggs19",
+   "DA_Zoe19"
+  ],
+  "description_en": "Your team gains Ability Power, Arcanists gain more.",
+  "description_zh": "你的队伍获得法术加成，【法师】获得更多。"
+ },
+ {
+  "key": "DA_BaronNashor19_UniqueTrait",
+  "name_en": "One Monster Band",
+  "name_zh": "一只怪乐团",
+  "category": "unique",
+  "unique": true,
+  "breakpoints": [],
+  "champions": [
+   "DA_BaronNashor19"
+  ],
+  "description_en": "Baron Nashor takes up 2 team slots and is unstoppable.\n\nAfter the first time Baron Nashor casts, he envelops the board in song, stealing ? Attack Damage, Ability Power, Attack Speed, and Critical Strike Chance from all enemies.",
+  "description_zh": "【纳什男爵】占用2个弈子栏位，且为不可阻挡状态。\n\n【纳什男爵】首次施法后，他会用歌声笼罩全场，从而从所有敌人身上偷取?物理加成、法术加成、攻击速度和暴击几率。"
+ },
+ {
+  "key": "DA_Bodyguard19",
+  "name_en": "Bodyguard",
+  "name_zh": "护卫",
+  "category": "class",
+  "unique": false,
+  "breakpoints": [
+   2,
+   4,
+   6
+  ],
+  "champions": [
+   "DA_Jax19",
+   "DA_KSante19",
+   "DA_Kennen19",
+   "DA_Leona19",
+   "DA_Lillia19",
+   "DA_Nasus19",
+   "DA_Tibbers19"
+  ],
+  "description_en": "While at least one Bodyguard is alive, your team gains 15 Armor and Magic Resist. Bodyguards gain more.",
+  "description_zh": "当至少有1个【护卫】还存活时，你的队伍获得15护甲和魔法抗性。【护卫】获得更多。"
+ },
+ {
+  "key": "DA_Choreographer19",
+  "name_en": "Choreographer",
+  "name_zh": "编舞师",
+  "category": "class",
+  "unique": false,
+  "breakpoints": [
+   2,
+   3,
+   4,
+   5
+  ],
+  "champions": [
+   "DA_19_Ahri",
+   "DA_Garen19",
+   "DA_Lulu19",
+   "DA_Nidalee19",
+   "DA_Rakan19",
+   "DA_RenataGlasc19",
+   "DA_Syndra19",
+   "DA_Viego19"
+  ],
+  "description_en": "Allies who start in the front 2 rows gain Shield. All other allies gain Damage Amp. Choreographers gain double.",
+  "description_zh": "战斗开始时，位于前2排的友军获得护盾值。其他友军获得伤害增幅。【编舞师】获得2倍该加成。"
+ },
+ {
+  "key": "DA_Collab19",
+  "name_en": "Collab",
+  "name_zh": "合奏",
+  "category": "unique",
+  "unique": true,
+  "breakpoints": [
+   3,
+   5
+  ],
+  "champions": [
+   "DA_Sona19"
+  ],
+  "description_en": "Collab champions become inspired after taking or dealing damage 8 times, gaining Attack Damage and Ability Power.\n\nEvery 7 inspirations during player combat, gain copies of Collab champions. (?/7)",
+  "description_zh": "【娑娜】与其他音乐艺术家携手合作演出。【合奏】弈子在受到或造成8次伤害后，会【灵光一闪】，获得物理加成和法术加成。\n\n在玩家对战期间每【灵光一闪】7次，就会获得【合奏】弈子的若干复制体。(?/7)"
+ },
+ {
+  "key": "DA_DemonVision19",
+  "name_en": "Rock",
+  "name_zh": "摇滚恶魔",
+  "category": "origin",
+  "unique": false,
+  "breakpoints": [
+   3,
+   4,
+   5,
+   7
+  ],
+  "champions": [
+   "DA_Camille19",
+   "DA_Locke19",
+   "DA_Olaf19",
+   "DA_Pyke19",
+   "DA_Swain19",
+   "DA_Varus19",
+   "DA_Vayne19"
+  ],
+  "description_en": "",
+  "description_zh": ""
+ },
+ {
+  "key": "DA_DrMundo19_UniqueTrait",
+  "name_en": "Record Mogul",
+  "name_zh": "唱片大亨",
+  "category": "unique",
+  "unique": true,
+  "breakpoints": [],
+  "champions": [
+   "DA_DrMundo19"
+  ],
+  "description_en": "Gain a Record Contract now and every 4 rounds. Contracted champions gain 5% Damage Amp and their kills grant Dr. Mundo 25 permanent Health.\n\nTotal Health: ?\nNext Contract: ?/4\n\nThe Record Contract is returned when the Recording Artist is sold or benched.",
+  "description_zh": "现在以及每4回合获得一份【唱片合约】。签约的弈子获得5%伤害增幅，并且其在击杀时会为【蒙多医生】永久提升25生命值。\n\n总生命值：?\n下一个合约：?/4\n\n当【录音艺人】被出售或移至备战席时，【唱片合约】会返还。"
+ },
+ {
+  "key": "DA_EDM19",
+  "name_en": "EDM",
+  "name_zh": "电子舞曲",
+  "category": "origin",
+  "unique": false,
+  "breakpoints": [
+   2
+  ],
+  "champions": [
+   "DA_Jax19",
+   "DA_Vi19"
+  ],
+  "description_en": "",
+  "description_zh": ""
+ },
+ {
+  "key": "DA_Encore19",
+  "name_en": "Encore",
+  "name_zh": "安可",
+  "category": "class",
+  "unique": false,
+  "breakpoints": [
+   2,
+   4
+  ],
+  "champions": [
+   "DA_Ezreal19",
+   "DA_Jhin19",
+   "DA_Lucian19",
+   "DA_Neeko19",
+   "DA_Taliyah19",
+   "DA_Varus19",
+   "DA_Yuumi19"
+  ],
+  "description_en": "When Encore champions fire projectiles with their Abilities, they fire an extra one with reduced effectiveness.",
+  "description_zh": "安可，演出结束后应观众要求返场再唱的表演形式。当【安可】弈子通过其技能发射飞弹时，他们还会以削弱后的效能，再额外发射1枚飞弹。"
+ },
+ {
+  "key": "DA_Frontman19",
+  "name_en": "Frontman",
+  "name_zh": "主唱",
+  "category": "class",
+  "unique": false,
+  "breakpoints": [
+   2,
+   4,
+   6
+  ],
+  "champions": [
+   "DA_Elise19",
+   "DA_Galio19",
+   "DA_Illaoi19",
+   "DA_Kobuko19",
+   "DA_Nunu19",
+   "DA_Renekton19",
+   "DA_Sett19",
+   "DA_Shyvana19",
+   "DA_Swain19",
+   "DA_Thresh19"
+  ],
+  "description_en": "Your team gains 100 Health. Frontmen gain more, which increases after the first time they cast.",
+  "description_zh": "你的队伍获得100生命值。【主唱】获得更多(生命值高，肺活量才大……唱歌的【斗士】？)。当他们在战斗中首次施放技能后，该加成还会提升。"
+ },
+ {
+  "key": "DA_Garen19_UniqueTrait",
+  "name_en": "Synthwave",
+  "name_zh": "合成器浪潮",
+  "category": "unique",
+  "unique": true,
+  "breakpoints": [],
+  "champions": [
+   "DA_Garen19"
+  ],
+  "description_en": "At 35% Health, gain Shield for 6 seconds equal to 50% of Healing and Shielding received this combat.",
+  "description_zh": "合成器浪潮，一种电子音乐流派。在35%生命值时，获得持续6秒的护盾，数额相当于本场战斗中获得的50%治疗和护盾效果。"
+ },
+ {
+  "key": "DA_GlitterBomb19",
+  "name_en": "Hyperpop",
+  "name_zh": "高能流行",
+  "category": "origin",
+  "unique": false,
+  "breakpoints": [
+   2,
+   3,
+   4,
+   5
+  ],
+  "champions": [
+   "DA_Kobuko19",
+   "DA_Lulu19",
+   "DA_Teemo19",
+   "DA_Tristana19",
+   "DA_Ziggs19"
+  ],
+  "description_en": "Hyperpop champions gain Health and Attack Speed. After player combat, they generate 3/6/12/40 Hype based on their star level + 1 Hype per takedown.\n\nEach time you hit a new Hype Level, gain special rewards! At higher trait tiers, gain more Hype!",
+  "description_zh": "【高能流行】弈子获得生命值和攻击速度。玩家对战结束时：每个【高能流行】弈子基于其星级生成3/6/12/40【热度】，以及每次参与击杀+1【热度】。\n\n你每次到达1个新的【热度】等级，就会获得特殊的奖励！羁绊层级越高，获得【热度】越多！"
+ },
+ {
+  "key": "DA_Gwen19_UniqueTrait",
+  "name_en": "Melodic Heart",
+  "name_zh": "灵罗吉他",
+  "category": "unique",
+  "unique": true,
+  "breakpoints": [],
+  "champions": [
+   "DA_Gwen19"
+  ],
+  "description_en": "For the first 12 seconds of combat, your strongest Gwen is surrounded by Mist and cannot be targeted by attacks. Allies gain 10% Durability while within the Mist.",
+  "description_zh": "在战斗的最初12秒，你最强大的那个【格温】会由雾霭所笼罩，无法被选取为普攻的目标。友军在雾霭中时获得10%伤害减免。"
+ },
+ {
+  "key": "DA_Heartsteel19",
+  "name_en": "Heartsteel",
+  "name_zh": "心之钢",
+  "category": "origin",
+  "unique": false,
+  "breakpoints": [
+   1,
+   3,
+   5,
+   7
+  ],
+  "champions": [
+   "DA_Alune19",
+   "DA_Aphelios19",
+   "DA_Ezreal19",
+   "DA_KSante19",
+   "DA_Kayn19",
+   "DA_Sett19",
+   "DA_Yone19"
+  ],
+  "description_en": "",
+  "description_zh": ""
+ },
+ {
+  "key": "DA_Heavenscale19",
+  "name_en": "Gu Feng",
+  "name_zh": "国风",
+  "category": "origin",
+  "unique": false,
+  "breakpoints": [
+   2,
+   3,
+   4
+  ],
+  "champions": [
+   "DA_Janna19",
+   "DA_LeeSin19",
+   "DA_Wukong19",
+   "DA_Xayah19"
+  ],
+  "description_en": "Gu Feng champions gain stats, scaling with your player level.",
+  "description_zh": "【国风】弈子获得各种属性，且会基于你的玩家等级提升。"
+ },
+ {
+  "key": "DA_Hitmaker19",
+  "name_en": "Hitmaker",
+  "name_zh": "音乐制作人",
+  "category": "class",
+  "unique": false,
+  "breakpoints": [
+   2,
+   4
+  ],
+  "champions": [
+   "DA_Jinx19",
+   "DA_Lucian19",
+   "DA_MissFortune19",
+   "DA_Senna19",
+   "DA_Tristana19",
+   "DA_Xayah19"
+  ],
+  "description_en": "Hitmakers gain 12% Attack Damage. The Hitmakers with the most items become Big Shots, gaining even more Attack Damage.",
+  "description_zh": "【音乐制作人】都是杰出的C位。【音乐制作人】获得12%物理加成。携带最多装备的【音乐制作人】会变为【金曲制作人】，获得更多物理加成。"
+ },
+ {
+  "key": "DA_Illbeats19",
+  "name_en": "Illbeats",
+  "name_zh": "大触打击乐",
+  "category": "origin",
+  "unique": false,
+  "breakpoints": [
+   2,
+   3,
+   4
+  ],
+  "champions": [
+   "DA_Braum19",
+   "DA_Draven19",
+   "DA_Illaoi19",
+   "DA_Yuumi19"
+  ],
+  "description_en": "Open the Illbeats Mixer to allocate Decibels. Illbeats champions receive different stats based on your mix. Your team gains 50% of the mix.",
+  "description_zh": "打开【大触打击乐混音台】以分配分贝。【大触打击乐】弈子会基于你的混音获得不同属性。你的队伍获得50%混音加成。"
+ },
+ {
+  "key": "DA_IonicSpark19",
+  "name_en": "Ionic Spark",
+  "name_zh": "离子火花",
+  "category": "origin",
+  "unique": false,
+  "breakpoints": [
+   3,
+   5,
+   7,
+   10
+  ],
+  "champions": [
+   "DA_Annie19",
+   "DA_Aurora19",
+   "DA_Briar19",
+   "DA_Elise19",
+   "DA_Gwen19",
+   "DA_Jinx19",
+   "DA_Lux19",
+   "DA_Shyvana19",
+   "DA_Tibbers19",
+   "DA_Yunara19"
+  ],
+  "description_en": "Fans cheer on Ionic Spark members with gifts every 4 seconds. Ionic Spark members gain Health.",
+  "description_zh": "粉丝们为【离子火花】成员热情应援，每过4秒会送上【礼物】。【离子火花】成员获得生命值。"
+ },
+ {
+  "key": "DA_Janna19_UniqueTrait",
+  "name_en": "Windblessed",
+  "name_zh": "乐风仙子",
+  "category": "unique",
+  "unique": true,
+  "breakpoints": [],
+  "champions": [
+   "DA_Janna19"
+  ],
+  "description_en": "Combat Start: Your strongest Janna releases a tornado that travels forward, knocking up enemies in its path for 1.25/1.75/99 seconds.",
+  "description_zh": "战斗开始时：你最强大的那个【迦娜】释放一道龙卷风向前推进，将它路径上的敌人击飞1.25/1.75/99秒。"
+ },
+ {
+  "key": "DA_Jazz19",
+  "name_en": "Jazz",
+  "name_zh": "爵士乐",
+  "category": "origin",
+  "unique": false,
+  "breakpoints": [
+   2,
+   3,
+   4
+  ],
+  "champions": [
+   "DA_Bard19",
+   "DA_Galio19",
+   "DA_Lucian19",
+   "DA_Smeech19"
+  ],
+  "description_en": "For each active trait (except uniques), your team gains bonus Health and Damage Amp.",
+  "description_zh": "每拥有1个处于激活状态的羁绊(唯一羁绊除外)，你的队伍就会获得额外生命值和伤害增幅。"
+ },
+ {
+  "key": "DA_Juggernaut19",
+  "name_en": "Juggernaut",
+  "name_zh": "主宰",
+  "category": "class",
+  "unique": false,
+  "breakpoints": [
+   2,
+   4,
+   6
+  ],
+  "champions": [
+   "DA_Annie19",
+   "DA_Braum19",
+   "DA_Ekko19",
+   "DA_Gragas19",
+   "DA_Olaf19",
+   "DA_Taric19",
+   "DA_Vi19",
+   "DA_Yorick19",
+   "DA_Zac19"
+  ],
+  "description_en": "Juggernauts gain Durability, increasing based on their missing Health.",
+  "description_zh": "【主宰】获得伤害减免，且基于其已损失生命值提升。"
+ },
+ {
+  "key": "DA_KDA19",
+  "name_en": "K/DA",
+  "name_zh": "K/DA",
+  "category": "origin",
+  "unique": false,
+  "breakpoints": [
+   3,
+   5,
+   7,
+   10,
+   13,
+   15,
+   21
+  ],
+  "champions": [
+   "DA_19_Ahri",
+   "DA_AkaliKDA19",
+   "DA_Evelynn19",
+   "DA_Gragas19",
+   "DA_Kaisa19",
+   "DA_Leona19",
+   "DA_Lillia19",
+   "DA_Neeko19"
+  ],
+  "description_en": "K/DA champions release new songs based on their total star level. At combat start and after 8 seconds, they gain power for each of their songs.",
+  "description_zh": "【K/DA】弈子会基于其总星级发布新歌。在战斗开始时以及8秒后，【K/DA】弈子从每首歌中获得强化。"
+ },
+ {
+  "key": "DA_Malzahar19_UniqueTrait",
+  "name_en": "Composer",
+  "name_zh": "作曲家",
+  "category": "unique",
+  "unique": true,
+  "breakpoints": [],
+  "champions": [
+   "DA_Malzahar19"
+  ],
+  "description_en": "Mystical Instruments can appear in your Shop. There is one of each rarity.\n\nFor each one you have, your team gains 3% Ability Power. Malzahar gains double.\n\nIf he has dealt 60000 damage and you have all 5 instruments, Malzahar writes his masterpiece, unlocking Baron Nashor.",
+  "description_zh": "【神秘乐器】可能会出现在你的商店中。每种稀有度各有1个。\n\n你每拥有1个，你的队伍就会获得3%法术加成。【玛尔扎哈】获得双倍该加成。\n\n如果他造成了60000伤害，并且你拥有全部5种乐器，那么【玛尔扎哈】将创作出他的杰作，从而解锁【纳什男爵】。"
+ },
+ {
+  "key": "DA_Manager19",
+  "name_en": "Manager",
+  "name_zh": "经纪人",
+  "category": "class",
+  "unique": false,
+  "breakpoints": [
+   2,
+   3,
+   4
+  ],
+  "champions": [
+   "DA_Alune19",
+   "DA_DrMundo19",
+   "DA_Leona19"
+  ],
+  "description_en": "Gain a spotlight hex. The ally standing in it gains bonuses at combat start and every 5 seconds.",
+  "description_zh": "获得1个【聚光灯格】。位于该格内的友军，在战斗开始时以及每过5秒会获得加成。"
+ },
+ {
+  "key": "DA_MissFortune19_UniqueTrait",
+  "name_en": "8-Bit",
+  "name_zh": "8比特音乐",
+  "category": "unique",
+  "unique": true,
+  "breakpoints": [],
+  "champions": [
+   "DA_MissFortune19"
+  ],
+  "description_en": "Keep score of your team's damage dealt, with Miss Fortune’s damage contributing triple. When you beat a high score, get a prize.\n\nCurrent Score: ?\n?\n\nHigh Scores:\n? 50000\n? 80000\n? 125000\n? 175000\n? 275000\n? 500000\n? 700000\n? 1000000",
+  "description_zh": "8比特音乐，即8-Bit音乐，又称芯片音乐，是早期电子游戏机因硬件限制无法播放高分辨率音频而采用实时声音合成技术产生的音乐形式。记录你队伍造成的伤害，【厄运小姐】造成的伤害计为三倍。每当你打破高分纪录，即可获得一份奖励。\n\n当前得分：?\n?\n\n待挑战高分：\n? 50000\n? 80000\n? 125000\n? 175000\n? 275000\n? 500000\n? 700000\n? 1000000"
+ },
+ {
+  "key": "DA_Mosher19",
+  "name_en": "Slayer",
+  "name_zh": "舞者",
+  "category": "class",
+  "unique": false,
+  "breakpoints": [
+   2,
+   4,
+   6
+  ],
+  "champions": [
+   "DA_Briar19",
+   "DA_Camille19",
+   "DA_Katarina19",
+   "DA_Kayn19",
+   "DA_Smeech19",
+   "DA_Viego19",
+   "DA_Yasuo19",
+   "DA_Yone19"
+  ],
+  "description_en": "Slayers gain Attack Speed and Omnivamp, which increases up to 100%, based on their missing Health.",
+  "description_zh": "【舞者】获得攻击速度和全能吸血，这些加成基于其已损失生命值，至多提升至100%。"
+ },
+ {
+  "key": "DA_MysticInstrument19",
+  "name_en": "Mystical Instrument",
+  "name_zh": "神秘乐器",
+  "category": "class",
+  "unique": false,
+  "breakpoints": [],
+  "champions": [],
+  "description_en": "Collect all five Mystical instruments to write Malzahar’s masterpiece and unlock Baron Nashor!\n\nCannot be fielded in combat.",
+  "description_zh": "收集全部五种【神秘乐器】，谱写【玛尔扎哈】的伟大杰作，并解锁【纳什男爵】！\n\n无法登场参战。"
+ },
+ {
+  "key": "DA_Nidalee19_UniqueTrait",
+  "name_en": "Mariachi",
+  "name_zh": "马里亚奇",
+  "category": "unique",
+  "unique": true,
+  "breakpoints": [],
+  "champions": [
+   "DA_Nidalee19"
+  ],
+  "description_en": "When Nidalee casts her Ability while above 75% Health, she transforms into Cougar Form and casts Pounce Party. Otherwise, she casts Dance of Life.\n\nWhenever she drops below 50% Health, she leaps away and transforms back to Human form.",
+  "description_zh": "马里亚奇，一种传统的墨西哥音乐。当【奈德丽】在生命值高于75%时施放技能，她会变身为美洲狮形态并施放【猛扑派对】。否则，她将施放【生命之舞】。\n\n每当她的生命值降至50%以下时，她会跳开并变回人类形态。"
+ },
+ {
+  "key": "DA_Nunu19_UniqueTrait",
+  "name_en": "Disco",
+  "name_zh": "迪斯科",
+  "category": "unique",
+  "unique": true,
+  "breakpoints": [],
+  "champions": [
+   "DA_Nunu19"
+  ],
+  "description_en": "Your team heals for 0.8% max Health per second.\n\nEnter Disco Fever after casting 6 times, granting your team 125% Attack Speed.",
+  "description_zh": "你的队伍每秒治疗0.8%最大生命值。\n\n在施放6次之后，进入【迪斯科狂热】，从而为你的队伍提供125%攻击速度。"
+ },
+ {
+  "key": "DA_OceanSong19",
+  "name_en": "Beach Pop",
+  "name_zh": "海之歌",
+  "category": "origin",
+  "unique": false,
+  "breakpoints": [
+   3,
+   5,
+   7
+  ],
+  "champions": [
+   "DA_Ashe19",
+   "DA_Graves19",
+   "DA_Renekton19",
+   "DA_Syndra19",
+   "DA_Taliyah19",
+   "DA_Taric19",
+   "DA_Zac19",
+   "DA_Zoe19"
+  ],
+  "description_en": "Gain placeable instruments that empower adjacent allies. Empowered allies regenerate 2% Health every 3 seconds.\n\nEmpowered Beach Pop champions gain Attack Speed and also regenerate Mana every 3 seconds.",
+  "description_zh": "获得可放置的乐器，能够强化邻格的友军。被强化的友军每3秒回复2%生命值。\n\n被强化的【海之歌】弈子每3秒获得攻击速度和回复法力值。"
+ },
+ {
+  "key": "DA_Pentakill19",
+  "name_en": "Pentakill",
+  "name_zh": "五杀乐队",
+  "category": "origin",
+  "unique": false,
+  "breakpoints": [
+   3,
+   5,
+   7
+  ],
+  "champions": [
+   "DA_Gnar19",
+   "DA_Karthus19",
+   "DA_Kayle19",
+   "DA_Mordekaiser19",
+   "DA_Olaf19",
+   "DA_Viego19",
+   "DA_Yorick19"
+  ],
+  "description_en": "Pentakill members gain Attack Damage and Ability Power.\n\nThe first few enemies to drop below 10% Health are executed and summon an allied ghoul in their place.",
+  "description_zh": "【五杀乐队】成员获得物理加成和法术加成。\n\n生命值最先低于10%的少量敌人会被处决，并在原地召唤1个己方【恶鬼】。"
+ },
+ {
+  "key": "DA_Prodigy19",
+  "name_en": "Prodigy",
+  "name_zh": "天才",
+  "category": "class",
+  "unique": false,
+  "breakpoints": [
+   2,
+   3,
+   4,
+   5
+  ],
+  "champions": [
+   "DA_Alune19",
+   "DA_Ekko19",
+   "DA_Janna19",
+   "DA_Lux19",
+   "DA_Malzahar19",
+   "DA_Neeko19"
+  ],
+  "description_en": "Your team gains 1 Mana Regen. Prodigies gain more.",
+  "description_zh": "你的队伍获得1法力回复。【天才】获得更多。"
+ },
+ {
+  "key": "DA_Rakan19_UniqueTrait",
+  "name_en": "Boy Band",
+  "name_zh": "幻翎BOYS",
+  "category": "unique",
+  "unique": true,
+  "breakpoints": [],
+  "champions": [
+   "DA_Rakan19"
+  ],
+  "description_en": "Rakan is accompanied by ? placeable clones that have 50% of his max Health, deal 30% damage, and copy his completed, Radiant, and Emblem items.",
+  "description_zh": "【洛】将与?个可放置的复制体一同登场，复制体拥有他50%的最大生命值，造成30%伤害，并复制他携带的成装、光明武器和纹章。"
+ },
+ {
+  "key": "DA_Rell19_UniqueTrait",
+  "name_en": "Beat Master",
+  "name_zh": "节奏大师",
+  "category": "unique",
+  "unique": true,
+  "breakpoints": [],
+  "champions": [
+   "DA_Rell19"
+  ],
+  "description_en": "At 50% Health, Rell mounts up and fully heals over 1.5 seconds.\n\nWhile mounted, her max Mana is reduced by 45 and every 3rd attack deals 70/105/500% of her total Armor and Magic Resist as magic damage in a line.",
+  "description_zh": "在50%生命值时，【芮尔】会骑乘坐骑，并在1.5秒内持续治疗自身至满生命值。\n\n骑乘状态下，她的最大法力值降低45，且每进行第3次攻击时，会对一条直线上的敌人造成70/105/500%她总护甲和魔法抗性的魔法伤害。"
+ },
+ {
+  "key": "DA_Renegade19",
+  "name_en": "Renegade",
+  "name_zh": "非主流",
+  "category": "class",
+  "unique": false,
+  "breakpoints": [
+   2,
+   3,
+   4,
+   5
+  ],
+  "champions": [
+   "DA_Aurora19",
+   "DA_Evelynn19",
+   "DA_Graves19",
+   "DA_Pyke19",
+   "DA_Qiyana19",
+   "DA_Samira19"
+  ],
+  "description_en": "Renegades gain Precision, Critical Strike Chance, and Critical Strike Damage.",
+  "description_zh": "【非主流】获得技能暴击、暴击几率和暴击伤害。"
+ },
+ {
+  "key": "DA_RnB19",
+  "name_en": "R&B",
+  "name_zh": "R&B",
+  "category": "origin",
+  "unique": false,
+  "breakpoints": [
+   1,
+   2
+  ],
+  "champions": [
+   "DA_Mel19",
+   "DA_Rell19"
+  ],
+  "description_en": "",
+  "description_zh": ""
+ },
+ {
+  "key": "DA_Seraphine19_IndieTrait",
+  "name_en": "Indie",
+  "name_zh": "独立音乐人",
+  "category": "unique",
+  "unique": true,
+  "breakpoints": [],
+  "champions": [
+   "DA_Seraphine19_Indie"
+  ],
+  "description_en": "After combat, Seraphine attracts new followers, granting you a random champion.\n\nWhen you 3-star a champion, she becomes a Rising Star, upgrading her Ability and granting you a special subscriber reward.\n\nAfter 3-starring 4 champions, she becomes a Superstar!",
+  "description_zh": "战斗结束后，【萨勒芬妮】会吸引新粉丝，从而为你提供一名随机弈子。\n\n当你将一名弈子升至3星时，她会成为“明日新星”，从而升级她的技能并为你带来专属订阅者奖励。\n\n在将4个弈子升到3星后，她会成为“超级巨星”！"
+ },
+ {
+  "key": "DA_Seraphine19_RisingStarTrait",
+  "name_en": "Rising Star",
+  "name_zh": "明日新星",
+  "category": "unique",
+  "unique": false,
+  "breakpoints": [],
+  "champions": [],
+  "description_en": "After combat, Seraphine attracts new followers, granting you a random champion.\n\nWhen you 3-star a champion, she becomes a Rising Star, upgrading her Ability and granting you a special subscriber reward.\n\nAfter 3-starring 4 champions, she becomes a Superstar!",
+  "description_zh": "战斗结束后，【萨勒芬妮】会吸引新粉丝，从而为你提供一名随机弈子。\n\n当你将一名弈子升至3星时，她会成为“明日新星”，从而升级她的技能并为你带来专属订阅者奖励。\n\n在将4个弈子升到3星后，她会成为“超级巨星”！"
+ },
+ {
+  "key": "DA_Seraphine19_SuperstarTrait",
+  "name_en": "Superstar",
+  "name_zh": "超级巨星",
+  "category": "unique",
+  "unique": false,
+  "breakpoints": [],
+  "champions": [],
+  "description_en": "After combat, Seraphine attracts new followers, granting you a random champion.\n\nWhen you 3-star a champion, she becomes a Rising Star, upgrading her Ability and granting you a special subscriber reward.\n\nAfter 3-starring 4 champions, she becomes a Superstar!",
+  "description_zh": "战斗结束后，【萨勒芬妮】会吸引新粉丝，从而为你提供一名随机弈子。\n\n当你将一名弈子升至3星时，她会成为“明日新星”，从而升级她的技能并为你带来专属订阅者奖励。\n\n在将4个弈子升到3星后，她会成为“超级巨星”！"
+ },
+ {
+  "key": "DA_Sona19_UniqueTrait",
+  "name_en": "Producer",
+  "name_zh": "音乐总监",
+  "category": "unique",
+  "unique": true,
+  "breakpoints": [],
+  "champions": [
+   "DA_Sona19"
+  ],
+  "description_en": "When Sona is fielded, choose a band to feature, gaining their trait.\n\nSona converts all bonus Attack Damage and Attack Speed into Ability Power.",
+  "description_zh": "在【娑娜】登场时，选择一支要客串的乐队，从而获得该乐队的羁绊。\n\n【娑娜】会将所有额外物理加成和攻击速度转化为法术加成。"
+ },
+ {
+  "key": "DA_Swiftstriker19",
+  "name_en": "Swiftstriker",
+  "name_zh": "迅击鼓手",
+  "category": "class",
+  "unique": false,
+  "breakpoints": [
+   2,
+   3,
+   4,
+   5
+  ],
+  "champions": [
+   "DA_Ashe19",
+   "DA_Bard19",
+   "DA_Jax19",
+   "DA_Kayle19",
+   "DA_Locke19",
+   "DA_Yunara19",
+   "DA_Zeri19",
+   "DA_Ziggs19"
+  ],
+  "description_en": "Your team gains 10% Attack Speed.\n\nSwiftstrikers gain more every 2 seconds, up to 5 times.",
+  "description_zh": "你的队伍获得10%攻击速度。\n\n【迅击鼓手】每2秒还会再获得1层攻击速度，至多获得5层。"
+ },
+ {
+  "key": "DA_Teemo19_UniqueTrait",
+  "name_en": "Hype Man",
+  "name_zh": "气氛大王",
+  "category": "unique",
+  "unique": true,
+  "breakpoints": [],
+  "champions": [
+   "DA_Teemo19"
+  ],
+  "description_en": "Whenever a Hyperpop champion deals 2500 damage or takes 2500 damage, store an extra Hyperpop Hype.\n\nHype Stored This Combat: ?",
+  "description_zh": "每当一个【高能流行】弈子造成2500伤害或受到2500伤害时，都会为【高能流行】额外储存1【热度】。\n\n本场对战已储存【热度】：?"
+ },
+ {
+  "key": "DA_Trickshot19",
+  "name_en": "Trickshot",
+  "name_zh": "花式射手",
+  "category": "class",
+  "unique": false,
+  "breakpoints": [
+   2,
+   3,
+   4
+  ],
+  "champions": [
+   "DA_Draven19",
+   "DA_Gnar19",
+   "DA_Kaisa19",
+   "DA_Samira19",
+   "DA_TwistedFate19",
+   "DA_Vayne19"
+  ],
+  "description_en": "Trickshots' attacks and Abilities ricochet. Each ricochet deals a percentage of the previous bounce's damage.",
+  "description_zh": "【花式射手】的攻击和技能会弹射。每次弹射会造成相当于一部分前一次伤害的弹射伤害。"
+ },
+ {
+  "key": "DA_TrueDamage19",
+  "name_en": "True Damage",
+  "name_zh": "真实伤害",
+  "category": "origin",
+  "unique": false,
+  "breakpoints": [
+   3,
+   5
+  ],
+  "champions": [
+   "DA_Akali_TrueDamage19",
+   "DA_Ekko19",
+   "DA_Kennen19",
+   "DA_Qiyana19",
+   "DA_Senna19",
+   "DA_Yasuo19"
+  ],
+  "description_en": "While on the A-Side, earn Bling for winning player combat. On the B-Side, earn Bling for losing.\n\nEvery 4 rounds, choose to convert Bling into rewards or Keep Rising.",
+  "description_zh": "处于A面时，通过赢得玩家对战赚取【珠光贵气】。处于B面时，则通过输掉玩家对战赚取。\n\n每过4个回合，就可以选择是将【珠光贵气】兑换为奖励，还是继续打榜累积。"
+ },
+ {
+  "key": "DA_TwistedFate19_UniqueTrait",
+  "name_en": "Tango",
+  "name_zh": "探戈",
+  "category": "unique",
+  "unique": true,
+  "breakpoints": [],
+  "champions": [
+   "DA_TwistedFate19"
+  ],
+  "description_en": "Twisted Fate marks the nearest ally as his Tango Partner. They ignite with passion, gaining 15% Attack Speed. Their damage 1% Burns and 33% Wounds enemies for 3 seconds.",
+  "description_zh": "【崔斯特】将相距最近的友军标记为他的【探戈舞伴】。他们燃起激情，获得15%攻击速度。他们的伤害会对敌人们造成持续3秒的1%灼烧效果和33%重伤效果。"
+ },
+ {
+  "key": "DA_Virtuosos19",
+  "name_en": "Classical",
+  "name_zh": "古典乐",
+  "category": "origin",
+  "unique": false,
+  "breakpoints": [
+   2,
+   4,
+   6
+  ],
+  "champions": [
+   "DA_Jhin19",
+   "DA_Katarina19",
+   "DA_Nasus19",
+   "DA_RenataGlasc19",
+   "DA_Samira19",
+   "DA_Thresh19",
+   "DA_Vladimir19"
+  ],
+  "description_en": "Classical champions Captivate enemies in unique ways. They gain Damage Amp, increased by 1% every 6 seconds an enemy is Captivated.",
+  "description_zh": "【古典乐】弈子会通过独特的方式使敌人陷入沉醉。他们获得伤害增幅，敌人每陷入【沉醉】6秒，该加成还会提升1%。"
+ },
+ {
+  "key": "DA_Zeri19_UniqueTrait",
+  "name_en": "Goth",
+  "name_zh": "哥特",
+  "category": "unique",
+  "unique": true,
+  "breakpoints": [],
+  "champions": [
+   "DA_Zeri19"
+  ],
+  "description_en": "The first time your strongest Zeri damages an enemy each combat, vampiric bats steal 8% Attack Damage from them, bringing it back to her.",
+  "description_zh": "哥特，即哥特摇滚，自1970年代晚期开始出现的一种摇滚乐类型。每场战斗中，你最强大的那个【泽丽】首次对敌人造成伤害时，吸血蝙蝠会从敌人身上偷取8%物理加成，并带回给她。"
+ }
+]
