@@ -373,7 +373,10 @@ def _decide_items(sd: SetData, kn: Knowledge, state: GameState, opt: CompOption,
             if take(key):
                 have.append(key)
                 name = sd.items[key].get("name_zh") or key
-                plan.add("item", f"合 {name} 给 {sd.champions[unit].display}", why + _riot_detail(kn, unit, key))
+                owner = sd.champions[unit].display
+                if not any(u.key == unit for u in state.board + state.bench):
+                    owner += "（还没有这张牌，先给场上棋子用）"
+                plan.add("item", f"合 {name} 给 {owner}", why + _riot_detail(kn, unit, key))
     if pool and early and len(pool) >= 2:
         names = "、".join(sd.items[c].get("name_zh") or c for c in pool if c in sd.items)
         best = None
