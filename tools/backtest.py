@@ -148,7 +148,7 @@ def backtest(matches, kn, min_overlap=0.6, min_n=20) -> dict:
             "n": n_err,
         },
     }
-    return {"matches": len(matches), "min_overlap": min_overlap, "min_n": min_n, "summary": summary, "comps": rows}
+    return {"set": kn.sd.set_number, "matches": len(matches), "min_overlap": min_overlap, "min_n": min_n, "summary": summary, "comps": rows}
 
 
 def write_doc(out: dict, path: Path) -> None:
@@ -201,6 +201,15 @@ def write_doc(out: dict, path: Path) -> None:
         lines.append(f"| {c['name']} | {c['n']} | {f(c['riot_avg'])} | {f(c['opgg_avg'])} | {f(c['riot_reach'], True)} | "
                      f"{f(c['opgg_reach'], True)} | {f(c['riot_reached_avg'])} / {f(c['riot_stalled_avg'])} | "
                      f"{f(c['opgg_reached_avg'])} / {f(c['opgg_stalled_avg'])} |")
+    riot_path = Path(__file__).resolve().parent.parent / "data" / f"s{out.get('set', 19)}" / "stats" / "riot.json"
+    if riot_path.exists():
+        lv = json.loads(riot_path.read_text(encoding="utf-8")).get("levels", {})
+        lines += ["", "## 终局等级和名次（Riot，全部玩家）", "",
+                  "| 终局等级 | 人次 | 平均名次 | 前四率 | 吃鸡率 |", "|---|---|---|---|---|"]
+        for level, d in sorted(lv.items(), key=lambda kv: int(kv[0])):
+            if d["n"] >= 20:
+                lines.append(f"| {level} | {d['n']} | {d['avg']:.2f} | {d['top4']:.0%} | {d['dist'][0]:.0%} |")
+        lines += ["", "等级和名次互为因果（赢的人钱多、升得高），只能说明\"终局等级越高名次越好\"这个大致规律，不能直接推出\"越早升级越好\"。"]
     path.write_text("\n".join(lines) + "\n", encoding="utf-8")
 
 
