@@ -35,7 +35,7 @@ def test_translator_runs_commands_and_reports():
         s.execute(c)
     fake = FakeClient([tool_call(["店 阿萝拉 安妮 - - -", "买 阿萝拉", "建议"]), text("阿萝拉 2 星了，继续存钱。")])
     out = Translator(s, client=fake).handle("商店有阿萝拉和安妮，我买了阿萝拉，接下来怎么办")
-    assert "升到 2 星" in out and "【本回合】" in out and out.endswith("阿萝拉 2 星了，继续存钱。")
+    assert "升到 2 星" in out and "1. " in out and out.endswith("阿萝拉 2 星了，继续存钱。")
     assert s.state.gold == 20 - s.sd.champion("阿萝拉").cost
     # 第二次请求带上了命令执行结果；局面放在用户消息里，系统提示不变（可缓存）
     second = fake.requests[1]["messages"]

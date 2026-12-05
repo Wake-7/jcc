@@ -404,7 +404,8 @@ def _decide_items(sd: SetData, kn: Knowledge, state: GameState, opt: CompOption,
                 text = f"合 {name} 给 {owner}"
                 if not any(u.key == unit for u in state.board + state.bench):
                     holder = _temp_holder(sd, state, unit)
-                    text = f"合 {name}（给 {owner} 的，还没有这张牌" + (f"，先让场上的 {holder} 拿着）" if holder else "，先给场上的输出位拿着）")
+                    text = f"合 {name}，先给场上的{' ' + holder if holder else '输出位'}"
+                    why = f"以后给 {owner}（还没有这张牌）；" + why
                 plan.add("item", text, why + _riot_detail(kn, unit, key))
     if pool and early and len(pool) >= 2:
         names = "、".join(sd.items[c].get("name_zh") or c for c in pool if c in sd.items)

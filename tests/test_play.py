@@ -66,7 +66,7 @@ def test_advise_and_draft(tmp_path, monkeypatch):
     s = _session()
     s.execute("选 法师之环 救生员值班中 志存高远")
     out = s.execute("建议")
-    assert out.startswith("【本回合】") and "选海克斯" in out
+    assert out.startswith("1. 选海克斯")
     s.execute("存 " + str(tmp_path / "st.json"))
     again = GameState.load(tmp_path / "st.json")
     assert again.board == s.state.board and again.augment_choices == s.state.augment_choices
@@ -96,14 +96,17 @@ def test_pinyin_names_and_ascii_commands():
     assert s.state.stage == "2-2" and s.state.streak == 1
 
 
-def test_advice_summary_and_missing_info():
+def test_advice_is_operations_only():
     s = _session()
     out = s.execute("建议")
-    assert out.splitlines()[0].startswith("【本回合】选海克斯【") and "【方向】" in out and "【缺信息】" not in out
+    lines = out.splitlines()
+    assert lines[0].startswith("1. 选海克斯：") and all(l[0].isdigit() for l in lines)
+    assert "阵容" not in out and "——" not in out  # 默认不谈阵容、不带理由
+    assert "参考阵容" in s.execute("建议 详细") and "理由" in s.execute("a+")
     s.execute("选")
     s.execute("店 - - - - -")
     out = s.execute("建议")
-    assert "【缺信息】还没录商店" in out and "三选一用 选 A B C" in out
+    assert "先录商店" in out and "把三选一录进来" in out
 
 
 def test_augment_near_homophone():

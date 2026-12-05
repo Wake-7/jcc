@@ -49,7 +49,7 @@ ALIASES = {
     "bd": "场", "bc": "备", "del": "删", "g": "金", "hp": "血", "lv": "级", "st": "连",
     "it": "散", "it+": "散+", "eq": "装", "aug": "海", "ch": "选", "op": "敌", "ul": "解锁",
     "r": "回合", "n": "过", "save": "存", "load": "读", "case": "题",
-    "u": "撤", "s": "看", "a": "建议", "h": "帮助",
+    "u": "撤", "s": "看", "a": "建议", "a+": "详细", "why": "详细", "h": "帮助",
 }
 
 
@@ -152,49 +152,51 @@ class Session:
             lines.append("对手：" + "；".join(f"{o.name} {units(o.units)}" for o in st.opponents))
         return "\n".join(lines)
 
-    def advise(self) -> str:
-        """先一行"本回合怎么做"，再写方向、缺的信息，最后是带理由的详细列表。"""
+    def advise(self, detail: bool = False) -> str:
+        """默认只列本回合要做的操作（按做的顺序）；detail=True 时加上目标阵容、备选和每一步的理由。"""
         from .engine import advise
 
         st = self.state
         options, plan = advise(st)
-        o = plan.option
         acts = plan.actions
 
         def texts(kind):
             return [a.text for a in acts if a.kind == kind]
 
-        todo = texts("augment")
-        todo += texts("level") or ["不升级"]
+        steps = []
+        for t in texts("augment"):
+            steps.append(t.replace("选海克斯【", "选海克斯：").replace("】", ""))
         buys = [t.removeprefix("买 ") for t in texts("buy")]
         if buys:
-            todo.append("买 " + "、".join(buys))
+            steps.append("买 " + "、".join(buys))
+        elif not any(st.shop):
+            steps.append("买牌：先录商店（店 ...）才能说买哪张")
+        else:
+            steps.append("商店里没有要买的")
         sells = [t.removeprefix("卖 ") for t in texts("sell")]
         if sells:
-            todo.append("卖 " + "、".join(sells))
-        roll = next((a.text for a in acts if a.kind in ("roll", "save")), None)
-        if roll:
-            todo.append(roll)
-        todo += texts("item")
-        lines = ["【本回合】" + "；".join(todo)]
-
-        early = stage_index(st.stage) < stage_index("3-1")
-        alts = [x for x in options if x.excluded is None and x is not o][:2]
-        lines.append(f"【方向】{o.name}（{o.style_text}）" + (f"，备选 {'、'.join(x.name for x in alts)}" if alts else "")
-                     + ("。还早，按后面拿到的牌和装备再定，先别只盯一套" if early else ""))
-
-        missing = []
-        if not any(st.shop):
-            missing.append("还没录商店（店 ...），录了才能说买什么")
+            steps.append("卖 " + "、".join(sells))
+        steps += texts("level") or ["不升级"]
+        roll = [a.text for a in acts if a.kind == "roll"]
+        steps += roll or ["不 D 牌，存钱" if any(a.kind == "save" for a in acts) else "不 D 牌"]
+        steps += texts("item")
         due = sum(1 for r in ("2-1", "3-2", "4-2") if stage_index(st.stage) >= stage_index(r))
         if len(st.augments) < due and not st.augment_choices:
-            missing.append(f"这时应该有第 {len(st.augments) + 1} 个海克斯：三选一用 选 A B C 录入，已选的用 海 X 记录")
-        if missing:
-            lines.append("【缺信息】" + "；".join(missing))
+            steps.insert(0, "海克斯：把三选一录进来（选 A B C）才能说选哪个；已经选了的用 海 X 记录")
+        lines = [f"{i}. {t}" for i, t in enumerate(steps, start=1)]
+        if not detail:
+            return "\n".join(lines)
 
-        lines.append(f"详细（统计平均名次：{o.name} {o.score:.2f}" + "".join(f"，{x.name} {x.score:.2f}" for x in alts) + "）：")
-        for i, a in enumerate(acts, start=1):
-            lines.append(f"{i}. {a.text}" + (f" —— {a.detail}" if a.detail else ""))
+        o = plan.option
+        alts = [x for x in options if x.excluded is None and x is not o][:2]
+        early = stage_index(st.stage) < stage_index("3-1")
+        lines.append("")
+        lines.append(f"参考阵容：{o.name}（{o.style_text}，统计平均名次 {o.score:.2f}）"
+                     + (f"；备选 " + "、".join(f"{x.name} {x.score:.2f}" for x in alts) if alts else "")
+                     + ("。前期只作参考，按拿到的牌和装备再定" if early else ""))
+        lines.append("理由：")
+        for a in acts:
+            lines.append(f"- {a.text}" + (f" —— {a.detail}" if a.detail else ""))
         return "\n".join(lines)
 
     # ---------- 命令 ----------
@@ -210,8 +212,8 @@ class Session:
             return "已撤销\n" + self.show()
         if cmd in ("看", "s"):
             return self.show()
-        if cmd in ("建议", "a"):
-            return self.advise()
+        if cmd in ("建议", "a", "详细"):
+            return self.advise(detail=cmd == "详细" or bool(args) and args[0] in ("详细", "+", "why"))
         if cmd in ("帮助", "h"):
             return __doc__.split("命令", 1)[1]
         before = copy.deepcopy(self.state)
