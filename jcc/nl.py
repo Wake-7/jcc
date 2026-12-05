@@ -128,3 +128,71 @@ class Translator:
         if reply:
             parts.append(reply)
         return "\n".join(parts)
+
+
+GEMINI_MODEL = os.environ.get("JCC_GEMINI_MODEL", "gemini-3.5-flash-lite")
+GEMINI_BASE_URL = "https://generativelanguage.googleapis.com/v1beta/openai/"
+
+
+class GeminiTranslator(Translator):
+    """同 Translator，但走 Gemini 的 OpenAI 兼容接口。需要 pip install openai 和环境变量 GEMINI_API_KEY。"""
+
+    def __init__(self, session: Session, client=None, model: str = GEMINI_MODEL):
+        if client is None:
+            from openai import OpenAI
+
+            client = OpenAI(api_key=os.environ["GEMINI_API_KEY"], base_url=GEMINI_BASE_URL)
+        self.session, self.client, self.model = session, client, model
+        self.tools = [{"type": "function", "function": {
+            "name": t["name"], "description": t["description"], "parameters": t["input_schema"]}} for t in TOOLS]
+
+    def handle(self, text: str) -> str:
+        import json
+
+        log: list[str] = []
+        self.last_advice = None
+        messages = [{"role": "system", "content": SYSTEM},
+                    {"role": "user", "content": f"当前局面：\n{self.session.show()}\n\n玩家说：{text}"}]
+        reply = ""
+        for _ in range(MAX_STEPS):
+            resp = self.client.chat.completions.create(model=self.model, messages=messages, tools=self.tools)
+            msg = resp.choices[0].message
+            reply = (msg.content or "").strip()
+            calls = msg.tool_calls or []
+            messages.append(msg.model_dump(exclude_none=True))
+            if not calls:
+                break
+            for c in calls:
+                try:
+                    cmds = json.loads(c.function.arguments or "{}").get("commands", [])
+                except json.JSONDecodeError:
+                    cmds = []
+                cmds = [x for x in cmds if isinstance(x, str) and x.strip()]
+                out = self._run(cmds, log)
+                messages.append({"role": "tool", "tool_call_id": c.id, "content": out or "（没有命令）"})
+        else:
+            reply = reply or "（处理步数用完，请检查上面的执行结果）"
+        parts = []
+        if log:
+            parts.append("执行：\n" + "\n".join(log))
+        if self.last_advice:
+            parts.append(self.last_advice)
+        if reply:
+            parts.append(reply)
+        return "\n".join(parts)
+
+
+def make_translator(session: Session):
+    """有 GEMINI_API_KEY 就用 Gemini，否则用 Anthropic。"""
+    if not os.environ.get("GEMINI_API_KEY") and os.name == "nt":
+        # setx 之后没重开的窗口读不到，直接从注册表（用户环境变量）取
+        try:
+            import winreg
+
+            with winreg.OpenKey(winreg.HKEY_CURRENT_USER, "Environment") as k:
+                os.environ["GEMINI_API_KEY"] = winreg.QueryValueEx(k, "GEMINI_API_KEY")[0]
+        except OSError:
+            pass
+    if os.environ.get("GEMINI_API_KEY"):
+        return GeminiTranslator(session)
+    return Translator(session)

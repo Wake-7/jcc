@@ -291,11 +291,11 @@ def cmd_play(args) -> None:
     translator = None
     if args.llm:
         try:
-            from .nl import Translator
+            from .nl import make_translator
 
-            translator = Translator(session)
+            translator = make_translator(session)
         except ImportError:
-            sys.exit("--llm 需要先安装：pip install anthropic")
+            sys.exit("--llm 需要先安装：pip install anthropic（Anthropic）或 pip install openai（Gemini）")
     repl(session, script, translator)
 
 
