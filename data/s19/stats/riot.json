@@ -2890,17 +2890,17 @@
     "top4": 0.494,
     "delta": 0.178
    },
-   "DA_RedBuff": {
-    "n": 76,
-    "avg": 4.553,
-    "top4": 0.513,
-    "delta": 0.085
-   },
    "DA_Deathblade": {
     "n": 76,
     "avg": 4.605,
     "top4": 0.487,
     "delta": 0.138
+   },
+   "DA_RedBuff": {
+    "n": 76,
+    "avg": 4.553,
+    "top4": 0.513,
+    "delta": 0.085
    },
    "DA_KrakensFury": {
     "n": 68,
@@ -10816,17 +10816,17 @@
     "top4": 0.414,
     "delta": 0.172
    },
-   "DA_IonicSpark": {
-    "n": 27,
-    "avg": 4.407,
-    "top4": 0.481,
-    "delta": -0.179
-   },
    "DA_Crownguard": {
     "n": 27,
     "avg": 5.037,
     "top4": 0.37,
     "delta": 0.451
+   },
+   "DA_IonicSpark": {
+    "n": 27,
+    "avg": 4.407,
+    "top4": 0.481,
+    "delta": -0.179
    },
    "DA_Component_GiantsBelt": {
     "n": 22,

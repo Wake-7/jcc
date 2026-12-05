@@ -148,6 +148,12 @@ python -m jcc roll examples/state_3-2.json --target 安妮:3 --sweep
 目标写法：`名字:星级`（3 星 = 9 张）或 `名字=张数`。重名棋子用别名，例如 `阿卡丽(K/DA)`。
 加 `--mc 20000` 会附带蒙特卡洛模拟结果做对照。
 
+每天更新统计（OP.GG 阵容统计是 72 小时滚动窗口，赛季初变化快）：
+
+```bash
+bash tools/refresh.sh
+```
+
 更新赛季数据：
 
 ```bash

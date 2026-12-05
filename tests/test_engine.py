@@ -100,8 +100,9 @@ def test_hero_augment_not_picked_for_other_comp():
 
 
 def test_next_playbook_step_hint():
-    # 3-2 存钱回合也要告诉玩家接下来做什么
-    _, plan = advise(load("3-2"))
+    # 有剧本时要告诉玩家接下来做什么（2-1 雷克顿：3-1 升 6）
+    _, plan = advise(load("2-1"))
+    assert plan.option.playbook is not None
     assert any(a.kind == "note" and a.text.startswith("接下来：") for a in plan.actions)
 
 
