@@ -9,10 +9,10 @@ from __future__ import annotations
 import json
 import re
 from dataclasses import dataclass, field
-from functools import lru_cache
+from functools import cached_property, lru_cache
 from pathlib import Path
 
-from .data import DATA_ROOT, SetData, load_set
+from .data import DATA_ROOT, PinyinIndex, SetData, load_set
 
 STYLE_NAMES = {True: "追三星", False: "运营"}
 
@@ -194,12 +194,18 @@ class Knowledge:
         options = "；".join(f"{c.name}（{c.style}，平均名次 {c.avg_placement:.2f}，id {c.id[:8]}）" for c in hits)
         raise KeyError(f"阵容 {query} 有多个匹配，请用 id 前缀指定：{options}")
 
+    @cached_property
+    def _augment_pinyin(self) -> PinyinIndex:
+        return PinyinIndex({k: [a.name_zh] for k, a in self.augments.items()})
+
     def augment(self, query: str) -> AugmentInfo:
         if query in self.augments:
             return self.augments[query]
         hits = [a for a in self.augments.values() if a.name_zh == query]
         if not hits and len(query.strip()) >= 2:  # 名字片段太短（如单个字母）容易误配，不做模糊匹配
             hits = [a for a in self.augments.values() if query in a.name_zh]
+        if not hits and len(query.strip()) >= 2:  # 拼音：首字母 fszh、全拼、同音字
+            hits = [self.augments[k] for k in self._augment_pinyin.lookup(query)]
         if len(hits) == 1:
             return hits[0]
         if not hits:

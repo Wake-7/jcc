@@ -43,6 +43,16 @@ DRAFTS_DIR = Path(__file__).resolve().parent.parent / "validation" / "drafts"
 BENCH_SLOTS = 9
 
 
+# 英文 / 字母命令：不用切输入法就能打完一回合
+ALIASES = {
+    "d": "店", "shop": "店", "b": "买", "buy": "买", "x": "卖", "sell": "卖", "up": "上", "dn": "下",
+    "bd": "场", "bc": "备", "del": "删", "g": "金", "hp": "血", "lv": "级", "st": "连",
+    "it": "散", "it+": "散+", "eq": "装", "aug": "海", "ch": "选", "op": "敌", "ul": "解锁",
+    "r": "回合", "n": "过", "save": "存", "load": "读", "case": "题",
+    "u": "撤", "s": "看", "a": "建议", "h": "帮助",
+}
+
+
 class CommandError(Exception):
     pass
 
@@ -69,8 +79,18 @@ class Session:
     def _item(self, name: str) -> str:
         key = self.sd.item_key(name)
         if key is None:
-            raise CommandError(f"找不到装备：{name}")
+            hits = self.sd._item_pinyin.lookup(name)
+            names = "、".join(self.sd.items[k].get("name_zh") or k for k in list(hits)[:8])
+            raise CommandError(f"找不到装备：{name}" + (f"，有歧义：{names}" if hits else ""))
         return self.sd.items[key].get("name_zh") or key
+
+    def _augment(self, name: str) -> str:
+        from .knowledge import load_knowledge
+
+        try:
+            return load_knowledge(self.state.set_number).augment(name).name_zh
+        except KeyError as e:
+            raise CommandError(str(e).strip("'\""))
 
     def _name(self, key: str) -> str:
         return self.sd.champions[key].display
@@ -150,7 +170,7 @@ class Session:
         parts = line.strip().split()
         if not parts:
             return ""
-        cmd, args = parts[0], parts[1:]
+        cmd, args = ALIASES.get(parts[0].lower(), parts[0]), parts[1:]
         if cmd in ("撤", "u"):
             if not self.history:
                 return "没有可以撤销的操作"
@@ -296,11 +316,11 @@ class Session:
             return "\n".join(msgs)
         if cmd in ("海",):
             need(1, "海 海克斯")
-            st.augments.append(" ".join(args))
+            st.augments.append(self._augment(" ".join(args)))
             st.augment_choices = []
             return "海克斯：" + "、".join(st.augments)
         if cmd in ("选",):
-            st.augment_choices = list(args)
+            st.augment_choices = [self._augment(a) for a in args]
             return "三选一：" + "、".join(st.augment_choices) + "（输入 建议 看选哪个，选好后用 海 记录）"
         if cmd in ("敌",):
             need(1, "敌 名字 棋子... （只写名字表示清空这个对手）")
@@ -320,8 +340,8 @@ class Session:
             st.stage = args[0]
             return f"回合 {st.stage}"
         if cmd in ("过", "n"):
-            won = None if not args else args[0] in ("胜", "赢", "w")
-            if args and not won and args[0] not in ("败", "输", "l"):
+            won = None if not args else args[0].lower() in ("胜", "赢", "w", "win")
+            if args and not won and args[0].lower() not in ("败", "输", "l", "lose"):
                 raise CommandError("用法：过 [胜|败]")
             msgs = []
             if won is not None:

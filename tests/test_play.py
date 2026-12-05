@@ -73,3 +73,24 @@ def test_advise_and_draft(tmp_path, monkeypatch):
     s.execute("题 x")
     d = json.loads(next(tmp_path.glob("live_x_*.json")).read_text(encoding="utf-8"))
     assert d["expect"] == {} and d["state"]["stage"] == s.state.stage
+
+
+def test_pinyin_names_and_ascii_commands():
+    import pytest
+
+    pytest.importorskip("pypinyin")
+    s = Session()
+    sd = s.sd
+    assert sd.champion("阿罗拉").name_zh == "阿萝拉"  # 语音识别常见的同音字
+    assert sd.champion("all").name_zh == "阿萝拉"  # 首字母
+    assert sd.champion("aluola").name_zh == "阿萝拉"  # 全拼
+    assert sd.champion("jinks").name_zh == "金克丝" and sd.champion("jiaks").name_zh == "贾克斯"  # 混写
+    with pytest.raises(KeyError, match="歧义"):
+        sd.champion("jks")
+    assert sd.items[sd.item_key("wydb")]["name_zh"] == "无用大棒"
+    for cmd in ["r 2-1", "lv 4", "g 20", "bd all", "bc all", "d all an - yzre kt", "it wydb nszl", "ch fszh"]:
+        assert not s.execute(cmd).startswith("✗"), cmd
+    assert "升到 2 星" in s.execute("b all")
+    assert s.state.augment_choices == ["法师之环"] and s.state.shop[0] is None
+    s.execute("n w")
+    assert s.state.stage == "2-2" and s.state.streak == 1

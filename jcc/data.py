@@ -4,7 +4,7 @@ from __future__ import annotations
 
 import json
 from dataclasses import dataclass, field
-from functools import lru_cache
+from functools import cached_property, lru_cache
 from pathlib import Path
 
 DATA_ROOT = Path(__file__).resolve().parent.parent / "data"
@@ -71,7 +71,7 @@ class SetData:
             if 1 <= self.shop_tier(c.cost) <= 5 and (not c.unlockable or c.key in unlocked)
         ]
 
-    def item_key(self, name_or_key: str) -> str | None:
+    def item_key(self, name_or_key: str, pinyin: bool = True) -> str | None:
         if name_or_key in self.items:
             return name_or_key
         name_or_key = self.aliases.get("items", {}).get(name_or_key.strip(), name_or_key)
@@ -79,6 +79,10 @@ class SetData:
         for k, it in self.items.items():
             if n in (_norm(it.get("name_zh") or ""), _norm(it.get("name_en") or "")):
                 return k
+        if pinyin:
+            hits = self._item_pinyin.lookup(name_or_key)
+            if len(hits) == 1:
+                return next(iter(hits))
         return None
 
     def trait_key(self, name_or_key: str) -> str | None:
@@ -92,11 +96,33 @@ class SetData:
         return None
 
     # ---------- 查找 ----------
+    @cached_property
+    def _champion_pinyin(self) -> PinyinIndex:
+        return PinyinIndex({c.key: [c.name_zh, *c.aliases] for c in self.champions.values()})
+
+    @cached_property
+    def _item_pinyin(self) -> PinyinIndex:
+        names: dict[str, list[str]] = {}
+        for k, it in self.items.items():
+            names[k] = [it.get("name_zh") or ""]
+        for alias, target in self.aliases.get("items", {}).items():
+            if (k := self.item_key(target, pinyin=False)) is not None:
+                names.setdefault(k, []).append(alias)
+        return PinyinIndex(names)
+
     def champion(self, name_or_key: str) -> Champion:
         if name_or_key in self.champions:
             return self.champions[name_or_key]
         name_or_key = self.aliases.get("champions", {}).get(name_or_key.strip(), name_or_key)
         keys = self._name_index.get(_norm(name_or_key), [])
+        if not keys:
+            hits = self._champion_pinyin.lookup(name_or_key)
+            if len(hits) == 1:
+                return self.champions[next(iter(hits))]
+            if hits:
+                opts = "、".join(f"{self.champions[k].display}（{n}）" if n != self.champions[k].name_zh
+                                else self.champions[k].display for k, n in hits.items())
+                raise KeyError(f"{name_or_key} 有歧义，请用：{opts}")
         if len(keys) == 1:
             return self.champions[keys[0]]
         if not keys:
@@ -106,6 +132,52 @@ class SetData:
             raise KeyError(f"找不到棋子：{name_or_key}" + (f"，是不是：{'、'.join(near[:8])}" if near else ""))
         options = "、".join(self.champions[k].display for k in keys)
         raise KeyError(f"棋子名 {name_or_key} 有歧义，请用：{options}")
+
+
+def _syllables(s: str) -> list[str] | None:
+    """汉字 → 拼音音节列表，例如 阿萝拉 → ["a", "luo", "la"]；没装 pypinyin 时返回 None（拼音匹配不可用）。"""
+    try:
+        from pypinyin import lazy_pinyin
+    except ImportError:
+        return None
+    han = "".join(ch for ch in s if "\u4e00" <= ch <= "\u9fff")
+    return lazy_pinyin(han) if han else None
+
+
+def _abbrev_match(text: str, syl: list[str]) -> bool:
+    """text 能否切成若干段，每段是对应音节的前缀：首字母 all、全拼 aluola、混写 aluol 都匹配 阿萝拉。"""
+
+    @lru_cache(maxsize=None)
+    def ok(i: int, j: int) -> bool:
+        if j == len(syl):
+            return i == len(text)
+        end = min(len(text), i + len(syl[j]))
+        return any(ok(k, j + 1) for k in range(i + 1, end + 1) if text[i:k] == syl[j][: k - i])
+
+    return ok(0, 0)
+
+
+class PinyinIndex:
+    """名字的拼音索引：语音识别写错的同音字（阿罗拉）、全拼（aluola）、首字母（all）、混写（jinks）都能找回。"""
+
+    def __init__(self, names: dict[str, list[str]]):  # 键 → 名字列表
+        self.entries = [(k, n, syl) for k, ns in names.items() for n in ns if (syl := _syllables(n))]
+
+    def lookup(self, query: str) -> dict[str, str]:
+        """返回 {键: 匹配到的名字}；找不到时为空。"""
+        q = _norm(query)
+        if q.isascii():
+            if not q.isalpha():
+                return {}
+            hits = {}
+            for k, n, syl in self.entries:
+                if "".join(syl) == q:  # 全拼完全一致优先
+                    return {k: n}
+                if k not in hits and _abbrev_match(q, syl):
+                    hits[k] = n
+            return hits
+        syl = _syllables(q)
+        return {k: n for k, n, s in self.entries if s == syl} if syl else {}
 
 
 def _norm(s: str) -> str:
