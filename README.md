@@ -126,7 +126,7 @@ python -m jcc play
 python tools/backtest.py --set 19
 ```
 
-题库格式和收集方法见 [docs/validation.md](docs/validation.md)，跟打模式的命令和实战测试流程见 [docs/play-mode.md](docs/play-mode.md)，回测结果见 [docs/backtest.md](docs/backtest.md)。
+题库格式和收集方法见 [docs/validation.md](docs/validation.md)，跟打模式的命令和实战测试流程见 [docs/play-mode.md](docs/play-mode.md)（更快的输入方式评估见 [docs/input-options.md](docs/input-options.md)），回测结果见 [docs/backtest.md](docs/backtest.md)。
 
 ## 第 5 步：阶段结论
 
