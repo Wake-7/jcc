@@ -107,6 +107,7 @@ python -m jcc advise examples/state_4-1.json --quotes
 | 模块 | 文件 | 内容 |
 |---|---|---|
 | 验证题库 | `jcc/validate.py`、`validation/cases/` | 真实局面 + 专家答案，逐项检查引擎；对照组（直接问大模型等）用同一套检查打分；扫描经验参数 |
+| 跟打模式 | `jcc/play.py` | 实战中每回合只输入变化（商店、买卖、胜负），局面自动延续（扣钱、三合一升星、回合收入、经验、连胜连败），随时要建议；当前局面一键存成题库草稿 |
 | 统计回测 | `tools/backtest.py` → `data/s19/stats/backtest.json` | 用 Riot 排位对局（独立样本）检验引擎依赖的 OP.GG 阵容统计：平均名次、成型率、成型/没成型的名次 |
 
 ```bash
@@ -118,10 +119,14 @@ python -m jcc validate --prompt example_4-1
 ```
 
 ```bash
+python -m jcc play
+```
+
+```bash
 python tools/backtest.py --set 19
 ```
 
-题库格式和收集方法见 [docs/validation.md](docs/validation.md)，回测结果见 [docs/backtest.md](docs/backtest.md)。
+题库格式和收集方法见 [docs/validation.md](docs/validation.md)，跟打模式的命令和实战测试流程见 [docs/play-mode.md](docs/play-mode.md)，回测结果见 [docs/backtest.md](docs/backtest.md)。
 
 ## 第 5 步：阶段结论
 

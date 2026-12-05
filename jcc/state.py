@@ -121,6 +121,32 @@ class GameState:
             set_number=sd.set_number,
         )
 
+    def to_dict(self, sd: SetData) -> dict:
+        """转回局面 JSON（中文名），from_dict 的逆操作。"""
+
+        def unit(u: Unit) -> dict:
+            d = {"unit": sd.champions[u.key].display, "star": u.star}
+            if u.items:
+                d["items"] = list(u.items)
+            return d
+
+        d = {
+            "set": self.set_number, "stage": self.stage, "level": self.level, "xp": self.xp, "gold": self.gold,
+            "hp": self.hp, "streak": self.streak,
+            "board": [unit(u) for u in self.board], "bench": [unit(u) for u in self.bench],
+            "shop": [sd.champions[k].display if k else None for k in self.shop],
+            "augments": list(self.augments), "item_components": list(self.item_components),
+            "unlocked": [sd.champions[k].display for k in sorted(self.unlocked)],
+        }
+        if self.opponents:
+            d["opponents"] = [{"name": o.name, **({"hp": o.hp} if o.hp is not None else {}),
+                               "units": [unit(u) for u in o.units]} for o in self.opponents]
+        if self.opening_event:
+            d["opening_event"] = self.opening_event
+        if self.augment_choices:
+            d["augment_choices"] = list(self.augment_choices)
+        return d
+
     @classmethod
     def load(cls, path: str | Path, sd: SetData | None = None) -> "GameState":
         return cls.from_dict(json.loads(Path(path).read_text(encoding="utf-8")), sd)

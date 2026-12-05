@@ -20,6 +20,7 @@ from __future__ import annotations
 
 import argparse
 import sys
+from pathlib import Path
 
 from .data import SetData, load_set
 from .econ import gold_to_level, interest, xp_to_next
@@ -282,6 +283,14 @@ KIND_LABEL = {"augment": "海克斯", "level": "升级", "buy": "买牌", "sell"
               "item": "装备", "note": "提示"}
 
 
+def cmd_play(args) -> None:
+    from .play import Session, repl
+
+    session = Session(GameState.load(args.state) if args.state else None)
+    script = Path(args.script).read_text(encoding="utf-8").splitlines() if args.script else None
+    repl(session, script)
+
+
 def cmd_advise(args) -> None:
     from .engine import advise
 
@@ -458,6 +467,11 @@ def main(argv: list[str] | None = None) -> None:
     p.add_argument("--quotes", action="store_true", help="附攻略原文")
     p.add_argument("--json", action="store_true", help="输出 JSON（给其他程序用）")
     p.set_defaults(func=cmd_advise)
+
+    p = sub.add_parser("play", help="跟打模式：每回合输入变化，随时要建议")
+    p.add_argument("state", nargs="?", help="起始局面 JSON（不写则从 1-1 空局面开始）")
+    p.add_argument("--script", help="从文件逐行读命令（回放 / 测试用）")
+    p.set_defaults(func=cmd_play)
 
     args = ap.parse_args(argv)
     try:
