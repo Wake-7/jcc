@@ -142,3 +142,18 @@ def test_advise_json_output(capsys):
     assert "阿萝拉" in out["target"]["name"]
     assert out["actions"] and {"kind", "text", "detail", "quote"} <= set(out["actions"][0])
     assert len(out["options"]) == 3
+
+
+def test_duplicate_comp_names_are_disambiguated():
+    from jcc.knowledge import CompUnit, _disambiguate, load_knowledge
+
+    kn = load_knowledge(19)
+    base = kn.comp("古典乐 烬")
+    a = dataclasses.replace(base, id="aaaaaaaa", name="X")
+    b = dataclasses.replace(base, id="bbbbbbbb", name="X", units=list(base.units) + [CompUnit(base.units[0].key, 2, True, None, [])])
+    c = dataclasses.replace(base, id="cccccccc", name="Y")
+    d = dataclasses.replace(base, id="dddddddd", name="Y")
+    _disambiguate(kn.sd, [a, b, c, d])
+    first = kn.sd.champions[base.units[0].key].display
+    assert a.name == "X" and b.name == f"X（双{first}）"
+    assert {c.name, d.name} == {"Y（cccccc）", "Y（dddddd）"}

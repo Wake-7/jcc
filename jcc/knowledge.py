@@ -207,6 +207,33 @@ class Knowledge:
         raise KeyError(f"海克斯名 {query} 有歧义：" + "、".join(a.name_zh for a in hits[:10]))
 
 
+def _disambiguate(sd, comps: list[CompCard]) -> None:
+    """OP.GG 偶尔有同名阵容（如"天才 玛尔扎哈"标准版和双玛尔扎哈版）：给多出来的棋子加后缀区分，
+    例如"天才 玛尔扎哈（双玛尔扎哈）"；分不出来的加 id 前缀。棋子最少的那套保留原名。"""
+    from collections import Counter, defaultdict
+
+    groups = defaultdict(list)
+    for c in comps:
+        groups[c.name].append(c)
+    for name, cards in groups.items():
+        if len(cards) < 2:
+            continue
+        counts = {c.id: Counter(u.key for u in c.units) for c in cards}
+        for c in cards:
+            others = Counter()
+            for o in cards:
+                if o is not c:
+                    others |= counts[o.id]
+            extra = counts[c.id] - others
+            if extra:
+                c.name = name + "（" + "、".join(
+                    ("双" if counts[c.id][k] >= 2 else "+") + sd.champions[k].display for k in extra) + "）"
+        seen = Counter(c.name for c in cards)
+        for c in cards:
+            if seen[c.name] > 1:
+                c.name = f"{c.name}（{c.id[:6]}）"
+
+
 @lru_cache(maxsize=None)
 def load_knowledge(set_number: int = 19, root: Path | None = None) -> Knowledge:
     sd = load_set(set_number, root)
@@ -236,6 +263,7 @@ def load_knowledge(set_number: int = 19, root: Path | None = None) -> Knowledge:
                 guide=c.get("guide") or {},
             )
         )
+    _disambiguate(sd, comps)
     grades = {g["key"]: g["grade"] for g in read("augment_grades")}
     augments = {a["key"]: _tag_augment(sd, a, grades.get(a["key"])) for a in sd.augments.values()}
     riot = read("riot") if (d / "riot.json").exists() else {}
