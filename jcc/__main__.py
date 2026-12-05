@@ -288,7 +288,15 @@ def cmd_play(args) -> None:
 
     session = Session(GameState.load(args.state) if args.state else None)
     script = Path(args.script).read_text(encoding="utf-8").splitlines() if args.script else None
-    repl(session, script)
+    translator = None
+    if args.llm:
+        try:
+            from .nl import Translator
+
+            translator = Translator(session)
+        except ImportError:
+            sys.exit("--llm 需要先安装：pip install anthropic")
+    repl(session, script, translator)
 
 
 def cmd_advise(args) -> None:
@@ -471,6 +479,7 @@ def main(argv: list[str] | None = None) -> None:
     p = sub.add_parser("play", help="跟打模式：每回合输入变化，随时要建议")
     p.add_argument("state", nargs="?", help="起始局面 JSON（不写则从 1-1 空局面开始）")
     p.add_argument("--script", help="从文件逐行读命令（回放 / 测试用）")
+    p.add_argument("--llm", action="store_true", help="可以用大白话输入，由大模型翻译成命令（需要 anthropic 和 API 登录）")
     p.set_defaults(func=cmd_play)
 
     args = ap.parse_args(argv)

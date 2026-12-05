@@ -379,8 +379,9 @@ class Session:
         raise CommandError(f"不认识的命令：{cmd}（输入 帮助 查看命令）")
 
 
-def repl(session: Session, script: list[str] | None = None) -> None:
-    print("跟打模式（输入 帮助 查看命令，退出 用 q）")
+def repl(session: Session, script: list[str] | None = None, translator=None) -> None:
+    """translator：自然语言翻译器（jcc.nl.Translator），有它时不是命令的话交给大模型。"""
+    print("跟打模式（输入 帮助 查看命令，退出 用 q）" + ("；也可以直接用大白话描述，大模型会翻译成命令" if translator else ""))
     print(session.show())
     lines = iter(script) if script is not None else None
     while True:
@@ -392,6 +393,25 @@ def repl(session: Session, script: list[str] | None = None) -> None:
             print(f"jcc> {line}")
         if line.strip() in ("退出", "q"):
             break
-        out = session.execute(line)
+        if translator is not None:
+            from .nl import is_command
+
+            if not is_command(line):
+                print(_llm(translator, line))
+                continue
+            out = session.execute(line)
+            if out.startswith("✗"):  # 命令写错：连同报错交给大模型改
+                print(out)
+                print(_llm(translator, f"{line}\n（直接执行报错：{out}）"))
+                continue
+        else:
+            out = session.execute(line)
         if out:
             print(out)
+
+
+def _llm(translator, text: str) -> str:
+    try:
+        return translator.handle(text)
+    except Exception as e:  # 网络、密钥等问题不能让跟打中断
+        return f"✗ 大模型调用失败（{type(e).__name__}: {e}），请直接输入命令"
