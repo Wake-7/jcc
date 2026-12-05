@@ -61,3 +61,23 @@ def test_riot_comp_blend_adjustment():
     opt = next(o for o in evaluate(fake, load_playbooks(19), st) if o.card is card)
     adj = dict((k.split("（")[0], v) for k, v in opt.adjustments)
     assert abs(adj["Riot 排位实测平均名次 " + f"{card.avg_placement + 1.0:.2f}"] - 0.25) < 1e-9  # 0.5 × 1.0 × 300/600
+
+
+def test_riot_reach_blend_penalizes_lower_observed_reach():
+    # Riot 实测成型率比 OP.GG 低、成型/没成型名次一样：预期名次应变差（修正为正）
+    from jcc.engine.target import _riot_correction
+
+    kn = load_knowledge(19)
+    st = GameState.load("examples/state_3-2.json", kn.sd)
+    opt = next(o for o in evaluate(dataclasses.replace(kn, riot_comps={}), load_playbooks(19), st)
+               if o.excluded is None and 0 < o.p_reach < 1)
+    perf = opt.card.guide.get("performance") or {}
+    hit = perf.get("reached_avg_placement") or opt.card.avg_placement - 0.4
+    miss = perf.get("stalled_avg_placement") or opt.card.avg_placement + 0.8
+    rc = {"n": 300, "riot_avg": 4.5, "opgg_avg": 4.5, "opgg_reach": 0.9, "riot_reach": 0.45,
+          "riot_reached_avg": hit, "riot_stalled_avg": miss}
+    shift, label = _riot_correction(opt, rc, hit, miss)
+    assert shift > 0 and "成型率 45%" in label
+    # w = 0.5 × 300/600 = 0.25 → 成型率按 (0.75×0.9 + 0.25×0.45)/0.9 = 0.875 缩放
+    p = opt.p_reach * 0.875
+    assert abs(shift - ((p * hit + (1 - p) * miss) - opt.base)) < 1e-9

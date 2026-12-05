@@ -28,8 +28,8 @@ SWITCH_COST = 0.8
 # OP.GG 成型率的缩放。Riot KR 排位回测（docs/backtest.md）里实测成型率平均比 OP.GG 低约 0.26（样本段位较低），
 # 先保持 1.0（按 OP.GG），由验证题库扫描决定是否下调。
 REACH_SCALE = 1.0
-# 阵容强度混入 Riot 排位实测（独立样本）：修正量 = RIOT_BLEND × (Riot − OP.GG) × n / (n + RIOT_PRIOR_N)。
-# 回测显示两边的阵容平均名次相关性只有 0.3 左右，单靠一个来源排阵容不稳；取一半作为折中，可由验证题库扫描调整。
+# 阵容强度混入 Riot 排位实测（独立样本），权重 RIOT_BLEND × n / (n + RIOT_PRIOR_N)，见 _riot_correction。
+# 回测显示两边的阵容名次只部分一致、OP.GG 成型率偏高；取一半作为折中，可由验证题库扫描调整。
 RIOT_BLEND = 0.5
 RIOT_PRIOR_N = 300
 SWITCH_WEIGHT = {2: 0.0, 3: 0.5, 4: 1.0, 5: 1.5}
@@ -206,6 +206,29 @@ def _reach_probability(sd: SetData, state: GameState, option: CompOption, fallba
     return option.goals[0].p
 
 
+def _riot_correction(opt: CompOption, rc: dict, reached: float, stalled: float) -> tuple[float, str]:
+    """按样本量混入 Riot 排位实测，返回 (名次修正量, 说明)。
+
+    权重 w = RIOT_BLEND × n / (n + RIOT_PRIOR_N)。有成型统计时混合三项：成型率（按比例缩放你的成型概率）、
+    成型时名次、没成型时名次，修正量 = 混合后的预期名次 − 只用 OP.GG 的预期名次；没有时只混合平均名次。
+    OP.GG 的成型率只统计"玩成了这套阵容"的玩家，偏高（回测里平均高约 30 个百分点），所以成型率也要混。
+    """
+    w = RIOT_BLEND * rc["n"] / (rc["n"] + RIOT_PRIOR_N)
+    r_hit, r_miss = rc.get("riot_reached_avg"), rc.get("riot_stalled_avg")
+    o_reach, r_reach = rc.get("opgg_reach"), rc.get("riot_reach")
+    if r_hit is None or r_miss is None or not o_reach or r_reach is None:
+        shift = w * (rc["riot_avg"] - rc["opgg_avg"])
+        return shift, f"Riot 排位实测平均名次 {rc['riot_avg']:.2f}（{rc['n']} 人次，OP.GG {rc['opgg_avg']:.2f}）"
+    p = opt.p_reach
+    if p < 1.0:
+        p = min(1.0, p * ((1 - w) * o_reach + w * r_reach) / o_reach)
+    hit = (1 - w) * reached + w * r_hit
+    miss = (1 - w) * stalled + w * r_miss
+    shift = p * hit + (1 - p) * miss - opt.base
+    return shift, (f"Riot 排位实测：成型率 {r_reach:.0%}（OP.GG {o_reach:.0%}），成型/没成型名次 {r_hit:.2f}/{r_miss:.2f}"
+                   f"（{rc['n']} 人次）")
+
+
 def _owned_augments(kn: Knowledge, state: GameState) -> list[AugmentInfo]:
     out = []
     for a in state.augments:
@@ -260,10 +283,9 @@ def evaluate(kn: Knowledge, pbs: Playbooks | None, state: GameState, min_games: 
 
         rc = kn.riot_comps.get(card.id)
         if rc and RIOT_BLEND:
-            shift = RIOT_BLEND * (rc["riot_avg"] - rc["opgg_avg"]) * rc["n"] / (rc["n"] + RIOT_PRIOR_N)
+            shift, label = _riot_correction(opt, rc, reached, stalled)
             if abs(shift) >= 0.02:
-                opt.adjustments.append((f"Riot 排位实测平均名次 {rc['riot_avg']:.2f}（{rc['n']} 人次，OP.GG {rc['opgg_avg']:.2f}）",
-                                        round(shift, 3)))
+                opt.adjustments.append((label, round(shift, 3)))
 
         # 需要解锁的目标棋子
         for g in opt.goals:
