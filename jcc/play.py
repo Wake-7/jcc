@@ -153,15 +153,47 @@ class Session:
         return "\n".join(lines)
 
     def advise(self) -> str:
+        """先一行"本回合怎么做"，再写方向、缺的信息，最后是带理由的详细列表。"""
         from .engine import advise
 
-        options, plan = advise(self.state)
+        st = self.state
+        options, plan = advise(st)
         o = plan.option
-        lines = [f"目标：{o.name}（{o.style_text}，预期名次 {o.score:.2f}）" + (f"，剧本《{o.playbook.name}》" if o.playbook else "")]
+        acts = plan.actions
+
+        def texts(kind):
+            return [a.text for a in acts if a.kind == kind]
+
+        todo = texts("augment")
+        todo += texts("level") or ["不升级"]
+        buys = [t.removeprefix("买 ") for t in texts("buy")]
+        if buys:
+            todo.append("买 " + "、".join(buys))
+        sells = [t.removeprefix("卖 ") for t in texts("sell")]
+        if sells:
+            todo.append("卖 " + "、".join(sells))
+        roll = next((a.text for a in acts if a.kind in ("roll", "save")), None)
+        if roll:
+            todo.append(roll)
+        todo += texts("item")
+        lines = ["【本回合】" + "；".join(todo)]
+
+        early = stage_index(st.stage) < stage_index("3-1")
         alts = [x for x in options if x.excluded is None and x is not o][:2]
-        if alts:
-            lines.append("备选：" + "；".join(f"{x.name} {x.score:.2f}" for x in alts))
-        for i, a in enumerate(plan.actions, start=1):
+        lines.append(f"【方向】{o.name}（{o.style_text}）" + (f"，备选 {'、'.join(x.name for x in alts)}" if alts else "")
+                     + ("。还早，按后面拿到的牌和装备再定，先别只盯一套" if early else ""))
+
+        missing = []
+        if not any(st.shop):
+            missing.append("还没录商店（店 ...），录了才能说买什么")
+        due = sum(1 for r in ("2-1", "3-2", "4-2") if stage_index(st.stage) >= stage_index(r))
+        if len(st.augments) < due and not st.augment_choices:
+            missing.append(f"这时应该有第 {len(st.augments) + 1} 个海克斯：三选一用 选 A B C 录入，已选的用 海 X 记录")
+        if missing:
+            lines.append("【缺信息】" + "；".join(missing))
+
+        lines.append(f"详细（统计平均名次：{o.name} {o.score:.2f}" + "".join(f"，{x.name} {x.score:.2f}" for x in alts) + "）：")
+        for i, a in enumerate(acts, start=1):
             lines.append(f"{i}. {a.text}" + (f" —— {a.detail}" if a.detail else ""))
         return "\n".join(lines)
 

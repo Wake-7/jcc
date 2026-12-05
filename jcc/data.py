@@ -129,6 +129,8 @@ class SetData:
             n = _norm(name_or_key)
             near = [c.display for c in self.champions.values()
                     if n and (n in _norm(c.name_zh) or n in _norm(c.name_en) or any(n in _norm(a) for a in c.aliases))]
+            if not near:
+                near = [self.champions[k].display for r, k, _ in self._champion_pinyin.closest(name_or_key) if r >= 0.6]
             raise KeyError(f"找不到棋子：{name_or_key}" + (f"，是不是：{'、'.join(near[:8])}" if near else ""))
         options = "、".join(self.champions[k].display for k in keys)
         raise KeyError(f"棋子名 {name_or_key} 有歧义，请用：{options}")
@@ -178,6 +180,35 @@ class PinyinIndex:
             return hits
         syl = _syllables(q)
         return {k: n for k, n, s in self.entries if s == syl} if syl else {}
+
+    def closest(self, query: str, k: int = 3) -> list[tuple[float, str, str]]:
+        """按拼音相似度排序的候选 [(相似度 0–1, 键, 名字)]，每个键只留最像的名字。
+        口音和识别常见的混淆（平翘舌、前后鼻音、n/l）先归一化，例如"辩证"≈"变阵"。"""
+        from difflib import SequenceMatcher
+
+        q = _norm(query)
+        qs = _accent(q if q.isascii() else "".join(_syllables(q) or []))
+        if not qs:
+            return []
+        best: dict[str, tuple[float, str]] = {}
+        for key, n, syl in self.entries:
+            r = SequenceMatcher(None, qs, _accent("".join(syl))).ratio()
+            if r > best.get(key, (-1.0, ""))[0]:
+                best[key] = (r, n)
+        return sorted(((r, key, n) for key, (r, n) in best.items()), reverse=True)[:k]
+
+    def resolve(self, query: str, min_score: float = 0.85, margin: float = 0.08) -> str | None:
+        """模糊匹配到唯一、明显最像的一个时返回它的键（给海克斯这类长名字用；短名字误配风险大）。"""
+        c = self.closest(query, 2)
+        if c and c[0][0] >= min_score and (len(c) == 1 or c[0][0] - c[1][0] >= margin):
+            return c[0][1]
+        return None
+
+
+def _accent(p: str) -> str:
+    for a, b in (("zh", "z"), ("ch", "c"), ("sh", "s"), ("ang", "an"), ("eng", "en"), ("ing", "in"), ("l", "n")):
+        p = p.replace(a, b)
+    return p
 
 
 def _norm(s: str) -> str:

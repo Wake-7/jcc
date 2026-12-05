@@ -66,7 +66,7 @@ def test_advise_and_draft(tmp_path, monkeypatch):
     s = _session()
     s.execute("选 法师之环 救生员值班中 志存高远")
     out = s.execute("建议")
-    assert out.startswith("目标：") and "选海克斯" in out
+    assert out.startswith("【本回合】") and "选海克斯" in out
     s.execute("存 " + str(tmp_path / "st.json"))
     again = GameState.load(tmp_path / "st.json")
     assert again.board == s.state.board and again.augment_choices == s.state.augment_choices
@@ -94,3 +94,22 @@ def test_pinyin_names_and_ascii_commands():
     assert s.state.augment_choices == ["法师之环"] and s.state.shop[0] is None
     s.execute("n w")
     assert s.state.stage == "2-2" and s.state.streak == 1
+
+
+def test_advice_summary_and_missing_info():
+    s = _session()
+    out = s.execute("建议")
+    assert out.splitlines()[0].startswith("【本回合】选海克斯【") and "【方向】" in out and "【缺信息】" not in out
+    s.execute("选")
+    s.execute("店 - - - - -")
+    out = s.execute("建议")
+    assert "【缺信息】还没录商店" in out and "三选一用 选 A B C" in out
+
+
+def test_augment_near_homophone():
+    import pytest
+
+    pytest.importorskip("pypinyin")
+    s = _session()
+    assert s.execute("选 不侦查不辩证 法师之环 志存高远").startswith("三选一：不侦察，不变阵")
+    assert "是不是" in s.execute("选 不侦查 法师之环")

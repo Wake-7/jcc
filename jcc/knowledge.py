@@ -206,10 +206,13 @@ class Knowledge:
             hits = [a for a in self.augments.values() if query in a.name_zh]
         if not hits and len(query.strip()) >= 2:  # 拼音：首字母 fszh、全拼、同音字
             hits = [self.augments[k] for k in self._augment_pinyin.lookup(query)]
+        if not hits and len(query.strip()) >= 4 and (k := self._augment_pinyin.resolve(query)):  # 读音很接近（语音识别错字）
+            hits = [self.augments[k]]
         if len(hits) == 1:
             return hits[0]
         if not hits:
-            raise KeyError(f"找不到海克斯：{query}")
+            near = [n for r, _, n in self._augment_pinyin.closest(query) if r >= 0.5]
+            raise KeyError(f"找不到海克斯：{query}" + (f"，是不是：{'、'.join(near)}" if near else ""))
         raise KeyError(f"海克斯名 {query} 有歧义：" + "、".join(a.name_zh for a in hits[:10]))
 
 

@@ -219,7 +219,8 @@ def _decide_roll(sd: SetData, state: GameState, opt: CompOption, level: int, gol
                      fixed.quote)
             gold -= cost
         else:
-            plan.add("note", f"{fixed.by or '近期'} 之前要刷新 {fixed.rolls} 次，留出 {cost} 金币", f"剧本：{fixed.describe(sd)}",
+            plan.add("note", f"{fixed.by or '近期'} 之前刷新 {fixed.rolls} 次（剧本里的解锁任务，不是找牌），先留出 {cost} 金币",
+                     f"剧本：{fixed.describe(sd)}",
                      fixed.quote)
     step = next((s for s in steps if s.do in ("roll", "slow_roll", "no_roll", "save")), None)
     if step is not None and step.do in ("roll", "slow_roll"):
@@ -400,9 +401,11 @@ def _decide_items(sd: SetData, kn: Knowledge, state: GameState, opt: CompOption,
                 have.append(key)
                 name = sd.items[key].get("name_zh") or key
                 owner = sd.champions[unit].display
+                text = f"合 {name} 给 {owner}"
                 if not any(u.key == unit for u in state.board + state.bench):
-                    owner += "（还没有这张牌，先给场上棋子用）"
-                plan.add("item", f"合 {name} 给 {owner}", why + _riot_detail(kn, unit, key))
+                    holder = _temp_holder(sd, state, unit)
+                    text = f"合 {name}（给 {owner} 的，还没有这张牌" + (f"，先让场上的 {holder} 拿着）" if holder else "，先给场上的输出位拿着）")
+                plan.add("item", text, why + _riot_detail(kn, unit, key))
     if pool and early and len(pool) >= 2:
         names = "、".join(sd.items[c].get("name_zh") or c for c in pool if c in sd.items)
         best = None
@@ -455,6 +458,16 @@ def _decide_augment(sd: SetData, kn: Knowledge, state: GameState, opt: CompOptio
     best = scored[0]
     others = "；".join(f"{a.name_zh} {v:.1f}" for v, a, _ in scored[1:])
     plan.add("augment", f"选海克斯【{best[1].name_zh}】", "、".join(best[2]) + (f"（其他：{others}）" if others else ""))
+
+
+def _temp_holder(sd: SetData, state: GameState, carry: str) -> str | None:
+    """主 C 还没拿到时，装备先给场上哪个棋子：和主 C 共享羁绊最多的（多半是同类输出位），再看星级和费用。"""
+    traits = set(sd.champions[carry].traits)
+    best = max(state.board, default=None,
+               key=lambda u: (len(traits & set(sd.champions[u.key].traits)), u.star, sd.champions[u.key].cost))
+    if best is None or not traits & set(sd.champions[best.key].traits):
+        return None
+    return sd.champions[best.key].display
 
 
 def plan_turn(kn: Knowledge, state: GameState, opt: CompOption, augment_choices: list[str] | None = None,
